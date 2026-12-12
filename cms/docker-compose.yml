@@ -1,0 +1,13 @@
+services:
+  directus:
+    image: directus/directus:12
+    ports:
+      - 8055:8055
+    volumes:
+      - ./database:/directus/database
+      - ./snapshot.yaml:/directus/snapshot.yaml:ro
+    env_file: .env
+    environment:
+      DB_CLIENT: sqlite3
+      DB_FILENAME: /directus/database/data.db
+      PUBLIC_URL: http://localhost:8055

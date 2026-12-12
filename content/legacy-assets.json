@@ -1,0 +1,870 @@
+{
+	"08-042C": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/slcf/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/sx-max_SL-CF_20w50-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-042C-SX-MAX-SLCF-15W50-20W50-25W60-25w60-included-as-synonym.pdf"
+	},
+	"SX-MAX-SM-CF-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/smcf/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/sx-max_10w40_SM-CF-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/SX-Max-SMCF-Series.pdf"
+	},
+	"08-564": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-sncf-series/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/08-564-SX-MAX-SNCF-Series.pdf"
+	},
+	"SN.020.SYN": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/tru-gold-sx-max-0w20-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/sxmax_SNCF_0w20_synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/SN.020.SYN-SX-MAX-0W20-SNCF-SYNTHETIC-ENGINE-OIL-SDS.pdf"
+	},
+	"08-552": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-0w40-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/sxmax_SNCF_0w40_synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/08-552-SX-MAX-SYNTHETIC-SERIES.pdf"
+	},
+	"SN.530.C3.SYN": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-sn-0w30-full-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/SXmax_SNCF_5w30_C3_Synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/SN.530.C3.SYN_.-SX-MAX-C3-SN-5W30-SYNTHETIC-ENGINE-OIL-SDS.pdf"
+	},
+	"08-565": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-sncf-5w30-full-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/sxmax_5w40_SNCF_synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/08-565-SX-MAX-SNCF-5W40-Full-Synthetic.pdf"
+	},
+	"SX-MAX-SN-CF-10W30": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-sn-cf-10w30/"
+	},
+	"08-564-2": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-api-sn-10w40/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/SXmax_SNCF_10w40_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/08-564-SX-MAX-SNCF-Series.pdf"
+	},
+	"08-630": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sncf-semi-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/SXmax_SNCF_10w40_SemiSyn_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-630-SX-MAX-SNCF-10w40-Semi-Synthetic.pdf"
+	},
+	"08-564-3": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sncf-15w40/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/SXmax_SNCF_15w40_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/08-564-SX-MAX-SNCF-Series.pdf"
+	},
+	"SN.530.C3.SYN-2": {
+		"page": "https://www.trubluoil.com.au/products/automotive/petrol-engine-oil/sx-max-c3-sn-5w-30-synthetic-engine-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/10/SN.530.C3.SYN_.-SX-MAX-C3-SN-5W30-SYNTHETIC-ENGINE-OIL-SDS.pdf"
+	},
+	"CJ4.1540": {
+		"page": "https://www.trubluoil.com.au/products/automotive/diesel-engine-oil/cj-4sn/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UNIB_CJ4_SN_15w40__bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/CJ4.1540.-UNI-B-CJ-4_SN-15W40-SDS.pdf"
+	},
+	"UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC": {
+		"page": "https://www.trubluoil.com.au/products/automotive/diesel-engine-oil/cj-4sn-semi-syn/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/unib_CJ4_SN_10w40_semisyn_bottle.png"
+	},
+	"CK4.1540": {
+		"page": "https://www.trubluoil.com.au/products/automotive/diesel-engine-oil/uni-b-ck-4-e11-sn-15w40/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2020/10/CK4.1540.-UNI-B-15W40-CK-4SN-ENGINE-OIL-SDS.pdf"
+	},
+	"CF2.SAE40.T": {
+		"page": "https://www.trubluoil.com.au/products/automotive/diesel-engine-oil/cf-2-sae40/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/03/CF2.SAE40.T-UNI-B-CF-2-Series-SAE-40-SDS.pdf"
+	},
+	"CF.SAE40": {
+		"page": "https://www.trubluoil.com.au/products/automotive/diesel-engine-oil/uni-b-sae-40-cf-engine-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/10/CF.SAE40.-UNI-B-SAE-40-CF-ENGINE-OIL-SDS.pdf"
+	},
+	"05-058": {
+		"page": "https://www.trubluoil.com.au/products/automotive/transmission-fluid/cvt-fluid/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/CVT10_HighVisc_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/05-058-CVT-MULTISYN-MSDS.pdf"
+	},
+	"08-064": {
+		"page": "https://www.trubluoil.com.au/products/automotive/transmission-fluid/atf-le95/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/ATF_LE95_10W_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-064-AUTOMATIC-TRANSMISSION-FLUID-LE95.pdf"
+	},
+	"08-573": {
+		"page": "https://www.trubluoil.com.au/products/automotive/transmission-fluid/dex-iii/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/TruBlu_DXIII_Dex3-Auto-Trans-Fluid_BLANK.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-573-SDS-ATF-Dex-III-21-Nov-2022-1.pdf"
+	},
+	"08-572": {
+		"page": "https://www.trubluoil.com.au/products/automotive/transmission-fluid/atf-dexron-6/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/dex6_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-572-ATF-Dex-VI.pdf"
+	},
+	"08-570": {
+		"page": "https://www.trubluoil.com.au/products/automotive/transmission-fluid/multisyn-atf/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/atf_multisyn_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-570-ATF-Multisyn-1.pdf"
+	},
+	"08-072": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/gl4-80w/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/RXGear_GL4_80w_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-072-RX-Gear-Oil-GL4-80W.pdf"
+	},
+	"RX-GEAR-OIL-GL4-75W80": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl4-75w80/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RXGear_GL4_75w80_bottle.png"
+	},
+	"08-070": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl4-75w90/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RXGear_GL4_75w90_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/08-070-SDS-RX-Gear-Oil-GL4-75W90-5-August-2022.pdf"
+	},
+	"RX-GEAR-OIL-GL5-75W90": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl5-75w90/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RXGear_GL5_75w90_bottle.png"
+	},
+	"RX-GEAR-OIL-GL5-80W90": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl5-80w90/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RXGear_GL5_80w90_bottle.png"
+	},
+	"RX-GEAR-OIL-GL5-85W140": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl5-85w140/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RXGear_GL5_85w140_bottle.png"
+	},
+	"08-569": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oil-gl5-80w140-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/RXGear_GL5_80w140_Synthetic_bottle-1.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-569-RX-Synthetic-80w140-Gear-Oil.pdf"
+	},
+	"RX-LIMITED-SLIP-GL5-LS90": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oils-gl5-ls90/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RxGearOil_LS90_GL5_bottle.png"
+	},
+	"RX-LIMITED-SLIP-GL5-LS140": {
+		"page": "https://www.trubluoil.com.au/products/automotive/gear-oil/rx-gear-oils-gl5-ls140/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/RxGearOil_LS140_GL5_bottle.png"
+	},
+	"COOL50.RED": {
+		"page": "https://www.trubluoil.com.au/products/automotive/coolant/coolant-premix-50/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2026/10/Coolant-50-50-Premix-Red-e1791251260772.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2026/10/COOL50.RED_.-EXTENDED-LIFE-RED-COOLANT-50-50-PREMIX-SDS.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2026/10/COOL50.GREEN_.-Extended-Life-Green-Coolant-50-50-Premix-SDS.pdf",
+				"label": "Material Safety Data Sheet – Coolant 50/50 Premix Green"
+			}
+		]
+	},
+	"08-090": {
+		"page": "https://www.trubluoil.com.au/products/automotive/coolant/coolant-concentrate/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/ExtendedLifeRedCoolantConcentrate_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-090-SDS-Extended-Life-Coolant.pdf"
+	},
+	"08-088": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/303-spray-lube/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/303spraylube1-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-088-SPRAYLUBE-303.pdf"
+	},
+	"08-093": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/arctic-defence/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/arcticdefence_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-093-Artic-Defence.pdf"
+	},
+	"BF.T": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/brake-fluid/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/brakeFluid_DOT4_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/BF.T-Full-stop-Brake-Fluid-Dot-4-SDS.pdf"
+	},
+	"DIESEL-FUEL-CONDITIONER": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/diesel-fuel-conditioner/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/dieselfuelconditioner_bottle.png"
+	},
+	"08-024": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/engine-flush/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/engineflush_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-024-ENGINE-FLUSH-MMP-Industrial.pdf"
+	},
+	"08-022": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/fuel-saver/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/fuelsave_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-022_Fuel-Saver.pdf"
+	},
+	"OIL-STABILISER-T-O-S": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/oil-stabiliser/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/oil-stabilizer-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/MSDS-TRU-BLU-OIL-STABILISER.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/Oil-Stabilizer-treatment-ratios.pdf",
+				"label": "Oil Stabiliser Treatment Ratios"
+			}
+		]
+	},
+	"08-085": {
+		"page": "https://www.trubluoil.com.au/products/automotive/other-automotive/upper-cylinder-lube/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UCL_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-085-Upper-Cylinder-Lube.pdf"
+	},
+	"CI4.1540": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-diesel-engine-oil/ci-4sl/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CI-4_SL_15w40.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/CI4.1540.-UNI-B-15W40-CI4SL-SDS.pdf"
+	},
+	"08-031": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-diesel-engine-oil/ch4sl/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CH-4_SL_15w40.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-031-UNI-B-CH-4SL-15W40-SP.pdf"
+	},
+	"08-027": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-diesel-engine-oil/cf4sl/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CF-4_SL_15w40.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-027-UNI-B-CF-4-SL-10w30-15W40-20W50.pdf"
+	},
+	"08-038": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-diesel-engine-oil/lister-15w40/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CC_Lister_15w40.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-038-UNI-B-15w40-CC-LISTER-1.pdf"
+	},
+	"08-013": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-diesel-engine-oil/cd-extra-series/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CD_Extra.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-013-SDS-CD-Extra-Diesel-Engine-Oil.pdf"
+	},
+	"08-570-2": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/atf-multisyn-heavy-duty/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/09/08-570-SDS-ATF-Multisyn-Heavy-Duty-1-August-2022.pdf"
+	},
+	"08-615": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-gear-oil/tru-blu-roadranger-sae-50/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/12/RoadRangerSAE50_Synth_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/12/08-615-Roadranger-SAE50.pdf"
+	},
+	"08-177": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-final-drive-and-axle-oils/drive-axle-fd-1/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/02/08-177-Drive-Axel-FD-1.pdf"
+	},
+	"AG10WTO4.T": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-final-drive-and-axle-oils/to4-transhift-plus-10-30-50-60/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/02/AG10WTO4.T-TRANS-SHIFT-PLUS-SAE10W-SDS.pdf"
+	},
+	"T-O-4-TRANS-SHIFT-CAT-FULL-SYNTHETIC-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/transport-sector/transport-final-drive-and-axle-oils/to4-transshift-cat-full-synthetic-series/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-TRANS-SHIFT-T.O-4-Synthetic.pdf"
+	},
+	"DURO-EL-HYDRAULIC-OIL-ISO-32": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-el-hydraulic-oil/duro-el-hydraulic-oil-iso-32/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_EL_32_Hydraulic_Oil.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/DUROEL32.-Duro-EL-Hydraulic-Oil-ISO32-SDS.pdf"
+	},
+	"DUROEL46.T": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-el-hydraulic-oil/duro-el-hydraulic-oil-iso-46/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_EL_46_Hydraulic_Oil.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/DUROEL46.T-Duro-EL-Hydraulic-Oil-ISO-46-SDS.pdf"
+	},
+	"DUROEL68.T": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-el-hydraulic-oil/duro-el-hydraulic-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_EL_68_Hydraulic_Oil.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/DUROEL68.T-Duro-EL-Hydraulic-Oil-ISO68-SDS.pdf"
+	},
+	"08-301": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-32/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro32Ultra_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-301-Duro-Hydraulic-Oil-ISO-32.pdf"
+	},
+	"08-302": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-46/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro46_Ultra_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/09/08-302-Duro-Hydraulic-Oil-ISO-46-1.pdf"
+	},
+	"08-068": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro68_Ultra_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-068-Duro-Ultra-Hydraulic-Oil-ISO-68.pdf"
+	},
+	"08-304": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro100_Ultra_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/09/08-304-Duro-Hydraulic-Oil-ISO-100.pdf"
+	},
+	"DURO-ULTRA-HYDRAULIC-OIL-ISO-150": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-150/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro150_Ultra_bottle.png"
+	},
+	"DURO-ULTRA-HYDRAULIC-OIL-ISO-320": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-ultra-hydraulic-oil/duro-ultra-hydraulic-oil-iso-320/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Duro320_Ultra_bottle.png"
+	},
+	"DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-32": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-hvi-hitemp-hydro-oil/duro-hvi-hydraulic-oil-iso-32/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_32_HVI_HiTemp_Hydraulic_Oil.jpg"
+	},
+	"DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-46": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-hvi-hitemp-hydro-oil/duro-hvi-hydraulic-oil-iso-46/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_46_HVI_HiTemp_Hydraulic_Oil.jpg"
+	},
+	"DUROHVI68.T": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-hvi-hitemp-hydro-oil/duro-hvi-hydraulic-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_68_HVI_HiTemp_Hydraulic_Oil.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/DUROHVI68.T-Duro-HVI-Hydraulic-Oil-ISO68-SDS.pdf"
+	},
+	"DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-100": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-hvi-hitemp-hydro-oil/duro-hvi-hydraulic-oil-iso-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Duro_100_HVI_HiTemp_Hydraulic_Oil.jpg"
+	},
+	"DURO-ZF-HYDRAULIC-OIL": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/duro-zinc-free-hydraulic-oil/duro-zf-hydraulic-oil/"
+	},
+	"ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-46": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/biodegradable-hydraulic-oil/envirol-duro-bio-degradable-hydraulic-oil-hvi-iso-46/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Envirol_Duro_46.jpg"
+	},
+	"ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-68": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/biodegradable-hydraulic-oil/envirol-duro-bio-degradable-hydraulic-oil-hvi-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/Envirol_Duro_68.jpg"
+	},
+	"08-190": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/fire-resistant-hydraulic-fluid/aerolene-shf220-hydraulic-fluid/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-190-AEROLENE-SHF-220.pdf"
+	},
+	"08-505": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/fire-resistant-hydraulic-fluid/hydraulic-fluid-fyrquel/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/09/08-505-Fyrquel-EHC.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-170-Fyrquel-220.pdf",
+				"label": "Material Safety Data Sheet – Fyrquel 220"
+			},
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-507-Fyrquel300.doc.pdf",
+				"label": "Material Safety Data Sheet – Fyrquel 300"
+			}
+		]
+	},
+	"GLYCOSAFE-HYDRAULIC-FLUID": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/fire-resistant-hydraulic-fluid/hydraulic-fluid-glycosafe/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Glycosafe.pdf"
+	},
+	"08-547": {
+		"page": "https://www.trubluoil.com.au/products/hydraulic-oil/food-grade-hydraulic-oil/food-armor-hydraulic-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/08-547-Food-Armor-Hydraulic-Oils-MSDS.pdf"
+	},
+	"08-108": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-iso-15/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TruBlu_Turcom15.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-108-SDS-Turcom-15-and-22-8th-July-2022.pdf"
+	},
+	"08-351": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-compressor-oil-iso-32/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Turcom32.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-351-Turcom-Compressor-Oil-ISO-32-1.pdf"
+	},
+	"TURCOM-COMPRESSOR-OIL-ISO-46": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-compressor-oil-iso-46/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Turcom46.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/T46.-Turcom-46-Air-Compressor-Oil-SDS.pdf"
+	},
+	"08-353": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-compressor-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Turcom68.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-353-Turcom-Compressor-Oil-ISO-68-1.pdf"
+	},
+	"08-354": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-compressor-oil-iso-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/TruBlu_Turcom100.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-354-Turcom-Compressor-Oil-ISO-100.pdf"
+	},
+	"08-355": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-compressor-oil/turcom-compressor-oil-iso-150/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2018/02/TruBlu_Turcom150.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/02/08-355-Turcom-Compressor-Oil-ISO-150.pdf"
+	},
+	"08-189": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-sapphire-synthetic/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-189-Turcom-Sapphire-Syn-R-ISO46-ISO68.pdf"
+	},
+	"T100.T": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/turcom-100-ultra-air-compressor-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/10/T100.T-TURCOM-100-ULTRA-AIR-COMPRESSOR-OIL-SDS.pdf"
+	},
+	"COMPROIL": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/comproil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/COMPROIL.-Comproil-HV-4000-SDS.pdf"
+	},
+	"KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-32": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/kelcomp-n32-refrigeration-compressor-oil/"
+	},
+	"KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-68": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-compressor-oil/kelcomp-n68-refrigeration-compressor-oil/"
+	},
+	"08-000": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_068.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/08-000-SDS-Delta-22-July-2022.pdf"
+	},
+	"08-000-2": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_100.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/08-000-SDS-Delta-22-July-2022.pdf"
+	},
+	"DEL150.T": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-150/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_150.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/DEL150.T-DELTA-Industrial-Gear-Oil-ISO-150-SDS.pdf"
+	},
+	"08-000-3": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-220/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_220.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/08-000-SDS-Delta-22-July-2022.pdf"
+	},
+	"08-000-4": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-320/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_320.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/08-000-SDS-Delta-22-July-2022.pdf"
+	},
+	"08-000-5": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-460/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_460.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/08-000-SDS-Delta-22-July-2022.pdf"
+	},
+	"DELTA-INDUSTRIAL-GEAR-OIL-ISO-680": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-industrial-gear-oil-iso-680/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_Delta_Gear_680.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/DEL680.-DELTA-Industrial-Gear-Oil-ISO-680-SDS.pdf"
+	},
+	"08-178": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/manufacturing-industrial-gear-oil/delta-sapphire-pao-industrial-gear-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/03/08-178-DELTA-SAPPHIRE-PAO-INDUSTRIAL-GEAR-OIL.pdf"
+	},
+	"INDO-MACHINE-OIL-ISO-22": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-22/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/TruBlu_INDO22_Indo-22-Industrial-Circulating-Oil_BLANK.png"
+	},
+	"INDO-MACHINE-OIL-ISO-32": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-32/"
+	},
+	"INDO-MACHINE-OIL-ISO-46": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-46/"
+	},
+	"INDO-MACHINE-OIL-ISO-68": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-68/"
+	},
+	"INDO-MACHINE-OIL-ISO-100": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-100/"
+	},
+	"INDO-MACHINE-OIL-ISO-150": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-150/"
+	},
+	"08-114": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-220/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2020/02/08-114-Indo-Machine-Oil-ISO-220.pdf"
+	},
+	"INDO-MACHINE-OIL-ISO-320": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/machine-oil/indo-machine-oil-iso-320/"
+	},
+	"KWIKKUT-III-ISO-22": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/metal-working-lube/neat-cutting-oil/kwikkut-III-iso-22/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/KwikKut-111-08-129.pdf"
+	},
+	"08-029": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/metal-working-lube/neat-cutting-oil/kwikkut-31w-iso-32/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-029-Kwikkut-31W.pdf"
+	},
+	"KWIKKUT-33-ISO-46": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/metal-working-lube/neat-cutting-oil/kwikkut-33-iso-46/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/KWIK33.-KWIKKUT-33-NEAT-CUTTING-OIL-SDS.pdf"
+	},
+	"KOOLKUT-EP-II": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/metal-working-lube/soluble-cutting-oil/koolkut-ep-ii/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/koolkut_epII-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/KKEPII.-KOOLKUT-EP-II-SDS.pdf"
+	},
+	"08-136": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/metal-working-lube/soluble-cutting-oil/koolkut-s/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-136-KoolKut-S.pdf"
+	},
+	"08-122": {
+		"page": "https://www.trubluoil.com.au/products/manufacturing-industrial/way-lubricants/tab-68-to-220/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TAB68_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-122-TAB-46-68-220.pdf"
+	},
+	"08-032": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-diesel-engine-oil/ci-4sl-semi-synthetic/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CI-4_SL_10w40_SemiSyn.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-032-CI-4SL-10w40-15W40-20W50-1.pdf"
+	},
+	"AGRITRANS-GL-4-UTTO-10W30": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agritrans-utto/gl-4-utto-10w30/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/AgritransPlus10w30.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/AG1030.-Agritrans-GL4-10w30-SDS.pdf"
+	},
+	"08-050": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agritrans-utto/gl-4-utto-15w30/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/AgritransPlus15w30.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-050-Agritrans-GL4-Series.pdf"
+	},
+	"DURO-5-TO-22": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-hydraulic-oil/duro-5-to-22/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-DURO-HYDRAULIC-OIL-5-15-22.pdf"
+	},
+	"DURO-32-TO-68": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-hydraulic-oil/duro-32-to-68/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/MSDS-Duro-Hydraulic-Oil.pdf"
+	},
+	"DURO-100-TO-320": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-hydraulic-oil/duro-100-to-320/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/MSDS-Duro-Hydraulic-Oil.pdf"
+	},
+	"08-117": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-vacuum-pump-oil/red-vacuum-pump-oil-iso-68/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/VacuumPumpOilISO68.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/03/08-117-Vacuum-Pump-Oil-V2.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-723-SDS-Vacuum-Pump-Oil-Semi-Synthetic-ISO-68-5-August-2022.pdf",
+				"label": "Safety Data Sheet – Vacuum Pump Oil Semi Synthetic ISO 68 (5 August 2022)"
+			}
+		]
+	},
+	"08-117-2": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-vacuum-pump-oil/vacuum-pump-oil-iso-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/VacuumPumpOilISO100.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/06/08-117-SDS-Vacuum-Pump-Oil.pdf"
+	},
+	"08-117-3": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-vacuum-pump-oil/vacuum-pump-oil-iso-68/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2023/08/08-117-SDS-Vacuum-Pump-Oil.pdf"
+	},
+	"FARMALL-STOU-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-farmallstou/farmall-stou-series/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/FARMALL-STOU-CF-4SF-15W40-08-052.pdf"
+	},
+	"08-052": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-farmallstou/farmall-stou-cf-4-sf-10w30/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/FarmallSTOU_CF4_10w30.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-052-FARMALL-STOU-CF-4SF.pdf"
+	},
+	"08-052-2": {
+		"page": "https://www.trubluoil.com.au/products/agriculture/agriculture-farmallstou/farmall-stou-cf-4-sf-15w40/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/07/FarmallSTOU_CF4_15w40.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-052-FARMALL-STOU-CF-4SF.pdf"
+	},
+	"OB40-STROKER": {
+		"page": "https://www.trubluoil.com.au/products/marine/ob40/ob40-stroker/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/10/strokerOB40-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/10/OB40-2-STROKE-OIL-08-010.pdf"
+	},
+	"08-555": {
+		"page": "https://www.trubluoil.com.au/products/marine/ob40/ob40-2-stroke-semi-synthetic/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-555-OB40-2-STROKE-OIL-Semi-Synth.pdf"
+	},
+	"08-049": {
+		"page": "https://www.trubluoil.com.au/products/marine/ob40-4-stroke-10w40/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-049-Stroker-Marine-OB-4-Stroke.pdf"
+	},
+	"STROKER-TPE-15-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/marine/trunk-piston-engine-oil/stroker-tpe-15-series/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Stroker-TPE-Series.pdf"
+	},
+	"STROKER-TPE-4012F": {
+		"page": "https://www.trubluoil.com.au/products/marine/trunk-piston-engine-oil/stroker-tpe-4012f/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Stroker-TPE-Series.pdf"
+	},
+	"STROKER-TPE-4030F": {
+		"page": "https://www.trubluoil.com.au/products/marine/trunk-piston-engine-oil/stroker-tpe-4030f/"
+	},
+	"STROKER-TPE-30-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/marine/trunk-piston-engine-oil/stroker-tpe-30-series/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Stroker-TPE-Series.pdf"
+	},
+	"08-069": {
+		"page": "https://www.trubluoil.com.au/products/marine/marine-gear-oil/ob90-marine-gear-oil-80w90/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/09/08-069-Stoker-Marine-Gear-Oil-GL5-OB90.pdf"
+	},
+	"08-076": {
+		"page": "https://www.trubluoil.com.au/products/marine/marine-gear-oil/rx-marine-gear-oil-full-synthetic-80w/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-076-RX-GL4-GEAR-OIL-80W1.pdf"
+	},
+	"STROKER-MARINE-STERN-TUBE-OIL": {
+		"page": "https://www.trubluoil.com.au/products/marine/marine-stern-tube-oil/stroker-marine-stern-tube-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/STERNTUBEHS.-MARINE-STROKER-STERN-TUBE-HS-SDS.pdf"
+	},
+	"BIODEGRADABLE-STERN-TUBE-220": {
+		"page": "https://www.trubluoil.com.au/products/marine/marine-stern-tube-oil/stern-tube-oil-bio-220/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2026/07/ENVIROLSTERNTUBE220-BIO-DEGRADABLE-STERN-TUBE-220-SDS.pdf"
+	},
+	"08-078": {
+		"page": "https://www.trubluoil.com.au/products/marine/oil-waterproofer/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/oil-water-proofer-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-078-Oil-Water-Proofer.pdf"
+	},
+	"CHAIN-AND-BAR-HEAVY-ISO-150": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-chain-and-bar-oil/chain-bar-heavy-iso-150/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/ChainBar150.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/CB150.-SDS-Chain-Bar-150.pdf"
+	},
+	"08-099": {
+		"page": "https://www.trubluoil.com.au/products/timber/timber-chain-bar-oil/chain-bar-biodegradable-150/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/ChainBar150BIO.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-099-Bio-Chain-and-Bar.pdf"
+	},
+	"CHAIN-AND-BAR-OIL-220": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-chain-and-bar-oil/chain-bar-oil-220/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/ChainBar220.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/CB220.-Chain-Bar-Oil-220-SDS.pdf"
+	},
+	"CHAIN-AND-BAR-HEAVY-DUTY-ISO-320": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-chain-and-bar-oil/chain-bar-heavy-duty-iso-320/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/ChainBar320.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/CHAIN-BAR-OIL-08-121.pdf"
+	},
+	"CHAIN-AND-BAR-100": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-chain-and-bar-oil/chain-bar-100/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/ChainBar100.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/CB100.-Chain-and-Bar-Oil-100-SDS.pdf"
+	},
+	"08-157": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-2-stroke-oil/ts40-fd-semi-synthetic-2-stroke/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/2stroke_FD_Semi_Synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/03/08-157-TS40-FD-2-STROKE-OIL-1.pdf"
+	},
+	"08-731": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-2-stroke-oil/ts40-fd-synthetic-2-stroke/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/12/TS40_FD_synthetic_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/07/08-731-TS40-FD-2-Stroke-Oil-Full-Synthetic.pdf"
+	},
+	"TS40-FD-PROSYN-2-STROKE": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-2-stroke-oil/ts40-fd-prosyn-2-stroke/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2018/03/2stroke_FD_Synthetic_pro_bottle.png"
+	},
+	"08-732": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-2-stroke-oil/ts40-fc-semi-synthetic-2-stroke/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2018/04/TS40_2Stroke_FC_SemiSyn.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/07/08-732-TS40-FC-2-Stroke-Oil.pdf"
+	},
+	"08-628": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-2-stroke-oil/ts40-fb-semi-synthetic-2-stroke/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TS40_2Stroke_FB_SemiSyn.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-628-SDS-TS40-FB-2-Stroke-Oil-1.pdf"
+	},
+	"08-156": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-4-stroke-oil/4-stroke-multi-10w30-mower-oil/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/MowerOil_10w30_4Stroke_Multi.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2018/06/08-156-Mower-Oil-SLCF-10W30.pdf"
+	},
+	"08-550": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-4-stroke-oil/mower-oil-sae-30/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MowerOil_SAE30_4Stroke.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-550-SDS-Mower-Oil-4-Stroke-SAE-30-5th-August-2022.pdf"
+	},
+	"MOWER-OIL-SAE-30-SEMI-SYNTHETIC": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/garden-4-stroke-oil/mower-oil-sae-30-semi-synthetic/"
+	},
+	"SL.550.SYN": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/synthetic-hydro-fluid-15w50-3/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/HydroFluid_bottle-1.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/05/SL.550.SYN_.-SX-MAX-HYDRO-FLUID-5W50-SLCF-SYNTHETIC-ENGINE-OIL-PDS.pdf"
+	},
+	"FILTER-OIL": {
+		"page": "https://www.trubluoil.com.au/products/garden-care/filter-oil-light/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/03/filteroil_light-300x300.jpg"
+	},
+	"HEAVY-HAUL-204009-5": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/diesel-generators/heavy-haul-2040095/"
+	},
+	"HEAVY-HAUL-204013": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/diesel-generators/heavy-haul-204013/"
+	},
+	"HEAVY-HAUL-4013": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/diesel-generators/heavy-haul-4013/"
+	},
+	"HEAVY-HAUL-4013-6": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/diesel-generators/heavy-haul-40136/"
+	},
+	"08-188": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/turbine-fluid/turcom-turbine-oil-iso-46/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/03/08-188-Turcom-Turbine-Oil-ISO46-1.pdf"
+	},
+	"08-187": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/turbine-fluid/turcom-synthetic-turbine-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/03/08-187-Turcom-Synthetic-Turbine-Oil-1.pdf"
+	},
+	"08-557": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/turbine-fluid/turcom-syn-150-hp/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-557-TURCOM-SYN-150-HP-MSDS.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/Turcom-TURBINE-OIL-32-46-68-150.pdf",
+				"label": "Material Safety Data Sheet – Turcom Turbine Oil 32 46 68 150"
+			}
+		]
+	},
+	"08-035A": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/gas-generators/la-gas-40-cf/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/12/08-035A-UNI-B-LA-GAS-SAE-40-CF.pdf"
+	},
+	"LA-GAS-CF-15W40": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/gas-generators/la-gas-cf-15w40/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/12/MSDS-UNI-B-CF-15W40-08-035A.pdf"
+	},
+	"THERMINOL-55": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/heat-transfer-fluid/therminol-55/"
+	},
+	"THERMINOL-59": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/heat-transfer-fluid/therminol-59/"
+	},
+	"08-197": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/heat-transfer-fluid/therminol-66/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-197-SDS-Therminol-66-12-September-2022.pdf"
+	},
+	"THERMINOL-VP-1": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/heat-transfer-fluid/therminol-vp-1/"
+	},
+	"THERMINOL-XP": {
+		"page": "https://www.trubluoil.com.au/products/refining-and-power-generation/heat-transfer-fluid/therminol-xp/"
+	},
+	"08-037": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-diesel-engine-oil/ci-4sl-high-ash/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/UniB_CI-4_SL_15w40_HighAsh.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-037-UNI-B-CI-4SL-15W40-HIGH-ASH.pdf"
+	},
+	"T-O-4-TRANS-SHIFT-10-30-50-60": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-powershift-transmission-fluid-to4/trans-shift-10-30-50-60/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/trans_shift_sae30_TO4-300x300.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/AG30WTO4.-T.O.4-Trans-Shift-CAT-SAE-30-SDS.pdf",
+		"docs": [
+			{
+				"url": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/AG50WTO4.-T.O.4-Trans-Shift-CAT-SAE-50-SDS.pdf",
+				"label": "Satefy Data Sheet – T.O.4 Trans Shift (CAT) SAE 50 – SDS (24th March 2025)"
+			}
+		]
+	},
+	"TRANS-DRIVE-T-O-4-80W110": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-powershift-transmission-fluid-to4/trans-drive-to4-80w110/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Trans-Drive-80W110.pdf"
+	},
+	"08-186": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/rock-drill-oil-iso-100/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-186-Pneumatic-Tool-Rock-Drill-Oil.pdf"
+	},
+	"ROCK-DRILL-OIL-ISO-150": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/rock-drill-oil-iso-150/"
+	},
+	"ROCK-DRILL-OIL-ISO-320": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/rock-drill-oil-iso-320/"
+	},
+	"ROCK-DRILL-OIL-ISO-320-WITH-MOLY": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/rock-drill-oil-iso-320-with-moly/"
+	},
+	"TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-150": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/bio-rock-drill-oil/tru-blu-envirol-biodegradable-rock-drill-oil-iso-150/"
+	},
+	"TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-320": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-rockdrilloil/bio-rock-drill-oil/tru-blu-envirol-biodegradable-rock-drill-oil-iso-320/"
+	},
+	"HAMMER-OIL-320-WITHOUT-MOLY": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/hammer-oil/hammer-oil-320-without-moly/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/06/HMOIL320.-Hammer-Oil-320-Without-Moly-SDS.pdf"
+	},
+	"HAMMER-OIL-320-WITH-MOLY": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/hammer-oil/hammer-oil-320-with-moly/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/06/HMOILM320.-Hammer-Oil-320-With-Moly-SDS.pdf"
+	},
+	"HAMMER-OIL-460-WITHOUT-MOLY": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/hammer-oil/hammer-oil-460-without-moly/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/06/HMOIL460.-Hammer-Oil-460-Without-Moly-SDS.pdf"
+	},
+	"08-109": {
+		"page": "https://www.trubluoil.com.au/products/mining-and-construction/mining-construction-compressor-oil/turcom-32-220/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-109-TURCOM-COMPRESSOR-OIL.pdf"
+	},
+	"08-057": {
+		"page": "https://www.trubluoil.com.au/products/timber/saw-blade-oil/tru-blu-saw-blade-oil-mineral-f1/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/10/08-057-Tru-Blu-Saw-Blade-Oil-Mineral-F1.pdf"
+	},
+	"BIODEGRADABLE-SAW-BLADE-OIL": {
+		"page": "https://www.trubluoil.com.au/products/timber/saw-blade-oil/biodegradable-saw-blade-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/ENVIROLSAW.-SAW-BLADE-BIO-DEGRADEABLE-ENVIRO-OIL-SDS.pdf"
+	},
+	"08-196": {
+		"page": "https://www.trubluoil.com.au/products/timber/log-end-sealer-wax/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-196-SDS-Log-End-Sealer.pdf"
+	},
+	"BIODEGRADABLE-LOG-END-SEALER": {
+		"page": "https://www.trubluoil.com.au/products/timber/log-end-sealer-biodegradable/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2025/06/ENVIROLLOG.-LOG-END-SEALER-BIO-DEGRADABLE-SDS.pdf"
+	},
+	"STEAM-CYLINDER-OIL": {
+		"page": "https://www.trubluoil.com.au/products/speciality/steam-cylinder-oil/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/MSDS-Steam-Cylinder-Oil-1.pdf"
+	},
+	"TURCOM-TURBINE-OIL-SERIES": {
+		"page": "https://www.trubluoil.com.au/products/speciality/turcom-turbine-oil-series/"
+	},
+	"08-123": {
+		"page": "https://www.trubluoil.com.au/products/automotive/automotive-motorcycle/chain-lube/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-123-Chain-Lube.pdf"
+	},
+	"08-142": {
+		"page": "https://www.trubluoil.com.au/products/speciality/trublu-degreaser/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-142-Solvent-Degreaser.pdf"
+	},
+	"08-629": {
+		"page": "https://www.trubluoil.com.au/products/speciality/bio-degreaser/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/03/biodegreaser_bottle.png",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/03/08-629-Water-Based-Degreaser.pdf"
+	},
+	"08-116": {
+		"page": "https://www.trubluoil.com.au/products/speciality/heat-transfer-oil-22-32-46/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/11/08-116-Heat-Transfer-Oil.pdf"
+	},
+	"08-146": {
+		"page": "https://www.trubluoil.com.au/products/speciality/de-watering-fluid/",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2017/01/08-146-SDS-De-Watering-Fluid.pdf"
+	},
+	"HEAVY-HAUL-4009-1": {
+		"page": "https://www.trubluoil.com.au/products/speciality/speciality-locomotive/heavy-haul-4009-1/"
+	},
+	"UHTEP-MULTI-PURPOSE-WINTER-GREASE": {
+		"page": "https://www.trubluoil.com.au/products/grease/uhtep-winter-grease/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TruBlu_UHTEP_Winter_Grease.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TRU-BLU-UHTEP-GREASE-08-094095.pdf"
+	},
+	"UHTEP-MULTI-PURPOSE-SUMMER-GREASE": {
+		"page": "https://www.trubluoil.com.au/products/grease/uhtep-summer-grease/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TruBlu_UHTEP_Summer_Grease.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/TRU-BLU-UHTEP-GREASE-08-094095.pdf"
+	},
+	"08-151": {
+		"page": "https://www.trubluoil.com.au/products/grease/tru-blu-lith-ep2-brown-grease/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2017/01/LithEP2_BrownGrease.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/08-151-Tru-Blu-Lith-EP2-Brown-Grease.pdf"
+	},
+	"BENTONITE": {
+		"page": "https://www.trubluoil.com.au/products/grease/bentonite/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/BentoniteGrease.jpg"
+	},
+	"08-098": {
+		"page": "https://www.trubluoil.com.au/products/grease/xep-222-blue-multipurpose/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/XEP222_grease.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-098-XEP222-Multi-Purpose-Blue-2-Grease.pdf"
+	},
+	"XPM-GREASE": {
+		"page": "https://www.trubluoil.com.au/products/grease/xpm-grease/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/XPMgrease.jpg"
+	},
+	"08-638": {
+		"page": "https://www.trubluoil.com.au/products/grease/xpt-2-red-grease/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/XPT2_grease.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2015/12/08-638-SDS-XPT-2-Grease.pdf"
+	},
+	"HI-MELT-2": {
+		"page": "https://www.trubluoil.com.au/products/grease/hi-melt-grease/"
+	},
+	"SEMI-FLUID-GREASE": {
+		"page": "https://www.trubluoil.com.au/products/grease/semifluid-grease/"
+	},
+	"COPPER-ANTI-SEIZE": {
+		"page": "https://www.trubluoil.com.au/products/grease/copper-anti-seize-grease/"
+	},
+	"08-563": {
+		"page": "https://www.trubluoil.com.au/products/grease/food-armor/",
+		"image": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/FoodArmorFM1.jpg",
+		"sds": "https://www.trubluoil.com.au/wp-content/uploads/2016/08/08-563-Food-Armor-Aluminium-Complex-Grease-FM1-FM2.pdf"
+	}
+}

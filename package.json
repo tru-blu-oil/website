@@ -15,7 +15,13 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"lint": "prettier --check .",
-		"format": "prettier --write ."
+		"format": "prettier --write .",
+		"cms": "docker compose -f cms/docker-compose.yml up -d",
+		"cms:stop": "docker compose -f cms/docker-compose.yml down",
+		"cms:schema": "docker compose -f cms/docker-compose.yml exec -T directus node cli.js schema apply --yes /directus/snapshot.yaml",
+		"cms:snapshot": "docker compose -f cms/docker-compose.yml exec -T directus node cli.js schema snapshot --format yaml | sed \"/^version: 1/,\\$!d\" > cms/snapshot.yaml",
+		"cms:pull": "node scripts/cms.js pull",
+		"cms:push": "node scripts/cms.js push"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
@@ -31,5 +37,8 @@
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
 		"vite": "^8.3.8"
+	},
+	"dependencies": {
+		"marked": "^18.4.1"
 	}
 }
