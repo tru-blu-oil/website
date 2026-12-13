@@ -58,10 +58,5 @@
 		"slug": "grease",
 		"name": "Grease",
 		"sort_order": 12
-	},
-		{
-		"slug": "motorcycle-oil",
-		"name": "Motorcycle Oil",
-		"sort_order": 13
 	}
 ]

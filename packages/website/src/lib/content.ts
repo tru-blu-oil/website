@@ -33,6 +33,17 @@ export const subCategories = subCategoriesJson as SubCategory[];
 export const products = productsJson as Product[];
 const matrix = matrixJson as MatrixRow[];
 
+// Fail the build with a readable message if a product-matrix row points at something that doesn't exist.
+const badRows = matrix.flatMap((r, i) => {
+  const missing = [
+    !categories.some((c) => c.slug === r.category) && `category "${r.category}"`,
+    r.sub_category && !subCategories.some((s) => s.slug === r.sub_category) && `sub_category "${r.sub_category}"`,
+    r.product && !products.some((p) => p.code === r.product) && `product "${r.product}"`,
+  ].filter(Boolean);
+  return missing.length ? [`  row ${i + 1}: no ${missing.join(', no ')}`] : [];
+});
+if (badRows.length) throw new Error(`content/product-matrix.json refers to things that don't exist:\n${badRows.join('\n')}`);
+
 const find = <T extends Listed>(list: T[], slug?: string) => list.find((x) => x.slug === slug);
 const bySort = (a: Listed, b: Listed) => (a.sort_order ?? Infinity) - (b.sort_order ?? Infinity) || a.name.localeCompare(b.name);
 const distinct = <T>(xs: (T | undefined)[]) => [...new Set(xs)].filter((x): x is T => x != null);
