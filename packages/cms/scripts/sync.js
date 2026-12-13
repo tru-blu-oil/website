@@ -1,6 +1,6 @@
 // Sync product data between the local Directus CMS and packages/website/content/*.json (the copy the site builds from).
-//   node scripts/cms.js pull   Directus -> packages/website/content/*.json
-//   node scripts/cms.js push   packages/website/content/*.json -> Directus (replaces everything in Directus)
+//   pnpm cms:pull   Directus -> packages/website/content/*.json
+//   pnpm cms:push   packages/website/content/*.json -> Directus (replaces everything in Directus)
 // Product images and MSDSs are uploaded in Directus and synced to packages/website/content/products/ as
 // <code>.<ext> (image) and <code>.pdf (MSDS), which is what the site builds from.
 import fs from 'node:fs';
@@ -9,7 +9,7 @@ import path from 'node:path';
 const BASE = process.env.DIRECTUS_URL ?? 'http://localhost:8055';
 const env = Object.fromEntries(
 	fs
-		.readFileSync(new URL('../cms/.env', import.meta.url), 'utf8')
+		.readFileSync(new URL('../.env', import.meta.url), 'utf8')
 		.split('\n')
 		.filter((l) => l.includes('='))
 		.map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim()])
@@ -53,9 +53,9 @@ const TABLES = [
 	}
 ];
 
-const file = (name) => new URL(`../packages/website/content/${name}.json`, import.meta.url);
+const file = (name) => new URL(`../../website/content/${name}.json`, import.meta.url);
 
-const FILES_DIR = new URL('../packages/website/content/products/', import.meta.url).pathname;
+const FILES_DIR = new URL('../../website/content/products/', import.meta.url).pathname;
 const MIME = {
 	png: 'image/png',
 	jpg: 'image/jpeg',
@@ -219,7 +219,7 @@ async function push() {
 
 const cmd = process.argv[2];
 if (cmd !== 'pull' && cmd !== 'push') {
-	console.error('Usage: node scripts/cms.js pull|push');
+	console.error('Usage: node scripts/sync.js pull|push');
 	process.exit(1);
 }
 ({ access_token: token } = await api('POST', '/auth/login', {

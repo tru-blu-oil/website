@@ -195,6 +195,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.2))(prettier@3.10.2)
 
+  packages/cms: {}
+
   packages/website:
     devDependencies:
       '@sveltejs/adapter-static':

@@ -1,15 +1,12 @@
 // One-off migration helper: download product images and SDS PDFs from the old WordPress site
 // into content/products/ using the <code>.<ext> naming convention. Skips files that already exist.
-//   node scripts/fetch-legacy-assets.js  (from the repo root)
+//   node packages/cms/scripts/fetch-legacy-assets.js
 import fs from 'node:fs';
 import path from 'node:path';
 
-const dir = new URL('../packages/website/content/products/', import.meta.url).pathname;
+const dir = new URL('../../website/content/products/', import.meta.url).pathname;
 const legacy = JSON.parse(
-	fs.readFileSync(
-		new URL('../packages/website/content/legacy-assets.json', import.meta.url),
-		'utf8'
-	)
+	fs.readFileSync(new URL('../../website/content/legacy-assets.json', import.meta.url), 'utf8')
 );
 const slug = (s) =>
 	s

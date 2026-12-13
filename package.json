@@ -10,12 +10,12 @@
 		"check": "pnpm --filter website check",
 		"lint": "prettier --check .",
 		"format": "prettier --write .",
-		"cms": "docker compose -f cms/docker-compose.yml up -d",
-		"cms:stop": "docker compose -f cms/docker-compose.yml down",
-		"cms:schema": "docker compose -f cms/docker-compose.yml exec -T directus node cli.js schema apply --yes /directus/snapshot.yaml",
-		"cms:snapshot": "docker compose -f cms/docker-compose.yml exec -T directus node cli.js schema snapshot --format yaml | sed \"/^version: 1/,\\$!d\" > cms/snapshot.yaml",
-		"cms:pull": "node scripts/cms.js pull",
-		"cms:push": "node scripts/cms.js push"
+		"cms": "pnpm --filter cms run up",
+		"cms:stop": "pnpm --filter cms run stop",
+		"cms:schema": "pnpm --filter cms run schema",
+		"cms:snapshot": "pnpm --filter cms run snapshot",
+		"cms:pull": "pnpm --filter cms run pull",
+		"cms:push": "pnpm --filter cms run push"
 	},
 	"devDependencies": {
 		"prettier": "^3.10.1",

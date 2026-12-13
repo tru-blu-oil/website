@@ -8,11 +8,10 @@ pnpm install
 pnpm dev
 ```
 
-| Folder              | What                                                           |
-| ------------------- | -------------------------------------------------------------- |
-| `packages/website/` | The SvelteKit site, and the `content/` it builds from          |
-| `cms/`              | Directus (Docker): schema snapshot, local database and uploads |
-| `scripts/`          | `cms.js` syncs Directus with `packages/website/content/`       |
+| Folder              | What                                                                                                                                         |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `packages/website/` | The SvelteKit site, and the `content/` it builds from                                                                                        |
+| `packages/cms/`     | Directus (Docker): schema snapshot, local database and uploads, and `scripts/sync.js`, which syncs Directus with `packages/website/content/` |
 
 Root scripts: `pnpm dev`, `build`, `preview`, `check` (run in the website package),
 `pnpm lint` / `format` (Prettier, whole repo), and the `pnpm cms:*` scripts below.
@@ -37,16 +36,16 @@ Extra documents (`<code>--<label>.pdf`) aren't in Directus yet, so add them to t
 
 ## Editing products in Directus
 
-Directus runs locally in Docker and stores its data in SQLite (`cms/database/data.db`) and
-uploads in `cms/uploads/`; neither is committed. The files in `packages/website/content/` are the source of
+Directus runs locally in Docker and stores its data in SQLite (`packages/cms/database/data.db`) and
+uploads in `packages/cms/uploads/`; neither is committed. The files in `packages/website/content/` are the source of
 truth that gets committed and built.
 
 First time:
 
 ```bash
-cp cms/.env.example cms/.env   # then set SECRET and an admin password
+cp packages/cms/.env.example packages/cms/.env   # then set SECRET and an admin password
 pnpm cms                    # start Directus on http://localhost:8055
-pnpm cms:schema             # create the collections from cms/snapshot.yaml
+pnpm cms:schema             # create the collections from packages/cms/snapshot.yaml
 pnpm cms:push               # load the content into Directus
 ```
 
@@ -61,8 +60,8 @@ pnpm cms:stop
 `cms:push` replaces everything in Directus, including uploaded files, with what's in `packages/website/content/`.
 Use it after pulling someone else's changes from git.
 
-If you change fields in Directus, run `pnpm cms:snapshot` and commit `cms/snapshot.yaml`.
-Then add the new field to `scripts/cms.js` and `packages/website/src/lib/content.ts`.
+If you change fields in Directus, run `pnpm cms:snapshot` and commit `packages/cms/snapshot.yaml`.
+Then add the new field to `packages/cms/scripts/sync.js` and `packages/website/src/lib/content.ts`.
 
 ### Data model
 
@@ -90,4 +89,4 @@ Pages follow the matrix: `/products/<category>/<sub-category>`, and each product
 The initial data was imported from the old WordPress site. Product codes were taken from the SDS
 file names where possible. Otherwise they were made from the product name, and these should be
 replaced with real codes. `content/legacy-assets.json` maps each code to its old image and PDF
-URLs, and `node scripts/fetch-legacy-assets.js` downloads them into `content/products/`.
+URLs, and `node packages/cms/scripts/fetch-legacy-assets.js` downloads them into `content/products/`.
