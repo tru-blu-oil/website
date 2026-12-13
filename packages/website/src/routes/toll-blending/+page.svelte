@@ -32,7 +32,7 @@
   <div class="grid gap-6 md:grid-cols-3">
     {#each points as pt (pt.title)}
       <div class="card p-8">
-        <span class="grid size-12 place-items-center rounded-xl bg-navy text-accent"><Icon name={pt.icon} class="size-6" /></span>
+        <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><Icon name={pt.icon} class="size-6" /></span>
         <h2 class="mt-6 font-display text-lg font-bold">{pt.title}</h2>
         <p class="mt-2 leading-7 text-slate-600">{pt.text}</p>
       </div>

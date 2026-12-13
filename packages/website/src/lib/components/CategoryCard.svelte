@@ -19,7 +19,7 @@
       <h3 class="font-display text-[15px] leading-tight font-bold text-white sm:text-lg">{category.name}</h3>
       <p class="mt-1 text-sm text-white/70">{count} product{count === 1 ? '' : 's'}</p>
     </div>
-    <span class="hidden size-9 shrink-0 place-items-center rounded-full bg-white/15 text-white backdrop-blur transition group-hover:bg-accent group-hover:text-navy-deep sm:grid">
+    <span class="hidden size-9 shrink-0 place-items-center rounded-full bg-white/15 text-white backdrop-blur transition group-hover:bg-accent group-hover:text-white sm:grid">
       <Icon name="arrowRight" class="size-4" />
     </span>
   </div>

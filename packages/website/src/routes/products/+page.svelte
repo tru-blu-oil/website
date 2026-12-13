@@ -9,7 +9,7 @@
 
 <svelte:head>
   <title>Products – Tru Blu Oil</title>
-  <meta name="description" content="Browse Tru-Blu Oil's {products.length} lubricants by industry, or search by product name or code." />
+  <meta name="description" content="Browse Tru-Blu Oil's {products.length} lubricants by industry, or search by product name." />
 </svelte:head>
 
 <PageHeader title="Our products" eyebrow="{products.length}+ lubricants, made in Australia" crumbs={[{ label: 'Products' }]}>

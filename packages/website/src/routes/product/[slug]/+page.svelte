@@ -35,7 +35,7 @@
 
 <svelte:head>
   <title>{p.name} – Tru Blu Oil</title>
-  <meta name="description" content="{p.name} ({p.code}) from Tru-Blu Oil{place ? `, ${(place.sub ?? place.category).name}` : ''}. Safety data sheet and specifications." />
+  <meta name="description" content="{p.name} from Tru-Blu Oil{place ? `, ${(place.sub ?? place.category).name}` : ''}. Safety data sheet and specifications." />
 </svelte:head>
 
 <div class="bg-white pt-20">
@@ -68,7 +68,6 @@
       <div>
         {#if place}<p class="eyebrow">{(place.sub ?? place.category).name}</p>{/if}
         <h1 class="mt-2 font-display text-3xl leading-tight font-bold sm:text-4xl">{p.name}</h1>
-        <p class="mt-3 inline-flex rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">Product code {p.code}</p>
 
         {#if sections.length > 1}
           <nav class="mt-8 flex flex-wrap gap-2" aria-label="On this page">
@@ -104,7 +103,7 @@
                 {#each docs as doc (doc.url)}
                   <li>
                     <a href={doc.url} target="_blank" rel="noopener" class="group flex items-center gap-4 card p-4 transition hover:shadow-md hover:ring-navy/20">
-                      <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-brand-red/10 text-brand-red"><Icon name="file" /></span>
+                      <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-accent/10 text-accent-dark"><Icon name="file" /></span>
                       <span class="min-w-0 flex-1 text-sm font-semibold text-ink group-hover:text-navy">
                         {doc.label}<span class="block text-xs font-normal text-slate-400">PDF</span>
                       </span>

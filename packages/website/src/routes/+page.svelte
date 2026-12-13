@@ -32,18 +32,18 @@
       cta: 'Browse the range',
     },
     {
-      icon: 'shield',
-      title: 'Industry certified',
-      text: 'Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.',
-      href: resolve('/about/[page]', { page: 'quality-policy-certification' }),
-      cta: 'Our certifications',
-    },
-    {
       icon: 'factory',
       title: 'Toll blending',
       text: 'Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.',
       href: resolve('/toll-blending'),
       cta: 'About toll blending',
+    },
+    {
+      icon: 'shield',
+      title: 'Industry certified',
+      text: 'Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.',
+      href: resolve('/about/[page]', { page: 'quality-policy-certification' }),
+      cta: 'Our certifications',
     },
   ];
 </script>
@@ -63,9 +63,9 @@
   <div class="absolute inset-0 z-0 bg-linear-to-r from-navy-deep/95 via-navy/75 to-navy/20"></div>
   <div class="absolute inset-x-0 bottom-0 z-0 h-40 bg-linear-to-t from-navy-deep/60 to-transparent"></div>
 
-  <div class="pointer-events-none relative z-30 container-x pt-28 pb-20">
+  <div class="pointer-events-none relative z-30 container-x pt-36 pb-20 lg:pt-40">
     <div class="pointer-events-auto max-w-2xl">
-      <p class="eyebrow !text-accent">Lubrication synergy</p>
+      <p class="eyebrow !text-sky">Lubrication synergy</p>
       <h1 class="mt-4 font-display text-4xl leading-[1.1] font-extrabold text-white sm:text-6xl">Blending lubricants in Australia since 1979</h1>
       <p class="mt-6 max-w-xl text-lg leading-8 text-white/80">
         Engine oils, hydraulic fluids, gear oils and greases, made in Melbourne by one of Australia’s largest independent blenders.
@@ -125,7 +125,7 @@
     <div class="mt-12 grid gap-6 md:grid-cols-3">
       {#each features as f (f.title)}
         <a href={f.href} class="group flex flex-col rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-200/70 transition hover:bg-white hover:shadow-lg">
-          <span class="grid size-12 place-items-center rounded-xl bg-navy text-accent"><Icon name={f.icon} class="size-6" /></span>
+          <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><Icon name={f.icon} class="size-6" /></span>
           <h3 class="mt-6 font-display text-xl font-bold">{f.title}</h3>
           <p class="mt-3 flex-1 leading-7 text-slate-600">{f.text}</p>
           {#if f.icon === 'shield' && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}

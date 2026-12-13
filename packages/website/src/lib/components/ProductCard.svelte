@@ -23,6 +23,5 @@
   <div class="flex flex-1 flex-col gap-1.5 border-t border-slate-100 p-4">
     <!-- One line; long names end in an ellipsis (the card's title shows the full name on hover). -->
     <h3 class="truncate font-display text-[15px] leading-snug font-semibold text-ink group-hover:text-navy">{product.name}</h3>
-    <p class="mt-auto pt-1 text-xs text-slate-400">Code {product.code}</p>
   </div>
 </a>

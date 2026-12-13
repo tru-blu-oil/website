@@ -4,19 +4,19 @@
   import { categories, productImage, products } from '#lib/content.ts';
   import Icon from './Icon.svelte';
 
-  // Searches product names and codes as you type; Enter opens the first result.
-  let { id = 'search', placeholder = 'Search by product name or code…' }: { id?: string; placeholder?: string } = $props();
+  // Searches product names as you type; Enter opens the first result.
+  let { id = 'search', placeholder = 'Search products…' }: { id?: string; placeholder?: string } = $props();
 
   let query = $state('');
   const results = $derived.by(() => {
     const q = query.trim().toLowerCase();
     if (q.length < 2) return [];
     return products
-      .filter((p) => `${p.name} ${p.code}`.toLowerCase().includes(q))
+      .filter((p) => p.name.toLowerCase().includes(q))
       .sort((a, b) => Number(!a.name.toLowerCase().startsWith(q)) - Number(!b.name.toLowerCase().startsWith(q)) || a.name.localeCompare(b.name))
       .slice(0, 8);
   });
-  const total = $derived(query.trim().length < 2 ? 0 : products.filter((p) => `${p.name} ${p.code}`.toLowerCase().includes(query.trim().toLowerCase())).length);
+  const total = $derived(query.trim().length < 2 ? 0 : products.filter((p) => p.name.toLowerCase().includes(query.trim().toLowerCase())).length);
   // A typed category name ("marine") also offers its page.
   const groups = $derived.by(() => {
     const q = query.trim().toLowerCase();
@@ -57,7 +57,6 @@
           </span>
           <span class="min-w-0">
             <span class="block truncate text-sm font-semibold text-ink">{p.name}</span>
-            <span class="block text-xs text-slate-400">Code {p.code}</span>
           </span>
         </a>
       {:else}

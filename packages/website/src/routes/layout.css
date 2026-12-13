@@ -7,10 +7,12 @@
   --color-navy: #262262;
   --color-navy-dark: #2f2e5e;
   --color-navy-deep: #1b1946;
-  --color-brand-red: #d7262c;
-  --color-accent: #83ca13;
-  --color-accent-dark: #6aa80c;
-  --color-gold: #ffd200;
+  /* Brand red, matched to the logo (#e81c44) but just dark enough for white text (4.6:1).
+     Used for buttons, underlines and bars; never as small text on navy. */
+  --color-accent: #e51b43;
+  --color-accent-dark: #c8173b;
+  /* Pale blue for icons and small labels on navy (9:1). */
+  --color-sky: #c3cdff;
   --color-ink: #1f2133;
 }
 
@@ -29,13 +31,13 @@
   @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
 }
 @utility eyebrow {
-  @apply font-display text-xs font-semibold tracking-[0.18em] text-accent-dark uppercase;
+  @apply font-display text-xs font-semibold tracking-[0.18em] text-navy uppercase;
 }
 @utility btn {
   @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-semibold transition;
 }
 @utility btn-primary {
-  @apply bg-accent text-navy-deep shadow-sm hover:bg-[#93d82a] hover:shadow-md;
+  @apply bg-accent text-white shadow-sm hover:bg-accent-dark hover:shadow-md;
 }
 @utility btn-navy {
   @apply bg-navy text-white hover:bg-navy-dark;

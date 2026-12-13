@@ -1,7 +1,7 @@
 # Site redesign
 
 The site was rebuilt from a copy of the old trubluoil.com.au into a modern design. It keeps
-the same brand colours (navy `#262262`, green `#83ca13`, gold `#ffd200`), fonts (Montserrat
+the brand colours (navy `#262262` and the logo's red, with a pale blue on navy), fonts (Montserrat
 and Open Sans), product data and content. The old-look version is kept in
 `packages/website.bak/`. It isn't part of the pnpm workspace and isn't built or deployed.
 
@@ -39,9 +39,9 @@ from the footer.
   - **Testimonial:** a short excerpt in the customer's own words.
   - **Call to action:** a closing call-to-action panel.
 - **Page headers:** each page opens with its banner photo under a navy fade, then breadcrumbs, a
-  label, the title and the gold underline from the old site.
+  label, the title and a red bar under it.
 - **Product cards:** used everywhere products are listed. Each shows the product image on a light
-  background, the name and the code. Products without an image show a neutral flask icon
+  background and the name. Products without an image show a neutral flask icon
   instead of an empty space.
 - **Product page:** two columns, with the image on the left and the details on the right. It has:
   - jump links to each section
@@ -53,6 +53,21 @@ from the footer.
 - **Contact:** cards for phone, email (orders and sales) and address, with a Google Maps link.
 - **About sub-pages:** the old text in a readable card, with the repeated page heading removed.
 - **Page not found:** a styled page with the search box.
+
+## Colours
+
+The site uses the brand's blue and red, with no pink and no yellow:
+
+- **Navy** `#262262`: headers, page banners, the footer, and most headings and text.
+- **Red** `#e51b43`: buttons, the current menu item's underline, the bar under page titles,
+  bullet points and other highlights. It's matched to the logo red (`#e81c44`), just a shade
+  darker, so white text on red buttons passes the contrast minimum (4.6:1). A darker red
+  (`#c8173b`) is the button hover colour.
+- **Pale blue** `#c3cdff`: icons and small labels on navy, such as "CONTACT AND SALES" in page
+  banners and the footer icons (9:1 against the navy). The Contact page's tick uses it the other way round: a navy tick on a pale-blue tile.
+
+Red is never used for small text on navy, because it's hard to read there. Small labels on
+white are navy.
 
 ## Mobile and accessibility
 
@@ -73,7 +88,7 @@ from the footer.
 - **About pages:** each one in `about.ts` now has a one-line `summary` for its card on the About
   page.
 - **Styles:** `layout.css` defines the theme colours and a few shared styles (`container-x`, `btn`,
-  `card`, `eyebrow`), and restyles CMS text (`prose-tb`) with green bullet points.
+  `card`, `eyebrow`), and restyles CMS text (`prose-tb`) with red bullet points.
 - **Images no longer used:** the category tile GIFs, `statement.png`, `card-products.jpg` and
   `card-toll-blending.jpg` were removed. They're still in `packages/website.bak/`.
 
@@ -84,8 +99,8 @@ from the footer.
 - The home page figures (28 blenders, 230,000 L, since 1979) and the About facts come from the
   Company Profile text. The 50,000 sq ft and ISO standards are also from the old site. They're
   worth confirming they're still current.
-- Some product codes were made up from product names during the import (for example
-  `UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC`). They now show on product cards, which makes the
-  placeholder codes more visible.
+- Product codes aren't shown anywhere on the site, and search matches product names only. Codes
+  are still used behind the scenes, to link products to their images and PDFs, and they appear
+  in the download file names.
 - [old-site-differences.md](old-site-differences.md) describes the differences from the old
   look, which no longer applies. Its content gaps (missing SDSs, dead links) are still open.

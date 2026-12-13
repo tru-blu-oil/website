@@ -24,9 +24,9 @@
         {/each}
       </ol>
     </nav>
-    {#if eyebrow}<p class="mt-6 eyebrow !text-accent">{eyebrow}</p>{/if}
+    {#if eyebrow}<p class="mt-6 eyebrow !text-sky">{eyebrow}</p>{/if}
     <h1 class="mt-3 max-w-3xl font-display text-3xl leading-tight font-bold text-white sm:text-5xl">{title}</h1>
-    <span class="mt-5 block h-1 w-16 rounded-full bg-gold"></span>
+    <span class="mt-5 block h-1 w-16 rounded-full bg-accent"></span>
     {@render children?.()}
   </div>
 </section>
