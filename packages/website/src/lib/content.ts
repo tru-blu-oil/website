@@ -8,23 +8,23 @@
 //   content/categories/<slug>.jpg|png|webp       category banner, also used by everything under it
 //   content/site/<name>.png|jpg|webp             site images: logo, hero, favicon, card-*
 import categoriesJson from '../../content/categories.json';
-import subCategoriesJson from '../../content/sub-categories.json';
-import productsJson from '../../content/products.json';
 import matrixJson from '../../content/product-matrix.json';
+import productsJson from '../../content/products.json';
+import subCategoriesJson from '../../content/sub-categories.json';
 
 type Listed = { slug: string; name: string; sort_order?: number; intro?: string };
 export type Category = Listed;
 export type SubCategory = Listed;
 export type Product = {
-	code: string;
-	name: string;
-	slug: string;
-	description?: string;
-	applications?: string;
-	benefits?: string;
-	spec_details?: string;
-	packaging?: string;
-	more?: string;
+  code: string;
+  name: string;
+  slug: string;
+  description?: string;
+  applications?: string;
+  benefits?: string;
+  spec_details?: string;
+  packaging?: string;
+  more?: string;
 };
 export type MatrixRow = { category: string; sub_category?: string; product?: string };
 
@@ -34,8 +34,7 @@ export const products = productsJson as Product[];
 const matrix = matrixJson as MatrixRow[];
 
 const find = <T extends Listed>(list: T[], slug?: string) => list.find((x) => x.slug === slug);
-const bySort = (a: Listed, b: Listed) =>
-	(a.sort_order ?? Infinity) - (b.sort_order ?? Infinity) || a.name.localeCompare(b.name);
+const bySort = (a: Listed, b: Listed) => (a.sort_order ?? Infinity) - (b.sort_order ?? Infinity) || a.name.localeCompare(b.name);
 const distinct = <T>(xs: (T | undefined)[]) => [...new Set(xs)].filter((x): x is T => x != null);
 
 export const topCategories = () => [...categories].sort(bySort);
@@ -45,74 +44,64 @@ export type Place = { category: Category; sub?: SubCategory };
 
 /** Resolve URL segments like ['automotive', 'petrol-engine-oil']. */
 export function resolvePlace([c, s, ...rest]: string[]): Place | undefined {
-	const category = find(categories, c);
-	if (!category || rest.length) return;
-	if (!s) return { category };
-	const sub = find(subCategories, s);
-	if (sub && matrix.some((r) => r.category === c && r.sub_category === s)) return { category, sub };
+  const category = find(categories, c);
+  if (!category || rest.length) return;
+  if (!s) return { category };
+  const sub = find(subCategories, s);
+  if (sub && matrix.some((r) => r.category === c && r.sub_category === s)) return { category, sub };
 }
 
 export const placePath = (p: Place) => [p.category.slug, p.sub?.slug].filter(Boolean).join('/');
 
 /** What is listed directly under a place: sub categories first, then products. */
 export function listing(p: Place) {
-	const rows = matrix.filter((r) => r.category === p.category.slug);
-	return {
-		subs: p.sub
-			? []
-			: distinct(rows.map((r) => r.sub_category))
-					.map((s) => find(subCategories, s)!)
-					.sort(bySort),
-		products: distinct(rows.filter((r) => r.sub_category === p.sub?.slug).map((r) => r.product))
-			.map((code) => products.find((x) => x.code === code)!)
-			.sort((a, b) => a.name.localeCompare(b.name))
-	};
+  const rows = matrix.filter((r) => r.category === p.category.slug);
+  return {
+    subs: p.sub
+      ? []
+      : distinct(rows.map((r) => r.sub_category))
+          .map((s) => find(subCategories, s)!)
+          .sort(bySort),
+    products: distinct(rows.filter((r) => r.sub_category === p.sub?.slug).map((r) => r.product))
+      .map((code) => products.find((x) => x.code === code)!)
+      .sort((a, b) => a.name.localeCompare(b.name)),
+  };
 }
 
 /** Every listing page, for prerendering. */
-export const allPlacePaths = () =>
-	distinct(
-		matrix.flatMap((r) => [r.category, r.sub_category && `${r.category}/${r.sub_category}`])
-	);
+export const allPlacePaths = () => distinct(matrix.flatMap((r) => [r.category, r.sub_category && `${r.category}/${r.sub_category}`]));
 
 /** The first place a product is listed, used for its breadcrumbs and banner. */
 export function productPlace(p: Product): Place | undefined {
-	const r = matrix.find((r) => r.product === p.code);
-	return r && resolvePlace([r.category, r.sub_category].filter((s) => s != null));
+  const r = matrix.find((r) => r.product === p.code);
+  return r && resolvePlace([r.category, r.sub_category].filter((s) => s != null));
 }
 
 const files = import.meta.glob('/content/{products,categories,site}/*', {
-	query: '?url',
-	import: 'default',
-	eager: true
+  query: '?url',
+  import: 'default',
+  eager: true,
 }) as Record<string, string>;
 
 const IMAGE = /\.(png|jpe?g|webp|gif|svg|avif)$/i;
 const fileName = (path: string) => path.slice(path.lastIndexOf('/') + 1);
 const filesIn = (dir: string) =>
-	Object.entries(files)
-		.filter(([path]) => path.startsWith(`/content/${dir}/`))
-		.map(([path, url]) => ({ name: fileName(path), url }));
+  Object.entries(files)
+    .filter(([path]) => path.startsWith(`/content/${dir}/`))
+    .map(([path, url]) => ({ name: fileName(path), url }));
 
-const imageFor = (dir: string, key: string) =>
-	filesIn(dir).find((f) => IMAGE.test(f.name) && f.name.replace(IMAGE, '') === key)?.url;
+const imageFor = (dir: string, key: string) => filesIn(dir).find((f) => IMAGE.test(f.name) && f.name.replace(IMAGE, '') === key)?.url;
 
 export const siteImage = (name: string) => imageFor('site', name);
 export const productImage = (p: Product) => imageFor('products', p.code);
 export const categoryBanner = (c?: Category) => (c ? imageFor('categories', c.slug) : undefined);
 
 export function productDocuments(p: Product) {
-	return filesIn('products')
-		.filter(
-			(f) =>
-				f.name === `${p.code}.pdf` || (f.name.startsWith(`${p.code}--`) && f.name.endsWith('.pdf'))
-		)
-		.map((f) => ({
-			url: f.url,
-			label:
-				f.name === `${p.code}.pdf`
-					? 'Safety Data Sheet'
-					: f.name.slice(p.code.length + 2, -4).replace(/[-_]+/g, ' ')
-		}))
-		.sort((a, b) => (a.label === 'Safety Data Sheet' ? -1 : a.label.localeCompare(b.label)));
+  return filesIn('products')
+    .filter((f) => f.name === `${p.code}.pdf` || (f.name.startsWith(`${p.code}--`) && f.name.endsWith('.pdf')))
+    .map((f) => ({
+      url: f.url,
+      label: f.name === `${p.code}.pdf` ? 'Safety Data Sheet' : f.name.slice(p.code.length + 2, -4).replace(/[-_]+/g, ' '),
+    }))
+    .sort((a, b) => (a.label === 'Safety Data Sheet' ? -1 : a.label.localeCompare(b.label)));
 }

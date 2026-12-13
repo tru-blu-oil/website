@@ -1,14 +1,14 @@
 {
-	"name": "sync",
-	"private": true,
-	"type": "module",
-	"scripts": {
-		"pull": "node src/sync.ts pull",
-		"push": "node src/sync.ts push",
-		"check": "tsc"
-	},
-	"devDependencies": {
-		"@types/node": "^24.19.5",
-		"typescript": "^6.0.3"
-	}
+  "name": "sync",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "pull": "node src/sync.ts pull",
+    "push": "node src/sync.ts push"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3"
+  }
 }

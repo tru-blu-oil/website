@@ -1,26 +1,31 @@
 {
-	"name": "tru-blu-oil",
-	"private": true,
-	"type": "module",
-	"packageManager": "pnpm@12.26.0",
-	"scripts": {
-		"dev": "pnpm --filter website dev",
-		"build": "pnpm --filter website build",
-		"preview": "pnpm --filter website preview",
-		"check": "pnpm -r check",
-		"lint": "prettier --check .",
-		"format": "prettier --write .",
-		"cms:setup": "pnpm --filter cms run setup",
-		"cms": "pnpm --filter cms run up",
-		"cms:stop": "pnpm --filter cms run stop",
-		"cms:schema": "pnpm --filter cms run schema",
-		"cms:snapshot": "pnpm --filter cms run snapshot",
-		"cms:pull": "pnpm --filter sync run pull",
-		"cms:push": "pnpm --filter sync run push"
-	},
-	"devDependencies": {
-		"prettier": "^3.10.1",
-		"prettier-plugin-svelte": "^4.1.1",
-		"prettier-plugin-tailwindcss": "^0.8.1"
-	}
+  "name": "tru-blu-oil",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm --filter website build",
+    "check": "pnpm -r check",
+    "cms": "pnpm --filter cms run up",
+    "cms:pull": "pnpm --filter sync run pull",
+    "cms:push": "pnpm --filter sync run push",
+    "cms:schema": "pnpm --filter cms run schema",
+    "cms:setup": "pnpm --filter cms run setup",
+    "cms:snapshot": "pnpm --filter cms run snapshot",
+    "cms:stop": "pnpm --filter cms run stop",
+    "dev": "pnpm --filter website dev",
+    "format": "prettier --write .",
+    "lint": "prettier --check .",
+    "preview": "pnpm --filter website preview"
+  },
+  "dependencies": {
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "prettier-plugin-packagejson": "^3.1.0",
+    "prettier-plugin-sh": "^0.20.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "prettier-plugin-svelte": "^4.1.1",
+    "prettier-plugin-tailwindcss": "^0.8.1"
+  },
+  "packageManager": "pnpm@12.26.0"
 }

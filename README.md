@@ -56,8 +56,8 @@ overwrite edits that haven't been pulled.
 Day to day:
 
 ```bash
-pnpm cms        # start Directus, edit at http://localhost:8055
-pnpm cms:pull   # write Directus data back to content/, then commit
+pnpm cms      # start Directus, edit at http://localhost:8055
+pnpm cms:pull # write Directus data back to content/, then commit
 pnpm cms:stop
 ```
 
