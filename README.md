@@ -76,8 +76,10 @@ are stored as HTML.
 
 - **categories**: top level on the Products page (Automotive, Marine...). `name`,
   `alternate_name`, `slug` (URL, unique), `sort_order`.
-- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `name`,
-  `alternate_name`, `slug` (URL; only needs to be unique within a category), `sort_order`.
+- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). Each belongs
+  to one `category`, then `name`, `alternate_name`, `slug` (URL; only needs to be unique within
+  its category), `sort_order`. A sub category shown in several industries, such as Diesel Engine
+  Oil, has a copy under each, so each copy can be ordered and named separately.
   Products that fit no other sub category go in an "Other …" one (Other Grease, Other Garden
   Care…). These have `alternate_name` "Other", slug `other` and `sort_order` 100000, so the site
   shows them last, as "Other", at `/products/<category>/other`.
@@ -89,9 +91,9 @@ showing `name` so similar items can be told apart. The browser tab title keeps `
   and the sections `description`,
   `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
   Series pages such as "SX MAX SN/CF Series" are products too.
-- **product_matrix**: where products are listed. Each row has a `product`, a `category`
-  and a `sub_category` (required), each picked from a searchable dropdown. A product listed in
-  three industries has three rows.
+- **product_matrix**: where products are listed. Each row has a `product` and a `sub_category`
+  (which brings its category), picked from searchable dropdowns that show "Category › Sub
+  category". A product listed in three industries has three rows.
 
 Listing order:
 
@@ -101,7 +103,7 @@ Listing order:
 - Products with `is_flagship` ticked first, then alphabetically by name.
 
 Pages follow the matrix: `/products/<category>/<sub-category>`, and each product is at
-`/product/<slug>`. A product's breadcrumbs use its first matrix row. In Directus, a product's
+`/product/<slug>`. A product's breadcrumbs use its earliest category (by `sort_order`), then earliest sub category. In Directus, a product's
 **Listed in** field shows and edits its matrix rows.
 
 The initial data was imported from the old WordPress site.

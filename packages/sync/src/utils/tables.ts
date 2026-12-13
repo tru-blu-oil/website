@@ -13,8 +13,8 @@ export const TABLES: Table[] = [
     collection: 'sub_categories',
     file: 'sub-categories',
     pk: 'id',
-    sort: 'sort_order,name',
-    fields: ['id', 'name', 'alternate_name', 'slug', 'sort_order'],
+    sort: 'sort_order,name,category',
+    fields: ['id', 'category', 'name', 'alternate_name', 'slug', 'sort_order'],
   },
   {
     collection: 'products',
@@ -28,7 +28,7 @@ export const TABLES: Table[] = [
     file: 'product-matrix',
     pk: 'id',
     // Row ids are regenerated on every push, so sort by content to keep the file stable.
-    sort: 'category,sub_category,product',
-    fields: ['product', 'category', 'sub_category'],
+    sort: 'sub_category,product',
+    fields: ['product', 'sub_category'],
   },
 ];

@@ -40,7 +40,9 @@ collections:
       collapse: open
       collection: product_matrix
       color: null
-      display_template: '{{category.name}} › {{sub_category.name}} › {{product.name}}'
+      display_template: >-
+        {{sub_category.category.name}} › {{sub_category.name}} ›
+        {{product.name}}
       group: null
       hidden: false
       icon: hub
@@ -97,7 +99,7 @@ collections:
       collapse: open
       collection: sub_categories
       color: null
-      display_template: '{{name}}'
+      display_template: '{{category.name}} › {{name}}'
       group: null
       hidden: false
       icon: account_tree
@@ -362,49 +364,6 @@ fields:
       foreign_key_table: products
       foreign_key_column: id
   - collection: product_matrix
-    field: category
-    type: string
-    meta:
-      collection: product_matrix
-      conditions: null
-      display: related-values
-      display_options:
-        template: '{{name}}'
-      field: category
-      group: null
-      hidden: false
-      interface: select-dropdown-m2o
-      note: null
-      options:
-        template: '{{name}}'
-      readonly: false
-      required: true
-      searchable: true
-      sort: 2
-      special:
-        - m2o
-      translations: null
-      validation: null
-      validation_message: null
-      width: half
-    schema:
-      name: category
-      table: product_matrix
-      data_type: char
-      default_value: null
-      max_length: 36
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: categories
-      foreign_key_column: id
-  - collection: product_matrix
     field: sub_category
     type: string
     meta:
@@ -412,18 +371,18 @@ fields:
       conditions: null
       display: related-values
       display_options:
-        template: '{{name}}'
+        template: '{{category.name}} › {{name}}'
       field: sub_category
       group: null
       hidden: false
       interface: select-dropdown-m2o
       note: null
       options:
-        template: '{{name}}'
+        template: '{{category.name}} › {{name}}'
       readonly: false
       required: true
       searchable: true
-      sort: 3
+      sort: 2
       special:
         - m2o
       translations: null
@@ -464,7 +423,7 @@ fields:
       readonly: true
       required: false
       searchable: true
-      sort: 4
+      sort: 3
       special:
         - uuid
       translations: null
@@ -989,7 +948,7 @@ fields:
       interface: list-o2m
       note: Where this product appears on the site
       options:
-        template: '{{category.name}} › {{sub_category.name}}'
+        template: '{{sub_category.category.name}} › {{sub_category.name}}'
       readonly: false
       required: false
       searchable: true
@@ -1058,7 +1017,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 2
+      sort: 3
       special: null
       translations: null
       validation: null
@@ -1098,7 +1057,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 3
+      sort: 4
       special: null
       translations: null
       validation: null
@@ -1139,7 +1098,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 4
+      sort: 5
       special: null
       translations: null
       validation: null
@@ -1179,7 +1138,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 5
+      sort: 6
       special: null
       translations: null
       validation: null
@@ -1202,6 +1161,49 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
+  - collection: sub_categories
+    field: category
+    type: string
+    meta:
+      collection: sub_categories
+      conditions: null
+      display: related-values
+      display_options:
+        template: '{{name}}'
+      field: category
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: The category this sub category is listed under.
+      options:
+        template: '{{name}}'
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: category
+      table: sub_categories
+      data_type: char
+      default_value: null
+      max_length: 36
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: categories
+      foreign_key_column: id
 systemFields:
   - collection: directus_activity
     field: timestamp
@@ -1294,27 +1296,6 @@ relations:
       constraint_name: null
       on_update: NO ACTION
       on_delete: CASCADE
-  - collection: product_matrix
-    field: category
-    related_collection: categories
-    meta:
-      junction_field: null
-      many_collection: product_matrix
-      many_field: category
-      one_allowed_collections: null
-      one_collection: categories
-      one_collection_field: null
-      one_deselect_action: nullify
-      one_field: null
-      sort_field: null
-    schema:
-      table: product_matrix
-      column: category
-      foreign_key_table: categories
-      foreign_key_column: id
-      constraint_name: null
-      on_update: NO ACTION
-      on_delete: CASCADE
   - collection: products
     field: image
     related_collection: directus_files
@@ -1357,3 +1338,24 @@ relations:
       constraint_name: null
       on_update: NO ACTION
       on_delete: SET NULL
+  - collection: sub_categories
+    field: category
+    related_collection: categories
+    meta:
+      junction_field: null
+      many_collection: sub_categories
+      many_field: category
+      one_allowed_collections: null
+      one_collection: categories
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    schema:
+      table: sub_categories
+      column: category
+      foreign_key_table: categories
+      foreign_key_column: id
+      constraint_name: null
+      on_update: NO ACTION
+      on_delete: CASCADE
