@@ -25,7 +25,8 @@ cms/
   product-categories/
     01-automotive/
       data.yaml         name, slug and its sub categories
-      image.jpg         banner, used by every page under the category
+      banner.jpg        banner, used by every page under the category
+      tile.jpg          optional 4:3 crop (800×600) for the category's tile; else the banner
   products/
     303-spray-lube/
       data.yaml         name, slug, isFlagship and listedUnder

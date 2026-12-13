@@ -1,10 +1,10 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { categoryBanner, productCount, type Category } from '#lib/content.ts';
+  import { categoryTile, productCount, type Category } from '#lib/content.ts';
   import Icon from './Icon.svelte';
 
   let { category }: { category: Category } = $props();
-  const image = $derived(categoryBanner(category));
+  const image = $derived(categoryTile(category));
   const count = $derived(productCount(category));
 </script>
 

@@ -1,7 +1,8 @@
 // Product data lives in flat files in the repository's cms/ folder (edited by hand, no CMS):
 //   cms/product-categories/NN-<slug>/data.yaml   name, slug and its sub categories (in display order);
 //                                                 NN sets the category order
-//   cms/product-categories/NN-<slug>/image.*      category banner, also used by everything under it
+//   cms/product-categories/NN-<slug>/banner.*     category banner, also used by everything under it
+//   cms/product-categories/NN-<slug>/tile.*       optional 4:3 crop for the category's tile (else the banner)
 //   cms/products/<slug>/data.yaml                name, slug, isFlagship, listedUnder (category/sub paths)
 //   cms/products/<slug>/<section>.html            text sections: description, applications, benefits,
 //                                                 specifications, packaging, more (leave a file out to skip it)
@@ -129,7 +130,8 @@ const imageFor = (dir: string, key: string) => filesIn(dir).find((f) => IMAGE.te
 
 export const siteImage = (name: string) => imageFor('site', name);
 export const productImage = (p: Product) => imageFor(`products/${p.id}`, 'image');
-export const categoryBanner = (c?: Category) => (c ? imageFor(`product-categories/${c.dir}`, 'image') : undefined);
+export const categoryBanner = (c?: Category) => (c ? imageFor(`product-categories/${c.dir}`, 'banner') : undefined);
+export const categoryTile = (c: Category) => imageFor(`product-categories/${c.dir}`, 'tile') ?? categoryBanner(c);
 /** Home page slider images: content/site/slide-01.jpg, slide-02.jpg … in name order. */
 export const slides = () =>
   filesIn('site')
