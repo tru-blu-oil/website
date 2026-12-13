@@ -24,18 +24,21 @@ There is no CMS: edit the files in `cms/` and commit. The site reads them when i
 cms/
   product-categories/
     01-automotive/
-      data.yaml         name, slug and its sub categories
-      banner.jpg        banner, used by every page under the category
-      tile.jpg          optional 4:3 crop (800×600) for the category's tile; else the banner
+      01-data.yaml          name, slug and its sub categories
+      02-banner.jpg         banner, used by every page under the category
+      03-tile.jpg           optional 4:3 crop (800×600) for the category's tile; else the banner
   products/
     303-spray-lube/
-      data.yaml         name, slug, isFlagship and listedUnder
-      description.md    text sections in Markdown, one file each (see below)
-      applications.md
-      packaging.md
-      image.jpg         product image (png, jpg or webp)
-      msds.pdf          safety data sheet
-      flyer.pdf         any other PDF, shown as a download labelled by its file name
+      01-data.yaml          name, slug, isFlagship and listedUnder
+      02-description.md     text sections in Markdown, in page order (see below)
+      03-applications.md
+      04-benefits.md
+      05-specifications.md
+      06-packaging.md
+      07-more.md
+      90-flyer.pdf          any other PDF, shown as a download labelled by its file name
+      98-image.jpg          product image (png, jpg or webp)
+      99-msds.pdf           safety data sheet
 ```
 
 A category's `data.yaml`:
@@ -61,13 +64,19 @@ listedUnder:
   - garden-care/other
 ```
 
+- **File numbers** are the same in every product folder: `01-data.yaml`, then the text sections
+  `02-description.md` to `07-more.md` in page order, then any extra PDFs from `90-`, then
+  `98-image` and `99-msds.pdf`. Every product has all six text files; an empty one is a
+  placeholder and the section isn't shown, so to add a section just fill in its file. A missing
+  image or safety data sheet just leaves `98-` or `99-` out. The site ignores the number when
+  reading a file (`04-benefits.md` and `benefits.md` mean the same, and `data.yml` works as well
+  as `data.yaml`). The build stops if two files in a folder end up with the same name.
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
   product slugs must be unique; a sub category slug only needs to be unique within its category.
 - **listedUnder** puts the product on `category/sub-category` pages. Every product page is at
   `/product/<slug>`; its breadcrumbs use the first place by category and sub category order.
-- **Text sections** are Markdown files in the product's folder, shown in this order:
-  `description.md`, `applications.md`, `benefits.md`, `specifications.md`, `packaging.md`,
-  `more.md`. Leave out any the product doesn't have; an empty file is skipped too. Use
+- **Text sections** are the Markdown files `02-description.md` to `07-more.md`. Leave a file
+  empty for a section the product doesn't have. Use
   `**bold**`, `_italic_`, `- ` for bullet points, `## ` for a heading and `| a | b |` rows for
   tables (the first row is the header). HTML also works inside a file for anything Markdown
   can't do. `pnpm format` tidies the files.

@@ -10,6 +10,8 @@
 //   cms/products/<slug>/msds.pdf                  safety data sheet
 //   cms/products/<slug>/<label>.pdf               any other document, e.g. flyer.pdf
 //   content/site/<name>.png|jpg|webp              site images: logo, favicon, titlebar, card-certified, slide-NN
+// Any file in a cms/ folder may start with a number to set the order it's listed in, e.g.
+// 01-data.yaml or 04-description.md: it's read as data.yaml or description.md. data.yml works too.
 import { marked } from 'marked';
 import { parse } from 'yaml';
 
@@ -40,12 +42,28 @@ export type Product = {
   more?: string;
 };
 
+/** Re-key glob results by folder and file name without its "NN-" prefix (and .yml as .yaml). */
+const clashingFiles: string[] = [];
+const unprefixed = <T>(files: Record<string, T>) => {
+  const out: Record<string, T> = {};
+  for (const [path, value] of Object.entries(files)) {
+    const slash = path.lastIndexOf('/');
+    const key = `${path.slice(0, slash)}/${path
+      .slice(slash + 1)
+      .replace(/^\d+-/, '')
+      .replace(/\.yml$/, '.yaml')}`;
+    if (key in out) clashingFiles.push(`  ${key.replace(/^(\.\.\/)+/, '')}: two files in that folder have this name`);
+    out[key] = value;
+  }
+  return out;
+};
 const yamlFiles = (files: Record<string, string>) =>
-  Object.entries(files)
+  Object.entries(unprefixed(files))
+    .filter(([path]) => path.endsWith('/data.yaml'))
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([path, text]) => ({ dir: path.split('/').at(-2)!, data: parse(text) }));
-const categoryFiles = yamlFiles(import.meta.glob('../../../../cms/product-categories/*/data.yaml', { query: '?raw', import: 'default', eager: true }));
-const sectionFiles = import.meta.glob('../../../../cms/products/*/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const categoryFiles = yamlFiles(import.meta.glob('../../../../cms/product-categories/*/*.{yaml,yml}', { query: '?raw', import: 'default', eager: true }));
+const sectionFiles = unprefixed(import.meta.glob('../../../../cms/products/*/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>);
 const SECTIONS = ['description', 'applications', 'benefits', 'specifications', 'packaging', 'more'] as const;
 const sectionsOf = (dir: string) =>
   Object.fromEntries(
@@ -54,7 +72,7 @@ const sectionsOf = (dir: string) =>
       return md ? [[k, marked.parse(md, { async: false })]] : [];
     })
   );
-const productFiles = yamlFiles(import.meta.glob('../../../../cms/products/*/data.yaml', { query: '?raw', import: 'default', eager: true }));
+const productFiles = yamlFiles(import.meta.glob('../../../../cms/products/*/*.{yaml,yml}', { query: '?raw', import: 'default', eager: true }));
 
 type CategoryFile = { name: string; slug: string; subCategories?: { name: string; slug: string }[] };
 export const categories: Category[] = categoryFiles.map(({ dir, data }, order) => ({ id: data.slug, name: data.name, slug: data.slug, order, dir }));
@@ -66,6 +84,7 @@ export const products: Product[] = productFiles.map(({ dir, data }) => ({ ...dat
 // Fail the build with a readable message if the files disagree with each other.
 const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
 const problems = [
+  ...clashingFiles,
   ...dupes(categories.map((c) => c.slug)).map((x) => `  two categories use the slug "${x}"`),
   ...dupes(subCategories.map((s) => s.id)).map((x) => `  two sub categories use "${x}"`),
   ...dupes(products.map((p) => p.slug)).map((x) => `  two products use the slug "${x}"`),
@@ -115,10 +134,15 @@ export const allPlacePaths = () => categories.flatMap((category) => [placePath({
 /** The product's main place (the first of productPlaces), used for its breadcrumbs and banner. */
 export const productPlace = (p: Product): Place | undefined => productPlaces(p)[0];
 
-const files = {
-  ...import.meta.glob('../../../../cms/{products,product-categories}/*/*.{png,jpg,jpeg,webp,gif,svg,avif,pdf}', { query: '?url', import: 'default', eager: true }),
+const files = unprefixed({
+  ...import.meta.glob('../../../../cms/{products,product-categories}/*/*.{png,jpg,jpeg,webp,gif,svg,avif,pdf}', {
+    query: '?url',
+    import: 'default',
+    eager: true,
+  }),
   ...import.meta.glob('/content/site/*', { query: '?url', import: 'default', eager: true }),
-} as Record<string, string>;
+} as Record<string, string>);
+if (clashingFiles.length) throw new Error(`cms/ has problems:\n${clashingFiles.join('\n')}`);
 
 const IMAGE = /\.(png|jpe?g|webp|gif|svg|avif)$/i;
 /** Files in a folder, e.g. "products/303-spray-lube" or "site". */
