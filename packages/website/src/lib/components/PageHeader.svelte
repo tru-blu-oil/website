@@ -12,7 +12,10 @@
 
 <!-- One height for every banner from tablet up (the tallest: a title plus an intro or the search box), so titles line up across pages. -->
 <section class="relative isolate z-20 bg-navy-deep pt-20 sm:min-h-121">
-  {#if bg}<img src={bg} alt="" class="absolute inset-0 -z-10 size-full object-cover object-right opacity-60" />{/if}
+  <!-- On phones the photo fills only a 2:1 area behind the breadcrumbs and title, then fades into navy, so a
+       wide panorama isn't blown up to the banner's full height; from tablet up it fills the banner. -->
+  {#if bg}<img src={bg} alt="" class="absolute inset-x-0 top-20 -z-10 aspect-[2/1] w-full object-cover object-right opacity-60 sm:inset-y-0 sm:aspect-auto sm:h-full" />{/if}
+  <div class="absolute inset-x-0 top-20 -z-10 aspect-[2/1] bg-linear-to-b from-transparent via-transparent to-navy-deep sm:hidden"></div>
   <div class="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy/85 to-navy/30"></div>
   <div class="container-x py-14 sm:py-20">
     <nav aria-label="Breadcrumb">
