@@ -23,18 +23,17 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;900&family=Open+Sans:wght@400;600;700&display=swap" />
 </svelte:head>
 
-<div class="flex min-h-screen flex-col font-sans text-ink">
+<div class="flex min-h-screen flex-col font-sans text-[14px] leading-[21px] text-ink">
   <Header />
-  <main class="flex-1">{@render children()}</main>
-  <footer class="bg-navy-dark py-8 text-center text-sm text-white/80">
-    <nav class="flex flex-wrap justify-center">
-      {#each links as l, i (l.href)}
-        {#if i > 0}<span class="text-white/40" aria-hidden="true">|</span>{/if}
-        <a href={resolve(l.href)} class="px-6 text-white hover:text-gold">{l.label}</a>
+  <main class="flex-1 pb-[50px]">{@render children()}</main>
+  <footer class="bg-navy-dark px-4 pt-[15px] pb-[30px] text-center">
+    <nav class="flex flex-wrap justify-center pt-[17px] text-[13px] leading-[12px]">
+      {#each links as l (l.href)}
+        <a href={resolve(l.href)} class="border-r border-white/40 px-[31.5px] text-white/90 last:border-0">{l.label}</a>
       {/each}
     </nav>
-    <p class="mt-4 px-4">
-      © {new Date().getFullYear()} Tru Blu Oil :: 6 Dunlop Court, Bayswater, Victoria, AUSTRALIA 3153 :: <a href="tel:+61397204400" class="hover:text-gold">+61 3 9720 4400</a>
+    <p class="mt-[28px] leading-[23.8px] text-white/80">
+      © {new Date().getFullYear()} Tru Blu Oil :: 6 Dunlop Court, Bayswater, Victoria, AUSTRALIA 3153 :: +61 3 9720 4400
     </p>
   </footer>
 </div>

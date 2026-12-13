@@ -1,16 +1,16 @@
 <script lang="ts">
-  let { items }: { items: { href: string; label: string; image?: string }[] } = $props();
+  // The old site's grey buttons, three to a row.
+  let { items }: { items: { href: string; label: string }[] } = $props();
 </script>
 
-<ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<ul class="mx-auto grid max-w-[1200px] gap-y-[32px] md:grid-cols-3">
   {#each items as item (item.href)}
-    <li>
+    <li class="px-[35px]">
       <a
         href={item.href}
-        class="flex h-full min-h-20 items-center gap-4 rounded border-l-4 border-gold bg-navy px-5 py-4 font-display font-semibold text-white shadow transition hover:-translate-y-0.5 hover:bg-navy-dark hover:shadow-lg"
+        class="flex min-h-[60px] items-center justify-center rounded-[5px] border border-[#ebebeb] bg-[#ebebeb] px-[25px] py-[18px] text-center text-[16px] text-[#666] transition-colors hover:border-[#dcdcdc] hover:bg-[#dcdcdc]"
       >
-        {#if item.image}<img src={item.image} alt="" class="size-14 rounded bg-white object-contain" />{/if}
-        <span>{item.label}</span>
+        {item.label}
       </a>
     </li>
   {/each}

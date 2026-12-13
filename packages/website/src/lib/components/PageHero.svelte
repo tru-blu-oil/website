@@ -1,19 +1,24 @@
 <script lang="ts">
   import { siteImage } from '#lib/content.ts';
 
-  let { title, image }: { title: string; image?: string } = $props();
-  const fallback = siteImage('hero');
+  // The old site's title bar comes in three shapes: listings (300px, the title box overhangs it),
+  // text pages (grows to fit the title) and the contact page (title higher, no underline).
+  let { title, image, variant = 'listing' }: { title: string; image?: string; variant?: 'listing' | 'page' | 'contact' } = $props();
+  const fallback = siteImage('titlebar');
   const bg = $derived(image ?? fallback);
 </script>
 
 <section
-  class="relative flex h-64 items-end bg-navy bg-cover bg-center pb-6 sm:h-80"
-  style:background-image={bg ? `url(${bg})` : 'linear-gradient(135deg, #262262 0%, #3b3a86 55%, #1b1a48 100%)'}
+  class="mb-[10px] bg-[0_0] bg-navy bg-cover {variant === 'page' ? 'min-h-[300px] pt-[180px] pb-[57px]' : variant === 'contact' ? 'h-[300px] pt-[105px]' : 'h-[300px] pt-[180px]'}"
+  style:background-image={bg && `url(${bg})`}
 >
-  <div class="w-full bg-navy/65 sm:w-auto sm:min-w-[45%]">
-    <div class="px-6 py-5 sm:px-10">
-      <h1 class="font-display text-2xl font-bold text-white sm:text-3xl">{title}</h1>
-      <span class="mt-3 block h-1 w-16 bg-gold"></span>
-    </div>
+  <div class="mx-auto max-w-[1200px] px-[15px]">
+    <h1
+      class="bg-linear-to-r from-navy/70 to-transparent p-[28px] font-display text-[30px] leading-[37.5px] font-semibold text-white {variant === 'contact'
+        ? ''
+        : 'after:mt-[15px] after:mb-[19px] after:block after:h-[3px] after:w-[80px] after:bg-[#ffd200]'}"
+    >
+      {title}
+    </h1>
   </div>
 </section>

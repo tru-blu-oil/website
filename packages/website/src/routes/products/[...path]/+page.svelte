@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { categoryBanner, listing, placePath, productImage } from '#lib/content.ts';
+  import { categoryBanner, listing, placePath } from '#lib/content.ts';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import PageHero from '#lib/components/PageHero.svelte';
   import Tiles from '#lib/components/Tiles.svelte';
@@ -22,7 +22,7 @@
     listing(place).map(({ sub, product }) =>
       sub
         ? { href: resolve('/products/[...path]', { path: placePath({ ...place, sub }) }), label: sub.name }
-        : { href: resolve('/product/[slug]', { slug: product.slug }), label: product.name, image: productImage(product) }
+        : { href: resolve('/product/[slug]', { slug: product.slug }), label: product.name }
     )
   );
 </script>
@@ -31,9 +31,7 @@
 
 <PageHero title={here.name} image={categoryBanner(place.category)} />
 <Breadcrumbs items={crumbs.map((c, i) => (i === crumbs.length - 1 ? { label: c.label } : c))} />
-<div class="mx-auto max-w-7xl px-4 py-8 sm:px-8">
-  {#if here.intro}
-    <div class="prose-tb mb-8 max-w-4xl">{@html here.intro}</div>
-  {/if}
-  <Tiles {items} />
-</div>
+{#if here.intro}
+  <div class="prose-tb mx-auto mt-[20px] max-w-[1200px] px-[15px]">{@html here.intro}</div>
+{/if}
+<div class="mt-[59px] mb-[23px]"><Tiles {items} /></div>

@@ -1,6 +1,5 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { page } from '$app/state';
   import { siteImage } from '#lib/content.ts';
 
   const logo = siteImage('logo');
@@ -12,35 +11,31 @@
     { href: '/contact', label: 'Contact Us' },
   ] as const;
   let open = $state(false);
+  let scrollY = $state(0);
+  // Like the old site: over the banner at the top, then a fixed translucent white bar.
+  const stuck = $derived(scrollY > 120);
 </script>
 
-<header class="absolute inset-x-0 top-0 z-20">
-  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-8">
-    <a href={resolve('/')} aria-label="Tru Blu Oil home">
-      {#if logo}
-        <img src={logo} alt="Tru-Blu Lubrication Synergy" class="h-16 w-auto sm:h-24" />
-      {:else}
-        <span class="inline-flex flex-col items-center rounded-[50%] border-4 border-white bg-navy px-5 py-2 leading-none text-white shadow-lg">
-          <span class="text-[9px] font-bold tracking-widest">LUBRICATION</span>
-          <span class="font-display text-2xl font-black text-brand-red italic [text-shadow:1px_1px_0_#fff]"> TRU-BLU </span>
-          <span class="text-[9px] font-bold tracking-widest">SYNERGY</span>
-        </span>
-      {/if}
+<svelte:window bind:scrollY />
+
+<header class="inset-x-0 top-0 z-20 {stuck ? 'fixed h-[87px] border-b border-[#eaeaea] bg-white/80' : 'absolute'}">
+  <div class="relative mx-auto flex max-w-[1200px] items-start justify-between px-[15px]">
+    <a href={resolve('/')} aria-label="Tru Blu Oil home" class="mt-[17px] ml-[10px] shrink-0">
+      {#if logo}<img src={logo} alt="Tru-Blu Lubrication Synergy" class="h-[70px] w-auto md:h-[110px]" />{/if}
     </a>
 
-    <button class="text-white md:hidden" aria-label="Menu" aria-expanded={open} onclick={() => (open = !open)}>
-      <svg class="size-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
+    <button class="mt-6 md:hidden {stuck ? 'text-[#333]' : 'text-white'}" aria-label="Menu" aria-expanded={open} onclick={() => (open = !open)}>
+      <svg class="size-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
     </button>
 
-    <nav class="{open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col bg-navy/95 md:static md:flex md:flex-row md:bg-transparent">
+    <nav class="{open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col bg-navy/95 md:static md:-mr-[10px] md:flex md:flex-row md:bg-transparent">
       {#each nav as item (item.href)}
         <a
           href={resolve(item.href)}
           onclick={() => (open = false)}
-          class="px-5 py-3 font-display text-[15px] font-bold tracking-wide text-white uppercase [text-shadow:0_1px_3px_rgb(0_0_0/0.6)] hover:text-gold md:px-4"
-          class:text-gold={page.url.pathname.startsWith(resolve(item.href))}
+          class="px-[25px] py-[19px] font-display text-[18px] leading-[45px] font-semibold uppercase md:py-[19px] {stuck
+            ? 'text-white md:text-[#333]'
+            : 'text-white [text-shadow:1px_0_0_#000,0_-1px_0_#000,0_1px_0_#000,-1px_0_0_#000]'}"
         >
           {item.label}
         </a>

@@ -4,8 +4,9 @@
 
 <svelte:head><title>About Us – Tru Blu Oil</title></svelte:head>
 
-<PageHero title="About Us" />
-<div class="prose-tb mx-auto max-w-4xl px-4 py-10 sm:px-8">
+<PageHero title="About Us" variant="page" />
+<div class="prose-tb mx-auto max-w-[1200px] px-[15px] pt-[11px]">
+  <p class="!mb-0 leading-[22.4px] text-navy">About Us</p>
   <h2>Company Profile</h2>
   <p>
     Tru-Blu Oil Australia Pty Ltd, a family owned Australian company with its origins dating back to 1979, was originally formed to manufacture viscosity index improver

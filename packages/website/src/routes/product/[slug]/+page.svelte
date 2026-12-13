@@ -39,39 +39,17 @@
 <PageHero title={p.name} image={categoryBanner(place?.category)} />
 <Breadcrumbs items={crumbs} />
 
-<article class="mx-auto grid max-w-7xl gap-10 px-4 py-6 sm:px-8 lg:grid-cols-[1fr_18rem]">
-  <div class="prose-tb">
-    {#each sections as [title, body] (title)}
-      <h2>{title}</h2>
-      {@html body}
+<article class="prose-tb mx-auto max-w-[1200px] px-[15px]">
+  {#each sections as [title, body] (title)}
+    <h2>{title}</h2>
+    {@html body}
+  {/each}
+  {#if p.more}{@html p.more}{/if}
+  {#if docs.length}
+    <h2>Downloads</h2>
+    {#each docs as doc (doc.url)}
+      <a href={doc.url} target="_blank" rel="noopener" class="block">{doc.label}</a>
     {/each}
-    {#if p.more}{@html p.more}{/if}
-  </div>
-
-  <aside class="space-y-6 lg:pt-8">
-    {#if image}
-      <img src={image} alt={p.name} class="mx-auto w-full max-w-72" />
-    {/if}
-    {#if docs.length}
-      <div>
-        <h2 class="mb-3 font-display text-xl font-bold">Downloads</h2>
-        <ul class="space-y-2">
-          {#each docs as doc (doc.url)}
-            <li>
-              <a href={doc.url} class="flex items-center gap-2 text-navy hover:underline" target="_blank" rel="noopener">
-                <svg class="size-5 shrink-0 text-brand-red" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M6 2h9l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm8 1.5V8h4.5L14 3.5Z" />
-                </svg>
-                {doc.label}
-              </a>
-            </li>
-          {/each}
-        </ul>
-      </div>
-    {/if}
-    <p class="text-sm text-slate-600">
-      Code: <span class="font-semibold">{p.code}</span><br />
-      Need help choosing? Call <a href="tel:+61397204400" class="text-navy">03 9720 4400</a>.
-    </p>
-  </aside>
+  {/if}
+  {#if image}<img src={image} alt={p.name} class="mt-[16px] mr-[20px] mb-[20px] w-[300px]" />{/if}
 </article>

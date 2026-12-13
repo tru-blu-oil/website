@@ -4,8 +4,9 @@
 
 <svelte:head><title>Sales Enquiries – Tru Blu Oil</title></svelte:head>
 
-<PageHero title="Sales Enquiries" />
-<div class="prose-tb mx-auto max-w-4xl px-4 py-10 sm:px-8">
+<PageHero title="Sales Enquiries" variant="page" />
+<div class="prose-tb mx-auto max-w-[1200px] px-[15px] pt-[11px]">
+  <p class="!mb-0 leading-[22.4px] text-navy">Sales Enquiries</p>
   <p>
     Please call the office on <a href="tel:+61397204400">03 9720 4400</a> and speak to our friendly staff to place an order or for technical advice. Or you can email us at
     <a href="mailto:sales@trubluoil.com.au">sales@trubluoil.com.au</a>.

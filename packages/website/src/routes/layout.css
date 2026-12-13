@@ -11,38 +11,35 @@
   --color-ink: #222222;
 }
 
-/* Markdown from the CMS */
+/* HTML from the CMS and the content pages, styled like the old site */
 .prose-tb {
-  @apply text-[15px] leading-relaxed text-ink;
+  @apply text-[14px] leading-[23.8px] text-[#787878];
 }
 .prose-tb p {
-  @apply my-3;
+  @apply mb-[12px];
 }
 .prose-tb ul {
-  @apply my-3 list-disc pl-6;
+  @apply mb-[20px] ml-[15.4px] list-disc leading-[22.4px];
 }
 .prose-tb ol {
-  @apply my-3 list-decimal pl-6;
-}
-.prose-tb li {
-  @apply my-1;
+  @apply mb-[20px] ml-[15.4px] list-decimal leading-[22.4px];
 }
 .prose-tb h2 {
-  @apply mt-8 mb-3 font-display text-2xl font-bold text-ink;
+  @apply mt-[20px] mb-[7px] font-display text-[37px] leading-[46.25px] font-semibold text-ink;
 }
 .prose-tb h3 {
-  @apply mt-5 mb-2 font-display text-lg font-semibold;
+  @apply mt-[20px] mb-[7px] font-display text-[24px] leading-[30px] font-semibold text-ink;
 }
 .prose-tb a {
-  @apply text-navy underline;
+  @apply text-navy;
+}
+.prose-tb strong {
+  @apply font-bold;
 }
 .prose-tb table {
-  @apply my-4 w-full border-collapse text-sm;
+  @apply my-4 w-full border-collapse;
 }
 .prose-tb th,
 .prose-tb td {
-  @apply border border-slate-300 px-3 py-1.5 text-left;
-}
-.prose-tb th {
-  @apply bg-slate-100;
+  @apply border border-[#ddd] px-3 py-1.5 text-left;
 }

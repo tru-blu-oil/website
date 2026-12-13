@@ -1,8 +1,15 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { siteImage } from '#lib/content.ts';
+  import { siteImage, slides } from '#lib/content.ts';
 
-  const hero = siteImage('hero');
+  const images = slides();
+  const statement = siteImage('statement');
+  // The old site's slider: a new picture every 9 seconds.
+  let current = $state(0);
+  $effect(() => {
+    const id = setInterval(() => (current = (current + 1) % images.length), 9000);
+    return () => clearInterval(id);
+  });
   const cards = [
     {
       title: 'Tru-Blu Products',
@@ -30,30 +37,26 @@
 
 <svelte:head><title>Tru Blu Oil – Contact (03) 9720 4400</title></svelte:head>
 
-<section
-  class="relative flex h-[34rem] items-center justify-center bg-navy bg-cover bg-center px-4"
-  style:background-image={hero ? `url(${hero})` : 'linear-gradient(160deg, #1b1a48 0%, #262262 40%, #4b3a5e 75%, #c97b2a 100%)'}
->
-  <h2 class="text-center font-display text-3xl font-bold text-navy [text-shadow:0_0_12px_rgb(255_255_255/0.6)] sm:text-5xl" class:text-white={!hero}>
-    Blending Lubricants in Australia since 1979
-  </h2>
+<section class="relative h-[232px] overflow-hidden bg-navy sm:h-[376px] md:h-[495px] lg:h-[600px]">
+  {#each images as src, i (src)}
+    <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000" class:opacity-0={i !== current} style:background-image="url({src})"></div>
+  {/each}
+  {#if statement}
+    <img src={statement} alt="Blending Lubricants in Australia since 1979" class="absolute bottom-[8.33%] left-1/2 w-[95%] max-w-[1300px] -translate-x-1/2" />
+  {/if}
 </section>
 
-<section class="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-8 md:grid-cols-3">
+<section class="mx-auto grid max-w-[1230px] pb-[65px] md:grid-cols-3">
   {#each cards as card (card.title)}
-    <a href={card.href} class="group block text-center">
-      {#if card.image}
-        <img src={card.image} alt={card.label} class="mx-auto h-auto w-full max-w-sm" />
-      {:else}
-        <div
-          class="flex h-24 items-center bg-linear-to-r from-navy from-60% to-slate-400 px-5 font-display text-2xl text-white [clip-path:polygon(0_0,72%_0,80%_50%,72%_100%,0_100%)] group-hover:from-navy-dark"
-        >
-          {card.label}
-        </div>
-      {/if}
-      <h3 class="mt-6 font-display text-lg font-semibold">{card.title}</h3>
-      <span class="mx-auto mt-3 block h-0.5 w-12 bg-accent"></span>
-      <p class="mt-4 text-sm leading-relaxed text-slate-600">{card.text}</p>
+    <a href={card.href} class="mt-[50px] block text-center">
+      {#if card.image}<img src={card.image} alt={card.label} class="mx-auto h-[80px] w-[300px]" />{/if}
+      <h4
+        class="mt-[30px] mb-[16px] px-[35px] font-display text-[19px] leading-[23.75px] font-semibold text-ink after:mx-auto after:mt-[20px] after:block after:h-[3px] after:w-[40px] after:bg-accent"
+      >
+        {card.title}
+      </h4>
+      <p class="mb-[20px] px-[35px] pt-[5px] pb-[20px] leading-[23.8px] text-[#787878]">{card.text}</p>
     </a>
   {/each}
 </section>
+<div class="h-[176px] bg-[#f8f9f9]"></div>

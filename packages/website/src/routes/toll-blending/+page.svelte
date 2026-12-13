@@ -4,8 +4,9 @@
 
 <svelte:head><title>Toll Blending – Tru Blu Oil</title></svelte:head>
 
-<PageHero title="Toll Blending" />
-<div class="prose-tb mx-auto max-w-4xl px-4 py-10 sm:px-8">
+<PageHero title="Toll Blending" variant="page" />
+<div class="prose-tb mx-auto max-w-[1200px] px-[15px] pt-[11px]">
+  <p class="!mb-0 leading-[22.4px] text-navy">Toll Blending</p>
   <p>
     We have the knowledge, experience, specialist technical skills and the largest blending capacity of any independent lubricant manufacturer in Australia to be able to blend
     tailor made lubricants to your needs. Along with this we also provide a full private label branding and packaging solution for you.

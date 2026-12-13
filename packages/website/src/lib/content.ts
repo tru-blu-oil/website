@@ -101,13 +101,21 @@ const imageFor = (dir: string, key: string) => filesIn(dir).find((f) => IMAGE.te
 export const siteImage = (name: string) => imageFor('site', name);
 export const productImage = (p: Product) => imageFor('products', p.code);
 export const categoryBanner = (c?: Category) => (c ? imageFor('categories', c.slug) : undefined);
+export const categoryTile = (c: Category) => imageFor('categories', `${c.slug}-tile`);
+/** Home page slider images: content/site/slide-01.jpg, slide-02.jpg … in name order. */
+export const slides = () =>
+  filesIn('site')
+    .filter((f) => f.name.startsWith('slide-'))
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((f) => f.url);
 
 export function productDocuments(p: Product) {
+  const sds = `${p.code}.pdf`;
   return filesIn('products')
-    .filter((f) => f.name === `${p.code}.pdf` || (f.name.startsWith(`${p.code}--`) && f.name.endsWith('.pdf')))
+    .filter((f) => f.name === sds || (f.name.startsWith(`${p.code}--`) && f.name.endsWith('.pdf')))
+    .sort((a, b) => Number(b.name === sds) - Number(a.name === sds) || a.name.localeCompare(b.name))
     .map((f) => ({
       url: f.url,
-      label: f.name === `${p.code}.pdf` ? 'Safety Data Sheet' : f.name.slice(p.code.length + 2, -4).replace(/[-_]+/g, ' '),
-    }))
-    .sort((a, b) => (a.label === 'Safety Data Sheet' ? -1 : a.label.localeCompare(b.label)));
+      label: f.name === sds ? `Material Safety Data Sheet – ${p.name}` : f.name.slice(p.code.length + 2, -4).replace(/[-_]+/g, ' '),
+    }));
 }
