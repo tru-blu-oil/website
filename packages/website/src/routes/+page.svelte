@@ -55,15 +55,24 @@
 
 <!-- Hero -->
 <!-- Layers: photos (z-0) < facts strip (z-20) < hero text and search (z-30), so the facts strip can
-     overlap the photo while search results still drop over the strip. -->
-<section class="relative flex min-h-[88svh] items-center bg-navy-deep">
+     overlap the photo while search results still drop over the strip.
+     Phones show the wide photos as a full-width 16:9 band under the header, so they aren't cropped
+     to a narrow tall slice; from tablet up they fill the hero behind the text. -->
+<section class="relative bg-navy-deep sm:flex sm:min-h-[88svh] sm:items-center">
   {#each images as src, i (src)}
-    <img {src} alt="" class="absolute inset-0 z-0 size-full object-cover transition-opacity duration-[1500ms] {i === current ? 'opacity-100' : 'opacity-0'}" />
+    <img
+      {src}
+      alt=""
+      class="absolute inset-x-0 top-20 z-0 aspect-video w-full object-cover transition-opacity duration-[1500ms] sm:inset-0 sm:aspect-auto sm:size-full {i === current
+        ? 'opacity-100'
+        : 'opacity-0'}"
+    />
   {/each}
-  <div class="absolute inset-0 z-0 bg-linear-to-r from-navy-deep/95 via-navy/75 to-navy/20"></div>
-  <div class="absolute inset-x-0 bottom-0 z-0 h-40 bg-linear-to-t from-navy-deep/60 to-transparent"></div>
+  <div class="absolute inset-x-0 top-20 z-0 aspect-video bg-linear-to-b from-navy-deep/10 via-navy-deep/30 to-navy-deep sm:hidden"></div>
+  <div class="absolute inset-0 z-0 hidden bg-linear-to-r from-navy-deep/95 via-navy/75 to-navy/20 sm:block"></div>
+  <div class="absolute inset-x-0 bottom-0 z-0 hidden h-40 bg-linear-to-t from-navy-deep/60 to-transparent sm:block"></div>
 
-  <div class="pointer-events-none relative z-30 container-x pt-36 pb-20 lg:pt-40">
+  <div class="pointer-events-none relative z-30 container-x pt-[calc(5rem+56.25vw)] pb-20 sm:pt-36 lg:pt-40">
     <div class="pointer-events-auto max-w-2xl">
       <p class="eyebrow !text-sky">Lubrication synergy</p>
       <h1 class="mt-4 font-display text-4xl leading-[1.1] font-extrabold text-white sm:text-6xl">Blending lubricants in Australia since 1979</h1>

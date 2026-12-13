@@ -8,10 +8,7 @@
   const count = $derived(productCount(category));
 </script>
 
-<a
-  href={resolve('/products/[...path]', { path: category.slug })}
-  class="group relative isolate flex aspect-square items-end overflow-hidden rounded-2xl bg-navy shadow-sm sm:aspect-[4/3]"
->
+<a href={resolve('/products/[...path]', { path: category.slug })} class="group relative isolate flex aspect-[4/3] items-end overflow-hidden rounded-2xl bg-navy shadow-sm">
   {#if image}<img src={image} alt="" loading="lazy" class="absolute inset-0 -z-10 size-full object-cover transition duration-500 group-hover:scale-105" />{/if}
   <div class="absolute inset-0 -z-10 bg-linear-to-t from-navy-deep via-navy-deep/50 to-transparent"></div>
   <div class="flex w-full items-end justify-between gap-3 p-3.5 sm:p-5">
