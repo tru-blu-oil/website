@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "check": "tsc",
-    "pull": "node src/sync.ts pull",
-    "push": "node src/sync.ts push"
+    "pull": "node src/index.ts pull",
+    "push": "node src/index.ts push"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",

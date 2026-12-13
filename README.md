@@ -65,7 +65,7 @@ pnpm cms:stop
 Use it after pulling someone else's changes from git.
 
 If you change fields in Directus, run `pnpm cms:snapshot` and commit `packages/cms/snapshot.yaml`.
-Then add the new field to `packages/sync/src/sync.ts` and `packages/website/src/lib/content.ts`.
+Then add the new field to `packages/sync/src/utils/tables.ts` and `packages/website/src/lib/content.ts`.
 
 ### Data model
 
