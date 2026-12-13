@@ -1,6 +1,12 @@
 [
 	{
 		"category": "automotive",
+		"sub_category": "motorcycle-oil",
+		"product": "08-088",
+		"sort_order": 0
+	},
+	{
+		"category": "automotive",
 		"sub_category": "other-automotive",
 		"product": "08-088",
 		"sort_order": 10
