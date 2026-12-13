@@ -10,6 +10,7 @@
 		"check": "pnpm -r check",
 		"lint": "prettier --check .",
 		"format": "prettier --write .",
+		"cms:setup": "pnpm --filter cms run setup",
 		"cms": "pnpm --filter cms run up",
 		"cms:stop": "pnpm --filter cms run stop",
 		"cms:schema": "pnpm --filter cms run schema",

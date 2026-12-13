@@ -41,14 +41,17 @@ Directus runs locally in Docker and stores its data in SQLite (`packages/cms/dat
 uploads in `packages/cms/uploads/`; neither is committed. The files in `packages/website/content/` are the source of
 truth that gets committed and built.
 
-First time:
+First time (or after a fresh clone), with Docker running:
 
 ```bash
-cp packages/cms/.env.example packages/cms/.env   # then set SECRET and an admin password
-pnpm cms                    # start Directus on http://localhost:8055
-pnpm cms:schema             # create the collections from packages/cms/snapshot.yaml
-pnpm cms:push               # load the content into Directus
+pnpm install
+pnpm cms:setup
 ```
+
+`cms:setup` creates `packages/cms/.env` with a random admin password (printed once, so save it),
+starts Directus, creates the tables from `packages/cms/snapshot.yaml`, and loads all the content,
+images and MSDSs from git. It refuses to run if a Directus database already exists, so it can't
+overwrite edits that haven't been pulled.
 
 Day to day:
 
