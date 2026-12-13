@@ -1,6 +1,6 @@
 // Product data lives in content/*.json (pulled from Directus with `pnpm cms:pull`):
-//   categories, sub-categories, products, and product-matrix, which places products under a
-//   category and optionally a sub category. Text fields are HTML.
+//   categories, sub-categories, products, and product-matrix, which places each product under a
+//   category and sub category by their ids. Text fields are HTML.
 // Images and PDFs live in content/, named by convention:
 //   content/products/<id>.png|jpg|jpeg|webp     product image
 //   content/products/<id>.pdf                    safety data sheet
@@ -12,7 +12,17 @@ import matrixJson from '../../content/product-matrix.json';
 import productsJson from '../../content/products.json';
 import subCategoriesJson from '../../content/sub-categories.json';
 
-type Listed = { slug: string; name: string; sort_order?: number };
+type Listed = {
+  id: string;
+  /** What the site shows: alternate_name when it is set (e.g. "Other"), otherwise the name. */
+  name: string;
+  /** The name as entered in Directus (e.g. "Other Grease"). */
+  fullName: string;
+  slug: string;
+  sort_order?: number;
+};
+type ListedJson = Omit<Listed, 'fullName'> & { alternate_name?: string };
+const withDisplayName = (x: ListedJson): Listed => ({ ...x, fullName: x.name, name: x.alternate_name || x.name });
 export type Category = Listed;
 export type SubCategory = Listed;
 export type Product = {
@@ -31,25 +41,34 @@ export type Product = {
 };
 export type MatrixRow = { category: string; sub_category: string; product?: string };
 
-export const categories = categoriesJson as Category[];
-export const subCategories = subCategoriesJson as SubCategory[];
+export const categories: Category[] = (categoriesJson as ListedJson[]).map(withDisplayName);
+export const subCategories: SubCategory[] = (subCategoriesJson as ListedJson[]).map(withDisplayName);
 export const products = productsJson as Product[];
 const matrix = matrixJson as MatrixRow[];
 
 // Fail the build with a readable message if a product-matrix row points at something that doesn't exist.
 const badRows = matrix.flatMap((r, i) => {
   const missing = [
-    !categories.some((c) => c.slug === r.category) && `category "${r.category}"`,
-    !r.sub_category ? 'sub_category' : !subCategories.some((s) => s.slug === r.sub_category) && `sub_category "${r.sub_category}"`,
+    !categories.some((c) => c.id === r.category) && `category "${r.category}"`,
+    !r.sub_category ? 'sub_category' : !subCategories.some((s) => s.id === r.sub_category) && `sub_category "${r.sub_category}"`,
     r.product && !products.some((p) => p.id === r.product) && `product "${r.product}"`,
   ].filter(Boolean);
   return missing.length ? [`  row ${i + 1}: no ${missing.join(', no ')}`] : [];
 });
 if (badRows.length) throw new Error(`content/product-matrix.json refers to things that don't exist:\n${badRows.join('\n')}`);
 
-const find = <T extends Listed>(list: T[], slug?: string) => list.find((x) => x.slug === slug);
+const byId = <T extends Listed>(list: T[], id?: string) => list.find((x) => x.id === id);
+/** The sub categories a category lists, in matrix order. */
+const subsOf = (c: Category) => distinct(matrix.filter((r) => r.category === c.id).map((r) => byId(subCategories, r.sub_category)));
 const bySort = (a: Listed, b: Listed) => (a.sort_order ?? Infinity) - (b.sort_order ?? Infinity) || a.name.localeCompare(b.name);
 const distinct = <T>(xs: (T | undefined)[]) => [...new Set(xs)].filter((x): x is T => x != null);
+
+// Sub category slugs only need to be unique within a category (every category can have an "other").
+const clashes = categories.flatMap((c) => {
+  const slugs = subsOf(c).map((x) => x.slug);
+  return slugs.filter((x, i) => slugs.indexOf(x) !== i).map((x) => `  ${c.slug}/${x}`);
+});
+if (clashes.length) throw new Error(`Two sub categories in one category share a slug:\n${clashes.join('\n')}`);
 
 export const topCategories = () => [...categories].sort(bySort);
 
@@ -58,11 +77,11 @@ export type Place = { category: Category; sub?: SubCategory };
 
 /** Resolve URL segments like ['automotive', 'petrol-engine-oil']. */
 export function resolvePlace([c, s, ...rest]: string[]): Place | undefined {
-  const category = find(categories, c);
+  const category = categories.find((x) => x.slug === c);
   if (!category || rest.length) return;
   if (!s) return { category };
-  const sub = find(subCategories, s);
-  if (sub && matrix.some((r) => r.category === c && r.sub_category === s)) return { category, sub };
+  const sub = subsOf(category).find((x) => x.slug === s);
+  if (sub) return { category, sub };
 }
 
 export const placePath = (p: Place) => [p.category.slug, p.sub?.slug].filter(Boolean).join('/');
@@ -74,9 +93,8 @@ export type ListItem = { sub: SubCategory; product?: undefined } | { product: Pr
  * flagship ones first, then by name.
  */
 export function listing(p: Place): ListItem[] {
-  const rows = matrix.filter((r) => r.category === p.category.slug);
-  const subs = p.sub ? [] : distinct(rows.map((r) => r.sub_category)).map((s) => find(subCategories, s)!);
-  const placed = distinct(rows.filter((r) => r.product && r.sub_category === p.sub?.slug).map((r) => r.product));
+  const subs = p.sub ? [] : subsOf(p.category);
+  const placed = distinct(matrix.filter((r) => r.product && r.category === p.category.id && r.sub_category === p.sub?.id).map((r) => r.product));
   return [
     ...subs.sort(bySort).map((sub) => ({ sub })),
     ...placed
@@ -87,13 +105,15 @@ export function listing(p: Place): ListItem[] {
 }
 
 /** Every listing page, for prerendering. */
-export const allPlacePaths = () => distinct(matrix.flatMap((r) => [r.category, r.sub_category && `${r.category}/${r.sub_category}`]));
+export const allPlacePaths = () => categories.flatMap((category) => [placePath({ category }), ...subsOf(category).map((sub) => placePath({ category, sub }))]);
 
 /** The first place a product is listed, used for its breadcrumbs and banner. */
 export function productPlace(p: Product): Place | undefined {
   const r = matrix.find((r) => r.product === p.id);
-  return r && resolvePlace([r.category, r.sub_category].filter((s) => s != null));
+  return r && placeOf(r);
 }
+
+const placeOf = (r: MatrixRow): Place => ({ category: byId(categories, r.category)!, sub: byId(subCategories, r.sub_category) });
 
 const files = import.meta.glob('/content/{products,categories,site}/*', {
   query: '?url',
@@ -132,17 +152,13 @@ export function productDocuments(p: Product) {
 }
 
 /** Every place a product is listed, in matrix order. */
-export const productPlaces = (p: Product): Place[] =>
-  matrix
-    .filter((r) => r.product === p.id)
-    .map((r) => resolvePlace([r.category, r.sub_category].filter((s) => s != null)))
-    .filter((x): x is Place => !!x);
+export const productPlaces = (p: Product): Place[] => matrix.filter((r) => r.product === p.id).map(placeOf);
 
 /** Products listed directly in a place (a sub category, or a category with no sub category). */
 export const productsIn = (p: Place) => listing(p).flatMap((i) => (i.product ? [i.product] : []));
 
 /** How many distinct products are listed anywhere under a category. */
-export const productCount = (c: Category) => new Set(matrix.filter((r) => r.category === c.slug && r.product).map((r) => r.product)).size;
+export const productCount = (c: Category) => new Set(matrix.filter((r) => r.category === c.id && r.product).map((r) => r.product)).size;
 
 /** Other products from the product's first place, for "related products". */
 export function relatedProducts(p: Product, limit = 4) {

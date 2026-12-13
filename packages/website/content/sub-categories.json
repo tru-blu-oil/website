@@ -1,267 +1,330 @@
 [
 	{
-		"slug": "petrol-engine-oil",
+		"id": "25cab61d-cfc6-4dd1-8a2b-53cb3b6c9583",
 		"name": "Petrol Engine Oil",
+		"slug": "petrol-engine-oil",
 		"sort_order": 100
 	},
 	{
-		"slug": "duro-el-hydraulic-oil",
+		"id": "dbfa82a9-8190-406a-91ed-5af4f666a680",
 		"name": "Duro EL Hydraulic Oil",
+		"slug": "duro-el-hydraulic-oil",
 		"sort_order": 200
 	},
 	{
-		"slug": "duro-ultra-hydraulic-oil",
+		"id": "9db2dc17-764b-456c-a5fe-82d267b0b46c",
 		"name": "Duro Ultra Hydraulic Oil",
+		"slug": "duro-ultra-hydraulic-oil",
 		"sort_order": 300
 	},
 	{
-		"slug": "duro-hvi-hi-temp-hydraulic-oil",
+		"id": "1badc116-ece7-4e7b-9d11-675b4dfffe03",
 		"name": "Duro HVI Hi-Temp Hydraulic Oil",
+		"slug": "duro-hvi-hi-temp-hydraulic-oil",
 		"sort_order": 400
 	},
 	{
-		"slug": "duro-zinc-free-hydraulic-oil",
+		"id": "305dbec5-c758-45b1-a074-ce3c2827f74f",
 		"name": "Duro Zinc Free Hydraulic Oil",
+		"slug": "duro-zinc-free-hydraulic-oil",
 		"sort_order": 500
 	},
 	{
-		"slug": "biodegradable-hydraulic-oil",
+		"id": "eed8a2bf-0101-4901-8daa-61bae289b091",
 		"name": "Biodegradable Hydraulic Oil",
+		"slug": "biodegradable-hydraulic-oil",
 		"sort_order": 600
 	},
 	{
-		"slug": "ob40",
+		"id": "8883233b-8185-4aba-bdd8-1b638c14585a",
 		"name": "OB40",
+		"slug": "ob40",
 		"sort_order": 700
 	},
 	{
-		"slug": "4-stroke-mono-grade-oil",
+		"id": "9c5ac0eb-4cec-41e4-8a19-c2a8b00ac419",
 		"name": "4 Stroke Mono Grade Oil",
+		"slug": "4-stroke-mono-grade-oil",
 		"sort_order": 800
 	},
 	{
-		"slug": "trunk-piston-engine-oil",
+		"id": "27c2ecb9-1c4c-47d3-9244-50e4d8b44272",
 		"name": "Trunk Piston Engine Oil",
+		"slug": "trunk-piston-engine-oil",
 		"sort_order": 900
 	},
 	{
-		"slug": "chain-and-bar-oil",
+		"id": "69b003a4-ee38-4f12-b5a6-dd757ecfa5cf",
 		"name": "Chain & Bar Oil",
+		"slug": "chain-and-bar-oil",
 		"sort_order": 1000
 	},
 	{
-		"slug": "2-stroke-oil",
+		"id": "9699a8bb-2fc6-43e9-a0cb-590142f2fcd5",
 		"name": "2 Stroke Oil",
+		"slug": "2-stroke-oil",
 		"sort_order": 1100
 	},
 	{
-		"slug": "4-stroke-mower-oil",
+		"id": "21c8534d-e73f-4f3e-8269-972f3ab77fce",
 		"name": "4 Stroke Mower Oil",
+		"slug": "4-stroke-mower-oil",
 		"sort_order": 1200
 	},
 	{
-		"slug": "diesel-generators",
+		"id": "b37fa866-b947-48c7-9422-36690e529e99",
 		"name": "Diesel Generators",
+		"slug": "diesel-generators",
 		"sort_order": 1300
 	},
 	{
-		"slug": "turbine-fluid",
+		"id": "9c0684cb-c99f-4fd1-bb52-4b22eb76bfe5",
 		"name": "Turbine Fluid",
+		"slug": "turbine-fluid",
 		"sort_order": 1400
 	},
 	{
-		"slug": "gas-generators",
+		"id": "602bc1c7-a008-49ec-ba92-5b7a79e0e0ab",
 		"name": "Gas Generators",
+		"slug": "gas-generators",
 		"sort_order": 1500
 	},
 	{
-		"slug": "heat-transfer-fluid",
+		"id": "29dd2d5e-01eb-4037-a097-34dbb757c857",
 		"name": "Heat Transfer Fluid",
+		"slug": "heat-transfer-fluid",
 		"sort_order": 1600
 	},
 	{
-		"slug": "saw-blade-oil",
+		"id": "25c7202c-3ef9-457d-aed9-8bd3cc7e6111",
 		"name": "Saw Blade Oil",
+		"slug": "saw-blade-oil",
 		"sort_order": 1700
 	},
 	{
-		"slug": "log-end-sealer",
+		"id": "d4677291-50f1-4260-b1ee-710366b44269",
 		"name": "Log End Sealer",
+		"slug": "log-end-sealer",
 		"sort_order": 1800
 	},
 	{
-		"slug": "diesel-engine-oil",
+		"id": "48e1fa81-4b2c-40b6-83c4-e208249a90a3",
 		"name": "Diesel Engine Oil",
+		"slug": "diesel-engine-oil",
 		"sort_order": 1900
 	},
 	{
-		"slug": "transmission-fluid",
+		"id": "f8fb88f2-29e2-439d-86a1-0d1e5544265c",
 		"name": "Transmission Fluid",
+		"slug": "transmission-fluid",
 		"sort_order": 2000
 	},
 	{
-		"slug": "gear-and-diff-oil",
+		"id": "7ba96e79-03ec-4644-8a83-d9469d43bfbd",
 		"name": "Gear & Diff Oil",
+		"slug": "gear-and-diff-oil",
 		"sort_order": 2100
 	},
 	{
-		"slug": "coolant",
+		"id": "dc811377-db09-4989-bf8b-bd007d8561f8",
 		"name": "Coolant",
+		"slug": "coolant",
 		"sort_order": 2200
 	},
 	{
-		"slug": "gear-oil",
+		"id": "82d073b2-ced3-444f-b543-b4712ba557ff",
 		"name": "Gear Oil",
+		"slug": "gear-oil",
 		"sort_order": 2300
 	},
 	{
-		"slug": "final-drive-and-axle-oils",
+		"id": "4bf7ac95-b503-425b-afbb-e872cb8ce8af",
 		"name": "Final Drive and Axle Oils",
+		"slug": "final-drive-and-axle-oils",
 		"sort_order": 2400
 	},
 	{
-		"slug": "agritrans-utto",
+		"id": "de612bc4-2962-4006-9245-72e6d97b3cd0",
 		"name": "Agritrans UTTO",
+		"slug": "agritrans-utto",
 		"sort_order": 2600
 	},
 	{
-		"slug": "powershift-transmission-fluid-t-o-4",
+		"id": "8b83a2c7-9a0a-4f84-b307-d52bf649c6af",
 		"name": "Powershift Transmission Fluid T.O.4",
+		"slug": "powershift-transmission-fluid-t-o-4",
 		"sort_order": 2700
 	},
 	{
-		"slug": "transmission-fluid-t-0-4",
+		"id": "4d83f85f-3b1d-405f-83e5-b2fc1930f81b",
 		"name": "Transmission Fluid T.0.4",
+		"slug": "transmission-fluid-t-0-4",
 		"sort_order": 2800
 	},
 	{
-		"slug": "hydraulic-oil",
+		"id": "e3a76127-33bb-4a2e-b294-bacbf5d56d1a",
 		"name": "Hydraulic Oil",
+		"slug": "hydraulic-oil",
 		"sort_order": 2900
 	},
 	{
-		"slug": "vacuum-pump-oil",
+		"id": "e8309fc9-ed29-4aad-afdb-20c2613dadfd",
 		"name": "Vacuum Pump Oil",
+		"slug": "vacuum-pump-oil",
 		"sort_order": 3000
 	},
 	{
-		"slug": "farmall-stou",
+		"id": "8eb55e2b-ddf5-4b7a-8129-d2e88fd97979",
 		"name": "Farmall STOU",
+		"slug": "farmall-stou",
 		"sort_order": 3100
 	},
 	{
-		"slug": "rock-drill-oil",
+		"id": "52abdb88-7d5a-475b-9804-f7017e25659a",
 		"name": "Rock Drill Oil",
+		"slug": "rock-drill-oil",
 		"sort_order": 3200
 	},
 	{
-		"slug": "hammer-oil",
+		"id": "2b3aa899-561c-4cdd-99e6-b6791ef3501c",
 		"name": "Hammer Oil",
+		"slug": "hammer-oil",
 		"sort_order": 3300
 	},
 	{
-		"slug": "compressor-oil",
+		"id": "497fd0de-8c2c-4dcf-aeda-04980ef56b1c",
 		"name": "Compressor Oil",
+		"slug": "compressor-oil",
 		"sort_order": 3400
 	},
 	{
-		"slug": "industrial-gear-oil",
+		"id": "186f324a-c720-4467-8212-ef75bcad324b",
 		"name": "Industrial Gear Oil",
+		"slug": "industrial-gear-oil",
 		"sort_order": 3500
 	},
 	{
-		"slug": "machine-oil",
+		"id": "eeb783c5-6b38-4c64-91dd-18a7b47f4d36",
 		"name": "Machine Oil",
+		"slug": "machine-oil",
 		"sort_order": 3600
 	},
 	{
-		"slug": "metal-working-lube",
+		"id": "0764d64b-006b-4357-bd30-aeafc4ca963d",
 		"name": "Metal Working Lube",
+		"slug": "metal-working-lube",
 		"sort_order": 3700
 	},
 	{
-		"slug": "way-lubricants",
+		"id": "0e6bbc82-7325-447d-ae76-4254edf90872",
 		"name": "Way Lubricants",
+		"slug": "way-lubricants",
 		"sort_order": 3800
 	},
 	{
-		"slug": "degreasers",
+		"id": "6936b41b-8e92-4276-978a-608b11e6225a",
 		"name": "Degreasers",
+		"slug": "degreasers",
 		"sort_order": 3900
 	},
 	{
-		"slug": "fire-resistant-hydraulic-fluid",
+		"id": "b43318ee-6d48-497c-b0f0-9ecc437bf09d",
 		"name": "Fire Resistant Hydraulic Fluid",
+		"slug": "fire-resistant-hydraulic-fluid",
 		"sort_order": 4000
 	},
 	{
-		"slug": "food-grade-hydraulic-oil",
+		"id": "b0c412f7-6f83-40b4-b6a7-40dc07e2b09c",
 		"name": "Food Grade Hydraulic Oil",
+		"slug": "food-grade-hydraulic-oil",
 		"sort_order": 4100
 	},
 	{
-		"slug": "locomotive-engine-oil",
+		"id": "1079d74a-7655-4d27-b574-2ae91cb6c332",
 		"name": "Locomotive Engine Oil",
+		"slug": "locomotive-engine-oil",
 		"sort_order": 4200
 	},
 	{
-		"slug": "marine-gear-oil",
+		"id": "19acacbe-4daa-47f1-ba09-2219fd5b05d7",
 		"name": "Marine Gear Oil",
+		"slug": "marine-gear-oil",
 		"sort_order": 4300
 	},
 	{
-		"slug": "stern-tube-oil",
+		"id": "51d7c79a-28da-43c4-be1c-8326828e5be0",
 		"name": "Stern Tube Oil",
+		"slug": "stern-tube-oil",
 		"sort_order": 4400
 	},
 	{
-		"slug": "other-automotive",
-		"name": "Other Automotive",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-garden-care",
-		"name": "Other Garden Care",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-speciality",
-		"name": "Other Speciality",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-transport-sector",
-		"name": "Other Transport Sector",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-grease",
-		"name": "Other Grease",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-mining-and-construction",
-		"name": "Other Mining & Construction",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-marine",
-		"name": "Other Marine",
-		"sort_order": 100000
-	},
-	{
-		"slug": "other-agriculture",
+		"id": "6a9b6490-1d37-487c-a37b-27d7d444df75",
 		"name": "Other Agriculture",
+		"alternate_name": "Other",
+		"slug": "other",
 		"sort_order": 100000
 	},
 	{
-		"slug": "other-timber",
-		"name": "Other Timber",
+		"id": "2bfcd59d-b830-48a8-a5e6-4944cff407a6",
+		"name": "Other Automotive",
+		"alternate_name": "Other",
+		"slug": "other",
 		"sort_order": 100000
 	},
 	{
-		"slug": "other-refining-and-power-generation",
+		"id": "29b587ad-61f8-4164-99d7-00a3380e0e24",
+		"name": "Other Garden Care",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "3144d006-7581-456b-b0b9-ac2ca61fa6cb",
+		"name": "Other Grease",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "3b892312-04a2-422a-82b5-3fea56e02245",
+		"name": "Other Marine",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "1c13a5f5-a9c8-4357-b911-516665bfa276",
+		"name": "Other Mining & Construction",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "5c1bece3-8661-4e7c-84d5-4a6ad808251b",
 		"name": "Other Refining and Power Generation",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "a480b565-fa46-4e2c-a596-bb64644f2db0",
+		"name": "Other Speciality",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "61683a6f-80ad-48e7-9ff8-2a43462c009c",
+		"name": "Other Timber",
+		"alternate_name": "Other",
+		"slug": "other",
+		"sort_order": 100000
+	},
+	{
+		"id": "f27637e6-e060-4224-844a-b73973eb9359",
+		"name": "Other Transport Sector",
+		"alternate_name": "Other",
+		"slug": "other",
 		"sort_order": 100000
 	}
 ]

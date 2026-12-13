@@ -8,8 +8,7 @@ import { tidy } from './tidy.ts';
 // Directus -> packages/website/content/*.json and product files.
 export const pull = async () => {
   for (const t of TABLES) {
-    const sort = t.collection === 'products' ? 'name' : t.pk === 'id' ? 'id' : 'sort_order';
-    const rows = await api('GET', `/items/${t.collection}?limit=-1&sort=${sort}`);
+    const rows = await api('GET', `/items/${t.collection}?limit=-1&sort=${t.sort}`);
     fs.writeFileSync(
       contentFile(t.file),
       JSON.stringify(

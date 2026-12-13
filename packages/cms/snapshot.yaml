@@ -117,35 +117,35 @@ collections:
       name: sub_categories
 fields:
   - collection: categories
-    field: slug
-    type: string
+    field: id
+    type: uuid
     meta:
       collection: categories
       conditions: null
       display: null
       display_options: null
-      field: slug
+      field: id
       group: null
-      hidden: false
+      hidden: true
       interface: input
-      note: URL segment, e.g. automotive
-      options:
-        slug: true
-      readonly: false
-      required: true
+      note: Generated when the item is created.
+      options: null
+      readonly: true
+      required: false
       searchable: true
-      sort: 2
-      special: null
+      sort: 1
+      special:
+        - uuid
       translations: null
       validation: null
       validation_message: null
       width: full
     schema:
-      name: slug
+      name: id
       table: categories
-      data_type: varchar
+      data_type: char
       default_value: null
-      max_length: 255
+      max_length: 36
       numeric_precision: null
       numeric_scale: null
       is_nullable: false
@@ -174,7 +174,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 1
+      sort: 2
       special: null
       translations: null
       validation: null
@@ -188,8 +188,89 @@ fields:
       max_length: 255
       numeric_precision: null
       numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: categories
+    field: alternate_name
+    type: string
+    meta:
+      collection: categories
+      conditions: null
+      display: null
+      display_options: null
+      field: alternate_name
+      group: null
+      hidden: false
+      interface: input
+      note: Optional. Shown on the website instead of Name when filled in.
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: alternate_name
+      table: categories
+      data_type: varchar
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
       is_nullable: true
       is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: categories
+    field: slug
+    type: string
+    meta:
+      collection: categories
+      conditions: null
+      display: null
+      display_options: null
+      field: slug
+      group: null
+      hidden: false
+      interface: input
+      note: Used in the web address. Must be unique.
+      options:
+        slug: true
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: slug
+      table: categories
+      data_type: varchar
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
       is_indexed: false
       is_primary_key: false
       is_generated: false
@@ -214,7 +295,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 3
+      sort: 5
       special: null
       translations: null
       validation: null
@@ -237,132 +318,6 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
-  - collection: product_matrix
-    field: id
-    type: integer
-    meta:
-      collection: product_matrix
-      conditions: null
-      display: null
-      display_options: null
-      field: id
-      group: null
-      hidden: true
-      interface: null
-      note: null
-      options: null
-      readonly: false
-      required: false
-      searchable: true
-      sort: 4
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-    schema:
-      name: id
-      table: product_matrix
-      data_type: integer
-      default_value: null
-      max_length: null
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: false
-      is_unique: false
-      is_indexed: false
-      is_primary_key: true
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: true
-      foreign_key_table: null
-      foreign_key_column: null
-  - collection: product_matrix
-    field: category
-    type: string
-    meta:
-      collection: product_matrix
-      conditions: null
-      display: related-values
-      display_options:
-        template: '{{name}}'
-      field: category
-      group: null
-      hidden: false
-      interface: select-dropdown-m2o
-      note: null
-      options:
-        template: '{{name}}'
-      readonly: false
-      required: true
-      searchable: true
-      sort: 2
-      special:
-        - m2o
-      translations: null
-      validation: null
-      validation_message: null
-      width: half
-    schema:
-      name: category
-      table: product_matrix
-      data_type: varchar
-      default_value: null
-      max_length: 255
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: false
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: categories
-      foreign_key_column: slug
-  - collection: product_matrix
-    field: sub_category
-    type: string
-    meta:
-      collection: product_matrix
-      conditions: null
-      display: related-values
-      display_options:
-        template: '{{name}}'
-      field: sub_category
-      group: null
-      hidden: false
-      interface: select-dropdown-m2o
-      note: null
-      options:
-        template: '{{name}}'
-      readonly: false
-      required: true
-      searchable: true
-      sort: 3
-      special:
-        - m2o
-      translations: null
-      validation: null
-      validation_message: null
-      width: half
-    schema:
-      name: sub_category
-      table: product_matrix
-      data_type: varchar
-      default_value: null
-      max_length: 255
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: sub_categories
-      foreign_key_column: slug
   - collection: product_matrix
     field: product
     type: string
@@ -406,6 +361,133 @@ fields:
       has_auto_increment: false
       foreign_key_table: products
       foreign_key_column: id
+  - collection: product_matrix
+    field: category
+    type: string
+    meta:
+      collection: product_matrix
+      conditions: null
+      display: related-values
+      display_options:
+        template: '{{name}}'
+      field: category
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options:
+        template: '{{name}}'
+      readonly: false
+      required: true
+      searchable: true
+      sort: 2
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: category
+      table: product_matrix
+      data_type: char
+      default_value: null
+      max_length: 36
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: categories
+      foreign_key_column: id
+  - collection: product_matrix
+    field: sub_category
+    type: string
+    meta:
+      collection: product_matrix
+      conditions: null
+      display: related-values
+      display_options:
+        template: '{{name}}'
+      field: sub_category
+      group: null
+      hidden: false
+      interface: select-dropdown-m2o
+      note: null
+      options:
+        template: '{{name}}'
+      readonly: false
+      required: true
+      searchable: true
+      sort: 3
+      special:
+        - m2o
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: sub_category
+      table: product_matrix
+      data_type: char
+      default_value: null
+      max_length: 36
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: sub_categories
+      foreign_key_column: id
+  - collection: product_matrix
+    field: id
+    type: uuid
+    meta:
+      collection: product_matrix
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: Generated when the item is created.
+      options: null
+      readonly: true
+      required: false
+      searchable: true
+      sort: 4
+      special:
+        - uuid
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: id
+      table: product_matrix
+      data_type: char
+      default_value: null
+      max_length: 36
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: true
+      is_indexed: false
+      is_primary_key: true
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
   - collection: products
     field: id
     type: uuid
@@ -771,31 +853,6 @@ fields:
       foreign_key_table: null
       foreign_key_column: null
   - collection: products
-    field: listed_in
-    type: alias
-    meta:
-      collection: products
-      conditions: null
-      display: null
-      display_options: null
-      field: listed_in
-      group: null
-      hidden: false
-      interface: list-o2m
-      note: Where this product appears on the site
-      options:
-        template: '{{category.name}} › {{sub_category.name}}'
-      readonly: false
-      required: false
-      searchable: true
-      sort: 12
-      special:
-        - o2m
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-  - collection: products
     field: image
     type: uuid
     meta:
@@ -918,36 +975,61 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
+  - collection: products
+    field: listed_in
+    type: alias
+    meta:
+      collection: products
+      conditions: null
+      display: null
+      display_options: null
+      field: listed_in
+      group: null
+      hidden: false
+      interface: list-o2m
+      note: Where this product appears on the site
+      options:
+        template: '{{category.name}} › {{sub_category.name}}'
+      readonly: false
+      required: false
+      searchable: true
+      sort: 12
+      special:
+        - o2m
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
   - collection: sub_categories
-    field: slug
-    type: string
+    field: id
+    type: uuid
     meta:
       collection: sub_categories
       conditions: null
       display: null
       display_options: null
-      field: slug
+      field: id
       group: null
-      hidden: false
+      hidden: true
       interface: input
-      note: URL segment, e.g. diesel-engine-oil
-      options:
-        slug: true
-      readonly: false
-      required: true
+      note: Generated when the item is created.
+      options: null
+      readonly: true
+      required: false
       searchable: true
-      sort: 2
-      special: null
+      sort: 1
+      special:
+        - uuid
       translations: null
       validation: null
       validation_message: null
       width: full
     schema:
-      name: slug
+      name: id
       table: sub_categories
-      data_type: varchar
+      data_type: char
       default_value: null
-      max_length: 255
+      max_length: 36
       numeric_precision: null
       numeric_scale: null
       is_nullable: false
@@ -976,7 +1058,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 1
+      sort: 2
       special: null
       translations: null
       validation: null
@@ -990,7 +1072,88 @@ fields:
       max_length: 255
       numeric_precision: null
       numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: sub_categories
+    field: alternate_name
+    type: string
+    meta:
+      collection: sub_categories
+      conditions: null
+      display: null
+      display_options: null
+      field: alternate_name
+      group: null
+      hidden: false
+      interface: input
+      note: Optional. Shown on the website instead of Name when filled in.
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: alternate_name
+      table: sub_categories
+      data_type: varchar
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
       is_nullable: true
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
+  - collection: sub_categories
+    field: slug
+    type: string
+    meta:
+      collection: sub_categories
+      conditions: null
+      display: null
+      display_options: null
+      field: slug
+      group: null
+      hidden: false
+      interface: input
+      note: Used in the web address. Must be unique within a category.
+      options:
+        slug: true
+      readonly: false
+      required: true
+      searchable: true
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      name: slug
+      table: sub_categories
+      data_type: varchar
+      default_value: null
+      max_length: 255
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
       is_unique: false
       is_indexed: false
       is_primary_key: false
@@ -1016,7 +1179,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 3
+      sort: 5
       special: null
       translations: null
       validation: null
@@ -1090,23 +1253,23 @@ systemFields:
       is_indexed: true
 relations:
   - collection: product_matrix
-    field: category
-    related_collection: categories
+    field: product
+    related_collection: products
     meta:
       junction_field: null
       many_collection: product_matrix
-      many_field: category
+      many_field: product
       one_allowed_collections: null
-      one_collection: categories
+      one_collection: products
       one_collection_field: null
       one_deselect_action: nullify
-      one_field: null
+      one_field: listed_in
       sort_field: null
     schema:
       table: product_matrix
-      column: category
-      foreign_key_table: categories
-      foreign_key_column: slug
+      column: product
+      foreign_key_table: products
+      foreign_key_column: id
       constraint_name: null
       on_update: NO ACTION
       on_delete: CASCADE
@@ -1127,27 +1290,27 @@ relations:
       table: product_matrix
       column: sub_category
       foreign_key_table: sub_categories
-      foreign_key_column: slug
+      foreign_key_column: id
       constraint_name: null
       on_update: NO ACTION
-      on_delete: SET NULL
+      on_delete: CASCADE
   - collection: product_matrix
-    field: product
-    related_collection: products
+    field: category
+    related_collection: categories
     meta:
       junction_field: null
       many_collection: product_matrix
-      many_field: product
+      many_field: category
       one_allowed_collections: null
-      one_collection: products
+      one_collection: categories
       one_collection_field: null
       one_deselect_action: nullify
-      one_field: listed_in
+      one_field: null
       sort_field: null
     schema:
       table: product_matrix
-      column: product
-      foreign_key_table: products
+      column: category
+      foreign_key_table: categories
       foreign_key_column: id
       constraint_name: null
       on_update: NO ACTION

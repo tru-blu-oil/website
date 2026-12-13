@@ -70,14 +70,22 @@ Then add the new field to `packages/sync/src/utils/tables.ts` and `packages/webs
 
 ### Data model
 
-Four tables. All long product text fields use Directus's WYSIWYG editor and are stored as HTML.
+Four tables. Every table's key is an `id`, a UUID that Directus generates when an item is
+created and hides in the editor. All long product text fields use Directus's WYSIWYG editor and
+are stored as HTML.
 
-- **categories**: top level on the Products page (Automotive, Marine...). `name`, `slug` (key, URL),
-  `sort_order`.
-- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `name`, `slug`,
-  `sort_order`. Products that fit no other sub category go in an "Other …" one (Other Grease,
-  Other Garden Care…); these all have `sort_order` 100000 so they come last.
-- **products**: `id` (key and file names; a UUID Directus generates when a product is created, hidden in the editor), `name`, `slug` (URL), `image` and `msds` (uploads), `is_flagship`,
+- **categories**: top level on the Products page (Automotive, Marine...). `name`,
+  `alternate_name`, `slug` (URL, unique), `sort_order`.
+- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `name`,
+  `alternate_name`, `slug` (URL; only needs to be unique within a category), `sort_order`.
+  Products that fit no other sub category go in an "Other …" one (Other Grease, Other Garden
+  Care…). These have `alternate_name` "Other", slug `other` and `sort_order` 100000, so the site
+  shows them last, as "Other", at `/products/<category>/other`.
+
+`alternate_name` is optional: when set, the site shows it instead of `name`, while Directus keeps
+showing `name` so similar items can be told apart. The browser tab title keeps `name`.
+
+- **products**: `id` (also names the product's files), `name`, `slug` (URL), `image` and `msds` (uploads), `is_flagship`,
   and the sections `description`,
   `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
   Series pages such as "SX MAX SN/CF Series" are products too.
