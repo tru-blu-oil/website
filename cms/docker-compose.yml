@@ -5,6 +5,7 @@ services:
       - 8055:8055
     volumes:
       - ./database:/directus/database
+      - ./uploads:/directus/uploads
       - ./snapshot.yaml:/directus/snapshot.yaml:ro
     env_file: .env
     environment:

@@ -384,13 +384,16 @@
 	{
 		"category": "agriculture",
 		"sub_category": "farmall-stou",
-		"specification": "farmall-stou-series",
 		"product": "08-052"
 	},
 	{
 		"category": "agriculture",
 		"sub_category": "farmall-stou",
-		"specification": "farmall-stou-series",
+		"product": "FARMALL-STOU-SERIES"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "farmall-stou",
 		"product": "08-052-2"
 	},
 	{
@@ -577,31 +580,26 @@
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "metal-working-lube",
-		"specification": "soluble-cutting-oil",
 		"product": "KOOLKUT-EP-II"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "metal-working-lube",
-		"specification": "soluble-cutting-oil",
 		"product": "08-136"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "metal-working-lube",
-		"specification": "neat-cutting-oil",
 		"product": "08-029"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "metal-working-lube",
-		"specification": "neat-cutting-oil",
 		"product": "KWIKKUT-33-ISO-46"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "metal-working-lube",
-		"specification": "neat-cutting-oil",
 		"product": "KWIKKUT-III-ISO-22"
 	},
 	{
@@ -768,12 +766,12 @@
 	{
 		"category": "marine",
 		"sub_category": "trunk-piston-engine-oil",
-		"specification": "stroker-tpe-15-series"
+		"product": "STROKER-TPE-15-SERIES"
 	},
 	{
 		"category": "marine",
 		"sub_category": "trunk-piston-engine-oil",
-		"specification": "stroker-tpe-30-series"
+		"product": "STROKER-TPE-30-SERIES"
 	},
 	{
 		"category": "marine",
@@ -798,53 +796,51 @@
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sl-cf-series"
+		"product": "08-042C"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sm-cf-series"
+		"product": "SX-MAX-SM-CF-SERIES"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "SN.020.SYN"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
+		"product": "08-564"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
 		"product": "08-552"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "SX-MAX-SN-CF-10W30"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "08-564-2"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "08-630"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "08-564-3"
 	},
 	{
 		"category": "automotive",
 		"sub_category": "petrol-engine-oil",
-		"specification": "sx-max-sn-cf-series",
 		"product": "08-565"
 	},
 	{
@@ -867,17 +863,17 @@
 	{
 		"category": "transport-sector",
 		"sub_category": "final-drive-and-axle-oils",
-		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+		"product": "T-O-4-TRANS-SHIFT-CAT-FULL-SYNTHETIC-SERIES"
 	},
 	{
 		"category": "mining-and-construction",
 		"sub_category": "powershift-transmission-fluid-t-o-4",
-		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+		"product": "T-O-4-TRANS-SHIFT-CAT-FULL-SYNTHETIC-SERIES"
 	},
 	{
 		"category": "timber",
 		"sub_category": "transmission-fluid-t-0-4",
-		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+		"product": "T-O-4-TRANS-SHIFT-CAT-FULL-SYNTHETIC-SERIES"
 	},
 	{
 		"category": "mining-and-construction",
@@ -967,13 +963,11 @@
 	{
 		"category": "mining-and-construction",
 		"sub_category": "rock-drill-oil",
-		"specification": "biodegradable-rock-drill-oil",
 		"product": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-150"
 	},
 	{
 		"category": "mining-and-construction",
 		"sub_category": "rock-drill-oil",
-		"specification": "biodegradable-rock-drill-oil",
 		"product": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-320"
 	},
 	{
@@ -998,37 +992,31 @@
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "08-354"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "08-108"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "08-355"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "08-351"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "TURCOM-COMPRESSOR-OIL-ISO-46"
 	},
 	{
 		"category": "manufacturing-industrial",
 		"sub_category": "compressor-oil",
-		"specification": "turcom-compressor-oil",
 		"product": "08-353"
 	},
 	{
@@ -1058,7 +1046,7 @@
 	},
 	{
 		"category": "speciality",
-		"specification": "turcom-turbine-oil-series"
+		"product": "TURCOM-TURBINE-OIL-SERIES"
 	},
 	{
 		"category": "grease",
@@ -1081,17 +1069,17 @@
 	{
 		"category": "transport-sector",
 		"sub_category": "diesel-engine-oil",
-		"specification": "uni-b-cd-extra-series"
+		"product": "08-013"
 	},
 	{
 		"category": "marine",
 		"sub_category": "4-stroke-mono-grade-oil",
-		"specification": "uni-b-cd-extra-series"
+		"product": "08-013"
 	},
 	{
 		"category": "agriculture",
 		"sub_category": "diesel-engine-oil",
-		"specification": "uni-b-cd-extra-series"
+		"product": "08-013"
 	},
 	{
 		"category": "automotive",
@@ -1269,5 +1257,14 @@
 	{
 		"category": "grease",
 		"product": "08-638"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"product": "FYRQUEL-GT"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "THERMINOL-RANGE"
 	}
 ]

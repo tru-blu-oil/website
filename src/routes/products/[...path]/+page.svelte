@@ -8,28 +8,23 @@
 
 	let { data }: PageProps = $props();
 	const place = $derived(data.place);
-	const here = $derived(place.spec ?? place.sub ?? place.category);
-	const intro = $derived(place.spec ? place.spec.description : (place.sub ?? place.category).intro);
+	const here = $derived(place.sub ?? place.category);
 	const crumbs = $derived([
 		{ href: resolve('/products'), label: 'Products' },
-		...[
-			{ category: place.category },
-			place.sub && { category: place.category, sub: place.sub },
-			place.spec && place
-		]
+		...[{ category: place.category }, place.sub && place]
 			.filter((p) => !!p)
 			.map((p) => ({
 				href: resolve('/products/[...path]', { path: placePath(p) }),
-				label: (p.spec ?? p.sub ?? p.category).name
+				label: (p.sub ?? p.category).name
 			}))
 	]);
 	const items = $derived.by(() => {
-		const { subs, specs, products } = listing(place);
-		const at = (extra: object) =>
-			resolve('/products/[...path]', { path: placePath({ ...place, ...extra }) });
+		const { subs, products } = listing(place);
 		return [
-			...subs.map((sub) => ({ href: at({ sub }), label: sub.name })),
-			...specs.map((spec) => ({ href: at({ spec }), label: spec.name })),
+			...subs.map((sub) => ({
+				href: resolve('/products/[...path]', { path: placePath({ ...place, sub }) }),
+				label: sub.name
+			})),
 			...products.map((p) => ({
 				href: resolve('/product/[slug]', { slug: p.slug }),
 				label: p.name,
@@ -44,8 +39,8 @@
 <PageHero title={here.name} image={categoryBanner(place.category)} />
 <Breadcrumbs items={crumbs.map((c, i) => (i === crumbs.length - 1 ? { label: c.label } : c))} />
 <div class="mx-auto max-w-7xl px-4 py-8 sm:px-8">
-	{#if intro}
-		<div class="prose-tb mb-8 max-w-4xl">{@html intro}</div>
+	{#if here.intro}
+		<div class="prose-tb mb-8 max-w-4xl">{@html here.intro}</div>
 	{/if}
 	<Tiles {items} />
 </div>

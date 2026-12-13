@@ -17,15 +17,11 @@
 	const crumbs = $derived([
 		{ href: resolve('/products'), label: 'Products' },
 		...(place
-			? [
-					{ category: place.category },
-					place.sub && { category: place.category, sub: place.sub },
-					place.spec && place
-				]
+			? [{ category: place.category }, place.sub && place]
 					.filter((x) => !!x)
 					.map((x) => ({
 						href: resolve('/products/[...path]', { path: placePath(x) }),
-						label: (x.spec ?? x.sub ?? x.category).name
+						label: (x.sub ?? x.category).name
 					}))
 			: []),
 		{ label: p.name }
