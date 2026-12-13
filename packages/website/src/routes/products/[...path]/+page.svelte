@@ -28,9 +28,20 @@
   const title = $derived(place.sub?.name ?? place.category.name);
   const crumbs = $derived([{ href: resolve('/products'), label: 'Products' }, ...(place.sub ? [{ href: categoryHref, label: place.category.name }] : []), { label: title }]);
   const others = $derived(topCategories().filter((c) => c.slug !== place.category.slug));
+
+  // On a category page, the side menu marks the section currently scrolled to (the last one whose
+  // heading has passed under the header), like the About menu marks the current page.
+  let active = $state<string>();
+  const spy = () => {
+    if (place.sub) return;
+    active = subs.findLast((s) => (document.getElementById(s.slug)?.getBoundingClientRect().top ?? Infinity) <= 200)?.slug ?? subs[0]?.slug;
+  };
+  $effect(spy);
 </script>
 
 <!-- The tab keeps the full name ("Other Grease", not "Other") so it makes sense on its own. -->
+<svelte:window onscroll={spy} />
+
 <svelte:head><title>{place.sub?.fullName ?? place.category.fullName} – Tru Blu Oil</title></svelte:head>
 
 <PageHeader {title} eyebrow={place.sub ? place.category.name : 'Industry'} image={categoryBanner(place.category)} {crumbs} />
@@ -38,7 +49,7 @@
 <div class="container-x grid gap-10 py-12 lg:grid-cols-[15rem_1fr] lg:py-16">
   <!-- Side navigation: the sub categories here, then the other industries -->
   <aside class="order-last lg:order-first">
-    <nav class="space-y-8 lg:sticky lg:top-28" aria-label="Product categories">
+    <nav class="space-y-8 lg:sticky lg:top-36" aria-label="Product categories">
       {#if subs.length || place.sub}
         <div>
           <a href={categoryHref} class="font-display text-sm font-bold text-ink hover:text-navy">{place.category.name}</a>
@@ -47,7 +58,7 @@
               <li>
                 <a
                   href={place.sub ? subHref(s.slug) : `#${s.slug}`}
-                  class="-ml-px block border-l-2 py-1.5 pl-4 text-sm transition {place.sub?.slug === s.slug
+                  class="-ml-px block border-l-2 py-1.5 pl-4 text-sm transition {(place.sub ? place.sub.slug : active) === s.slug
                     ? 'border-accent font-semibold text-navy'
                     : 'border-transparent text-slate-600 hover:border-slate-300 hover:text-ink'}"
                 >

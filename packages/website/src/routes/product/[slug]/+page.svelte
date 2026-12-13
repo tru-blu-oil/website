@@ -51,7 +51,7 @@
 
     <div class="mt-8 grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
       <!-- Image -->
-      <div class="lg:sticky lg:top-28 lg:self-start">
+      <div class="lg:sticky lg:top-36 lg:self-start">
         <div class="grid aspect-square place-items-center rounded-3xl bg-linear-to-b from-slate-50 to-slate-100 p-10 ring-1 ring-slate-200/70">
           {#if image}
             <img src={image} alt={p.name} class="max-h-full w-auto object-contain drop-shadow-xl" />

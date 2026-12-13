@@ -13,7 +13,7 @@
 
 <div class="container-x grid gap-10 py-12 lg:grid-cols-[15rem_1fr] lg:py-16">
   <nav class="order-last lg:order-first" aria-label="About pages">
-    <ul class="space-y-0.5 border-l border-slate-200 lg:sticky lg:top-28">
+    <ul class="space-y-0.5 border-l border-slate-200 lg:sticky lg:top-36">
       {#each aboutPages as p (p.slug)}
         <li>
           <a
