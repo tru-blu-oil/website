@@ -89,5 +89,4 @@ Pages follow the matrix: `/products/<category>/<sub-category>`, and each product
 
 The initial data was imported from the old WordPress site. Product codes were taken from the SDS
 file names where possible. Otherwise they were made from the product name, and these should be
-replaced with real codes. `content/legacy-assets.json` maps each code to its old image and PDF
-URLs, and `node packages/cms/scripts/fetch-legacy-assets.js` downloads them into `content/products/`.
+replaced with real codes.
