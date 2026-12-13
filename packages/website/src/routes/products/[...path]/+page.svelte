@@ -18,20 +18,13 @@
         label: (p.sub ?? p.category).name,
       })),
   ]);
-  const items = $derived.by(() => {
-    const { subs, products } = listing(place);
-    return [
-      ...subs.map((sub) => ({
-        href: resolve('/products/[...path]', { path: placePath({ ...place, sub }) }),
-        label: sub.name,
-      })),
-      ...products.map((p) => ({
-        href: resolve('/product/[slug]', { slug: p.slug }),
-        label: p.name,
-        image: productImage(p),
-      })),
-    ];
-  });
+  const items = $derived(
+    listing(place).map(({ sub, product }) =>
+      sub
+        ? { href: resolve('/products/[...path]', { path: placePath({ ...place, sub }) }), label: sub.name }
+        : { href: resolve('/product/[slug]', { slug: product.slug }), label: product.name, image: productImage(product) }
+    )
+  );
 </script>
 
 <svelte:head><title>{here.name} – Tru Blu Oil</title></svelte:head>

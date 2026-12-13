@@ -26,7 +26,7 @@ export type Product = {
   packaging?: string;
   more?: string;
 };
-export type MatrixRow = { category: string; sub_category?: string; product?: string };
+export type MatrixRow = { category: string; sub_category?: string; product?: string; sort_order?: number };
 
 export const categories = categoriesJson as Category[];
 export const subCategories = subCategoriesJson as SubCategory[];
@@ -53,19 +53,25 @@ export function resolvePlace([c, s, ...rest]: string[]): Place | undefined {
 
 export const placePath = (p: Place) => [p.category.slug, p.sub?.slug].filter(Boolean).join('/');
 
-/** What is listed directly under a place: sub categories first, then products. */
-export function listing(p: Place) {
+export type ListItem = { sub: SubCategory; product?: undefined } | { product: Product; sub?: undefined };
+
+/**
+ * What is listed directly under a place, in order. Sub categories are ordered by their sort_order,
+ * products by their matrix row's sort_order; on a category page the two share one sequence, so a
+ * product with sort_order 150 sits between sub categories 100 and 200.
+ */
+export function listing(p: Place): ListItem[] {
   const rows = matrix.filter((r) => r.category === p.category.slug);
-  return {
-    subs: p.sub
-      ? []
-      : distinct(rows.map((r) => r.sub_category))
-          .map((s) => find(subCategories, s)!)
-          .sort(bySort),
-    products: distinct(rows.filter((r) => r.sub_category === p.sub?.slug).map((r) => r.product))
-      .map((code) => products.find((x) => x.code === code)!)
-      .sort((a, b) => a.name.localeCompare(b.name)),
-  };
+  const subs = p.sub ? [] : distinct(rows.map((r) => r.sub_category)).map((s) => find(subCategories, s)!);
+  const placed = rows.filter((r) => r.product && r.sub_category === p.sub?.slug);
+  const items = [
+    ...subs.map((sub) => ({ item: { sub }, order: sub.sort_order, name: sub.name })),
+    ...placed.map((r) => {
+      const product = products.find((x) => x.code === r.product)!;
+      return { item: { product }, order: r.sort_order, name: product.name };
+    }),
+  ];
+  return items.sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || a.name.localeCompare(b.name)).map((x) => x.item);
 }
 
 /** Every listing page, for prerendering. */

@@ -24,6 +24,6 @@ export const TABLES: Table[] = [
     collection: 'product_matrix',
     file: 'product-matrix',
     pk: 'id',
-    fields: ['category', 'sub_category', 'product'],
+    fields: ['category', 'sub_category', 'product', 'sort_order'],
   },
 ];

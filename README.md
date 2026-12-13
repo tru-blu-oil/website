@@ -80,11 +80,17 @@ Four tables. All long text fields use Directus's WYSIWYG editor and are stored a
   `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
   Series pages such as "SX MAX SN/CF Series" are products too.
 - **product_matrix**: where products are listed. Each row has a `category`, an optional
-  `sub_category` and a `product`. A product listed in three industries has three rows. Leave
+  `sub_category`, a `product` and a `sort_order`. A product listed in three industries has three rows. Leave
   `sub_category` empty to list a product directly under the category.
 
-Categories and sub categories are listed by `sort_order` (lowest first; blanks go last,
-alphabetically). Products are listed alphabetically.
+Everything is listed by `sort_order`, lowest first (blanks go last, alphabetically):
+
+- Categories and sub categories by their own `sort_order`. Sub categories are numbered in hundreds
+  (100, 200…) and keep the same relative order on every category page.
+- Products by the `sort_order` of their **product_matrix** row, so a product can sit at a different
+  position in each list. Inside a sub category the numbers just run 10, 20, 30…
+- On a category page, sub categories and products share one sequence: a product row with
+  `sort_order` 150 sits between the sub categories numbered 100 and 200.
 
 Pages follow the matrix: `/products/<category>/<sub-category>`, and each product is at
 `/product/<slug>`. A product's breadcrumbs use its first matrix row. In Directus, a product's
