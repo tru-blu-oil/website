@@ -1,0 +1,1 @@
+**Tru-Blu LA GAS CF 15w40** has demonstrated excellent oil life in both lean burn and Stoichiometric engines (Caterpillar, Waukesha, GE Jenbacher, Deutz) in gas compression, power generation and cogeneration applications plus it meets all performance requirements for API CF and where an oil with a sulphur ash content less than 0.5 mass-% is specified.

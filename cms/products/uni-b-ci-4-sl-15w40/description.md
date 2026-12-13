@@ -1,0 +1,3 @@
+**UNI-B 15W/40 CI-4/SL** engine oil is a multi-grade high performance diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The low phosphorous level and low sulphated ash content will suit the needs of mixed fleet operators including those with petrol engines with catalytic converters.
+
+**UNI-B 15W/40 CI-4 SL** meets or exceeds the requirements of CI-4/SL engine oil. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness, and extending the life of all moving parts subject to wear.

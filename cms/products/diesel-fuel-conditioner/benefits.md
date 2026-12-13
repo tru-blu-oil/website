@@ -1,0 +1,8 @@
+- Reduced wear
+- More power
+- Increased compression
+- Less pollution
+- Increased economy
+- Easier starting
+- Longer engine life
+- Protection against microbial growth in storage

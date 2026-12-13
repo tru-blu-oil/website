@@ -1,0 +1,7 @@
+- Resists resin build-up. – less maintenance time and cleaner cut edges
+- Resists bacterial and fungal contamination in pipework.
+- Reduces heat build-up. Less blade warping reduces dulling and risk of binding.
+- Low odour – operator comfort.
+- Suitable for a variety of application methods.
+- Excellent lubrication.
+- Readily emulsifies in water – for even further economy

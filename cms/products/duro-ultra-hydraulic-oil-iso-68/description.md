@@ -1,0 +1,3 @@
+**DURO ULTRA HYDRAULIC OIL ISO 68** is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, extended fluid life, demulsibility and filtering ability even when water contaminated.
+
+**DURO ULTRA HYDRAULIC OIL ISO 68** has an exceptionally long life due to the use of premium hydrotreated mineral base stocks. These ultra-clear oils provide an improvement in hydraulic fluid life of up to 2x when compared to conventional mineral oil products. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.

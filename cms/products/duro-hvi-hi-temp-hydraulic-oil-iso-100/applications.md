@@ -1,0 +1,1 @@
+**DURO HVI Hydraulic Oil ISO 100** is for use in hydraulic systems calling for anti-wear oils that are subject to wide temperature variations and are compatible with other hydraulic oils that contain a zinc based anti-wear system.

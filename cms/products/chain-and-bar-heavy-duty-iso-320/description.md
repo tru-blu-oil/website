@@ -1,0 +1,1 @@
+**Chain & Bar (ISO 320)** is a good quality very heavy chain and bar lubricant intended to provide cost effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers.

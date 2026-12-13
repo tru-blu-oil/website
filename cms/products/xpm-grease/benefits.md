@@ -1,0 +1,7 @@
+- Excellent resistance to water spray & washout
+- Reduced wear under high or shock loads
+- Superior protection against rust and corrosion
+- High temperature capability
+- Excellent mechanical stability
+- Outstanding storage stability
+- Lead, Chlorine and Nitrite free

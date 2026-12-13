@@ -4,12 +4,13 @@
 //   cms/product-categories/NN-<slug>/banner.*     category banner, also used by everything under it
 //   cms/product-categories/NN-<slug>/tile.*       optional 4:3 crop for the category's tile (else the banner)
 //   cms/products/<slug>/data.yaml                name, slug, isFlagship, listedUnder (category/sub paths)
-//   cms/products/<slug>/<section>.html            text sections: description, applications, benefits,
+//   cms/products/<slug>/<section>.md              text sections in Markdown: description, applications, benefits,
 //                                                 specifications, packaging, more (leave a file out to skip it)
 //   cms/products/<slug>/image.*                   product image
 //   cms/products/<slug>/msds.pdf                  safety data sheet
 //   cms/products/<slug>/<label>.pdf               any other document, e.g. flyer.pdf
 //   content/site/<name>.png|jpg|webp              site images: logo, favicon, titlebar, card-certified, slide-NN
+import { marked } from 'marked';
 import { parse } from 'yaml';
 
 type Listed = {
@@ -44,13 +45,13 @@ const yamlFiles = (files: Record<string, string>) =>
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([path, text]) => ({ dir: path.split('/').at(-2)!, data: parse(text) }));
 const categoryFiles = yamlFiles(import.meta.glob('../../../../cms/product-categories/*/data.yaml', { query: '?raw', import: 'default', eager: true }));
-const sectionFiles = import.meta.glob('../../../../cms/products/*/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const sectionFiles = import.meta.glob('../../../../cms/products/*/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const SECTIONS = ['description', 'applications', 'benefits', 'specifications', 'packaging', 'more'] as const;
 const sectionsOf = (dir: string) =>
   Object.fromEntries(
     SECTIONS.flatMap((k) => {
-      const html = sectionFiles[`../../../../cms/products/${dir}/${k}.html`]?.trim();
-      return html ? [[k, html]] : [];
+      const md = sectionFiles[`../../../../cms/products/${dir}/${k}.md`]?.trim();
+      return md ? [[k, marked.parse(md, { async: false })]] : [];
     })
   );
 const productFiles = yamlFiles(import.meta.glob('../../../../cms/products/*/data.yaml', { query: '?raw', import: 'default', eager: true }));

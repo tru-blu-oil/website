@@ -1,0 +1,3 @@
+**FOOD ARMOR FM1** is a premium, Aluminium Complex grease specially developed for the lubrication of all types of machinery used in the food processing industry. It is composed entirely with ingredients that meet the requirements of FDA (Food and Drug) Regulation 178.3570 for incidental contact with food.
+
+The Department of Primary Industries and Energy also approves FOOD ARMOR FM1 as Food Grade LUBRICANT TYPE A. This approval is a very specific and mandatory requirement when lubricants are used in processing food and food support products, such as packages, cartons etc. where incidental contact with the lubricants may occur in the process.

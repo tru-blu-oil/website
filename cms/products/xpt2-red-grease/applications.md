@@ -1,0 +1,3 @@
+**XPT2 Grease** is recommended for use in most types of automotive and industrial applications including heavy duty service where high loads are encountered. It is suitable for rolling element bearings, plain bearings, gears and couplings. Because of its outstanding corrosion and water resistant properties it is particularly suitable where water ingress is present such as underground tunnelling or mining and ore crushing plants.
+
+The recommended operating temperature range is from –20°C to 130°C however, it can endure higher temperatures for short periods or if the lubrication frequency is increased.

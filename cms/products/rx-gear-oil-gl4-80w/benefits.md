@@ -1,0 +1,10 @@
+- Good thermal stability and resistance to high temperature oxidation.
+- Extended gear and bearing life.
+- Reduced deposits.
+- Excellent rust and corrosion protection.
+- Longer component life.
+- Good low temperature lubrication.
+- Reduced wear at start-up and ease of start-up.
+- Compatible with typical automotive seals and gaskets.
+- Minimum leakage and reduced contamination.
+- Longer seal life.

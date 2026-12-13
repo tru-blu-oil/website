@@ -1,0 +1,6 @@
+- High resistance to thermal cracking and decomposition.
+- Excellent thermal properties.
+- Good low temperature fluidity.
+- Freedom from sludge and coke deposits.
+- High heat transfer rates.
+- Easy starting at low temperatures

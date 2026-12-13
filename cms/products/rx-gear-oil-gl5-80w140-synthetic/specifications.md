@@ -1,0 +1,11 @@
+**RX SYNTHETIC GEAR OIL 80W/140** meets or exceeds the following specifications:
+
+- API – GL5 and MT-1
+- SAE J-2360
+- MILITARY SPECIFICATIONS: MIL-PRF-2105E
+- DANA CORP (including Eaton axles)
+- GENERAL ELECTRIC D 50E9C
+- MACK GO-J PLUS
+- CLARK MS-8
+- WHITE MS-0016
+- ROCKWELL STANDARD 0-76-E

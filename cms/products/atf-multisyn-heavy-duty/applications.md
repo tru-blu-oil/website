@@ -1,0 +1,7 @@
+- Heavy duty automatic transmissions
+- Light truck automatic transmissions
+- Power Steering units (Dexron ® III and Mercon ®)
+- Rotary vane and screw type compressors (as per specs in your manual)
+- Mobile Hydraulic Systems
+- Industrial anti-wear hydraulic systems
+- Manual transmissions and transaxles (as per specs in your manual)

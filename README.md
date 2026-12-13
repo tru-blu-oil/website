@@ -30,9 +30,9 @@ cms/
   products/
     303-spray-lube/
       data.yaml         name, slug, isFlagship and listedUnder
-      description.html  text sections, one file each (see below)
-      applications.html
-      packaging.html
+      description.md    text sections in Markdown, one file each (see below)
+      applications.md
+      packaging.md
       image.jpg         product image (png, jpg or webp)
       msds.pdf          safety data sheet
       flyer.pdf         any other PDF, shown as a download labelled by its file name
@@ -65,10 +65,12 @@ listedUnder:
   product slugs must be unique; a sub category slug only needs to be unique within its category.
 - **listedUnder** puts the product on `category/sub-category` pages. Every product page is at
   `/product/<slug>`; its breadcrumbs use the first place by category and sub category order.
-- **Text sections** are HTML files in the product's folder, shown in this order:
-  `description.html`, `applications.html`, `benefits.html`, `specifications.html`,
-  `packaging.html`, `more.html`. Leave out any the product doesn't have; an empty file is
-  skipped too. `pnpm format` tidies the HTML.
+- **Text sections** are Markdown files in the product's folder, shown in this order:
+  `description.md`, `applications.md`, `benefits.md`, `specifications.md`, `packaging.md`,
+  `more.md`. Leave out any the product doesn't have; an empty file is skipped too. Use
+  `**bold**`, `_italic_`, `- ` for bullet points, `## ` for a heading and `| a | b |` rows for
+  tables (the first row is the header). HTML also works inside a file for anything Markdown
+  can't do. `pnpm format` tidies the files.
 
 Listing order:
 

@@ -1,0 +1,1 @@
+**ATF DEX III** is a premium quality fluid blended for use in automatic transmissions requiring the use of DEXRON® III specification fluids. This product is a high viscosity index fluid containing superior anti-wear protection, oxidation control and friction performance which provides exceptional thermal stability as well as oxidation resistance and sludge control.

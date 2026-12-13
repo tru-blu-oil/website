@@ -1,0 +1,1 @@
+**VACUUM PUMP OIL ISO 100** is blended from high quality solvent refined paraffinic base stocks. As Vacuum Pump oil does not contain additives it eliminates the possibility of vapour pressure increases that can be caused by additive introduced volatility.

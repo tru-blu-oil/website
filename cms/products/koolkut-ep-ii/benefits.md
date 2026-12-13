@@ -1,0 +1,5 @@
+- Excellent corrosion protection
+- Good hard water stability
+- Excellent emulsion stability
+- Excellent foam control under soft water conditions.
+- Compatible with non-ferrous metals

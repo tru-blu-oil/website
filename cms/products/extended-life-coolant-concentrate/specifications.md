@@ -1,0 +1,44 @@
+Meets or exceeds the following performance levels:
+
+- ASTM D3306 (and D4656)
+- MAN 324 (Diesel Engines)
+- ASTM D4985 (and D5345)
+- Volvo
+- ASTM D6210
+- Scania (Tech Info. TI 02-98)
+- BS 6580 (British Standard)
+- Mercedes-Benz Sheet 32.53
+- UNE 23-361-88/1
+- Mack-RV1
+- FVV Heft R443 (Germany)
+- Caterpillar EC-1
+- NATO S-757
+- Cummins 90 T8-4
+- BT-PS-606A (MIL-Belgium)
+- Detroit Diesel/Perkins
+- E/L-1415b (MIL-Italy)
+- Komatsu
+- SAE J1034
+- General Motors GM 6277M
+- JIS K2234 (Japan) LLC
+- General Motors GM 1899M
+- JASO M325 (Japan) LLC
+- Ford WSS-M97B44-C
+- BR 637
+- Volkswagen VW TL774D
+- DCEA 615 (MIL-France)
+- Audi/SEAT/Skoda
+- FSD 8704 (MIL-Sweden)
+- ISUZU
+- AS/NZS 2108.1:1997 (Australian Standard) Type A
+- BMW N600 69.0
+- Navistar
+- SAAB
+- Mitsubishi EX-X64216
+- DAF-Leyland 74001
+- Honda
+- Mazda MES 121C
+- Hyundai
+- Toyota
+- Daihatsu
+- Subaru

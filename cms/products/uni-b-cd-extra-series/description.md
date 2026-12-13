@@ -1,0 +1,1 @@
+**UNI-B Extra Monograde** oils are high performance, mixed fleet, low ash monograde automotive engine oils designed for a wide range of diesel and petrol engines operating under severe service conditions. They are available in SAE 30, 40 and 50 grades.

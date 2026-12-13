@@ -1,0 +1,11 @@
+- Resists resin build-up. – less maintenance time and cleaner cut edges
+- Resists bacterial and fungal contamination in pipework.
+- Reduces heat build-up. Less blade warping reduces dulling and risk of binding.
+- Low odour – operator comfort.
+- Suitable for a variety of application methods.
+- Excellent lubrication.
+- Readily emulsifies in water – for even further economy
+- Based on locally-grown vegetable oil – keeps our dollars at home.
+- Biodegradable – >90% biodegradable when tested to CEC L-33-A-934.
+- Excellent lubrication.
+- High viscosity index – provides good protection even with elevated ambient conditions.

@@ -1,0 +1,1 @@
+**Full Stop Brake Fluid (DOT 4)** is a premium quality brake and clutch fluid with a minimum boiling point of 230°C, exceeding SAE J1703 J1704 and United States Federal Motor Vehicle Safety Standard Nr.116 DOT 3 and DOT 4 and ISO 4925 specifications.

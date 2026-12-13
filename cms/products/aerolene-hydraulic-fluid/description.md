@@ -1,0 +1,3 @@
+**AEROLENE SHF220** is a new generation hydraulic fluid for applications where extreme and/or critical conditions apply, and where a less fire hazardous fluid is required.
+
+**AEROLENE SHF220** is a shear stable, thermally stable and clean running “fill for life” fluid. The result of extensive product development, AEROLENE SHF220 is engineered to give exceptional anti-wear performance, rust and oxidation protection, operating in a wide temperature range. AEROLENE SHF has excellent viscometric properties, good lubricity and Factory Mutual approval as a less hazardous hydraulic fluid, FM Group 2.

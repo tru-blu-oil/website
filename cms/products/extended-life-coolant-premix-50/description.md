@@ -1,0 +1,3 @@
+A blend of organic, inorganic corrosion inhibitors, ethylene glycol and water, designed to provide excellent corrosion protection and anti-freeze/anti-boil protection for all types of petrol, diesel and gas engines in light commercial and passenger vehicles.
+
+**COOLANT PREMIX** has been specifically formulated to protect all metals used in the manufacture of modern engines while having no deleterious effect on plastics, rubber hoses or gaskets. It significantly increases the operating life of water pumps and exceeds corrosion performance levels required to meet Australian Standard AS2108.1-2004.

@@ -1,0 +1,4 @@
+- Advanced final drive performance
+- Superior Pump Anti-Wear / Abrasion protection
+- Excellent cleanliness
+- Superior friction stability and durability

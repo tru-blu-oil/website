@@ -1,0 +1,1 @@
+**FOOD ARMOR FM1** is recommended for use in most grease applications encountered in food processing plants. It is suitable for rolling element bearings, plain bearings, enclosed industrial gear boxes and automated lubrication systems.

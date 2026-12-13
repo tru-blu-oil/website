@@ -1,0 +1,1 @@
+Steam Cylinder Oils are refined bright stock mineral oils compounded with fatty oil to give preferential metal wetting in the presence of condensed steam, being oils that readily separate from condensate.

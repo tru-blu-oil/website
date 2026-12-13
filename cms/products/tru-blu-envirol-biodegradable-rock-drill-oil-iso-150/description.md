@@ -1,0 +1,1 @@
+**Tru-Blu Envirol Biodegradable Rock Drill Oil ISO 150** is a vegetable oil based Rock Drill lubricant, is designed to markedly improve the lubrication and wear characteristics of pneumatically powered DTH hammers with an environmentally responsible product.

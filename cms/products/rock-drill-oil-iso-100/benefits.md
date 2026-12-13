@@ -1,0 +1,5 @@
+- • Increased Tool life
+- • Smoother running
+- • Wide range applications
+- • Reduces wear and protects against corrosion
+- • Excellent mist lubrication of general purpose air tools

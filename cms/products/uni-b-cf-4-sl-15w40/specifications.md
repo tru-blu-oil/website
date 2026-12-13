@@ -1,0 +1,7 @@
+- UNI-CF-4/SL
+- API : CF-4/CF/SL/SH/SG/SF
+- ACEA: E2, A2, B2
+- MAN : 270/271
+- MB Approval: 228.1
+- MTU Category 1
+- Volvo VDS

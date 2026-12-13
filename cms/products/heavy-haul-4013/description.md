@@ -1,0 +1,3 @@
+**Tru-Blu Heavy Haul 4013** is a premium quality SAE 40 TBN 13 diesel oil blended specifically for use in EMD & GE engines in marine, railroad and power generation application.
+
+**Tru-Blu Heavy Haul 4013** has been formulated for use with Low Sulphur Diesel (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels as well as for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen & aromatics to increase oxidation resistance, it uses dispersants, detergents & oxidation inhibitors to help give outstanding oil life with minimal ash content.

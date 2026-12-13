@@ -1,0 +1,7 @@
+- Monograde meeting API CF/SF specification
+- Robust additive package
+- Multiple applications
+- High detergent level
+- High dispersancy level
+- Good anti-wear, anti-corrosion properties
+- Good anti-rust, anti-oxidant, anti-foaming properties

@@ -1,0 +1,1 @@
+**UNI B CI-4/SL 10W40 SEMI SYN** engine oil is particularly suited to the latest generation of heavy duty petrol and diesel trucks from European manufacturers meeting Euro IV and V emissions limits. It can also be used for mixed heavy duty diesel fleets, as it provides protection for American trucks requiring a CI-4 engine oil.

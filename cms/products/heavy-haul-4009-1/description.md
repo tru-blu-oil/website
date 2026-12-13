@@ -1,0 +1,3 @@
+**Tru-Blu Heavy Haul 4009.1** is a premium quality SAE 40 TBN 9.1 diesel oil blended specifically for use in EMD & GE engines in marine, railroad and power generation application.
+
+**Tru-Blu Heavy Haul 4009.1** has been formulated for use with Low Sulphur (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels and for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen & aromatics to increase oxidation resistance, it uses dispersants, detergents & oxidation inhibitors to help give outstanding oil life with minimal ash content.

@@ -1,0 +1,12 @@
+- Significantly higher performing than CJ-4 rates oils.
+- Up to 63% better antioxidant and oil thickening performance than CJ-4.
+- Massive improvement in aeration control to aid use as Hydraulic fluid. Ad pack developed in conjunction with Caterpillar.
+- Excels in anti-corrosion and anti-oxidation tests to markedly extend engine cleanliness and oil life.
+- Extended drain intervals of up to 96,000 Kilometres with appropriate condition monitoring.
+- Formulated to maintain viscosity under the high shear, high pressure and high combustion temperatures produced in modern trucks torque increases.
+- Outstanding cylinder, bearing and ring wear and oil consumption control as shown in Mack T-12 tests.
+- Minimal cross feed & injector screw weight loss.
+- Excellent bore polishing results.’
+- Maximum TBN retention even after long mileage.
+- Unsurpassed piston deposit performance in Cat 1N tests.
+- Almost doubles the lead and copper corrosion performance results of CJ-4 oil.
