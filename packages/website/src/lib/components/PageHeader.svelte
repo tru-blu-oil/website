@@ -10,7 +10,8 @@
   const trail = $derived([{ href: resolve('/'), label: 'Home' }, ...crumbs]);
 </script>
 
-<section class="relative isolate z-20 bg-navy-deep pt-20">
+<!-- One height for every banner from tablet up (the tallest: a title plus an intro or the search box), so titles line up across pages. -->
+<section class="relative isolate z-20 bg-navy-deep pt-20 sm:min-h-121">
   {#if bg}<img src={bg} alt="" class="absolute inset-0 -z-10 size-full object-cover opacity-60" />{/if}
   <div class="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy/85 to-navy/30"></div>
   <div class="container-x py-14 sm:py-20">
