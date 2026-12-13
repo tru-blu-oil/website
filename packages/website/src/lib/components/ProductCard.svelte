@@ -21,7 +21,7 @@
     {/if}
   </div>
   <div class="flex flex-1 flex-col gap-1.5 border-t border-slate-100 p-4">
-    <!-- One line; long names end in an ellipsis (the card's title shows the full name on hover). -->
-    <h3 class="truncate font-display text-[15px] leading-snug font-semibold text-ink group-hover:text-navy">{product.name}</h3>
+    <!-- Full name on phones (no hover for a tooltip); one line with an ellipsis and tooltip from tablet up. -->
+    <h3 class="font-display text-[15px] leading-snug font-semibold text-ink group-hover:text-navy sm:truncate">{product.name}</h3>
   </div>
 </a>
