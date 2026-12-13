@@ -1,13 +1,25 @@
 # Tru Blu Oil website
 
 Static SvelteKit + Tailwind site, deployed to GitHub Pages on every push to `main`.
+A pnpm workspace: run everything from the repo root.
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
+| Folder              | What                                                           |
+| ------------------- | -------------------------------------------------------------- |
+| `packages/website/` | The SvelteKit site, and the `content/` it builds from          |
+| `cms/`              | Directus (Docker): schema snapshot, local database and uploads |
+| `scripts/`          | `cms.js` syncs Directus with `packages/website/content/`       |
+
+Root scripts: `pnpm dev`, `build`, `preview`, `check` (run in the website package),
+`pnpm lint` / `format` (Prettier, whole repo), and the `pnpm cms:*` scripts below.
+
 ## Where things live
+
+Paths are under `packages/website/`.
 
 | What               | Where                                                         |
 | ------------------ | ------------------------------------------------------------- |
@@ -18,7 +30,7 @@ npm run dev
 | Category banner    | `content/categories/<slug>.jpg` (used by all pages under it)  |
 | Site images        | `content/site/logo.png`, `hero.jpg`, `card-products.jpg`      |
 
-Product images and MSDSs are uploaded on the product in Directus. `npm run cms:pull` saves them
+Product images and MSDSs are uploaded on the product in Directus. `pnpm cms:pull` saves them
 into `content/products/` named by product code, and removes files that were replaced or
 cleared. Don't add or rename those files by hand: the next pull will overwrite or delete them.
 Extra documents (`<code>--<label>.pdf`) aren't in Directus yet, so add them to the folder by hand.
@@ -26,31 +38,31 @@ Extra documents (`<code>--<label>.pdf`) aren't in Directus yet, so add them to t
 ## Editing products in Directus
 
 Directus runs locally in Docker and stores its data in SQLite (`cms/database/data.db`) and
-uploads in `cms/uploads/`; neither is committed. The files in `content/` are the source of
+uploads in `cms/uploads/`; neither is committed. The files in `packages/website/content/` are the source of
 truth that gets committed and built.
 
 First time:
 
 ```bash
 cp cms/.env.example cms/.env   # then set SECRET and an admin password
-npm run cms                    # start Directus on http://localhost:8055
-npm run cms:schema             # create the collections from cms/snapshot.yaml
-npm run cms:push               # load content/*.json into Directus
+pnpm cms                    # start Directus on http://localhost:8055
+pnpm cms:schema             # create the collections from cms/snapshot.yaml
+pnpm cms:push               # load the content into Directus
 ```
 
 Day to day:
 
 ```bash
-npm run cms        # start Directus, edit at http://localhost:8055
-npm run cms:pull   # write Directus data back to content/*.json, then commit
-npm run cms:stop
+pnpm cms        # start Directus, edit at http://localhost:8055
+pnpm cms:pull   # write Directus data back to content/, then commit
+pnpm cms:stop
 ```
 
-`cms:push` replaces everything in Directus, including uploaded files, with what's in `content/`.
+`cms:push` replaces everything in Directus, including uploaded files, with what's in `packages/website/content/`.
 Use it after pulling someone else's changes from git.
 
-If you change fields in Directus, run `npm run cms:snapshot` and commit `cms/snapshot.yaml`.
-Then add the new field to `scripts/cms.js` and `src/lib/content.ts`.
+If you change fields in Directus, run `pnpm cms:snapshot` and commit `cms/snapshot.yaml`.
+Then add the new field to `scripts/cms.js` and `packages/website/src/lib/content.ts`.
 
 ### Data model
 

@@ -1,4 +1,4 @@
-// Product data lives in content/*.json (pulled from Directus with `npm run cms:pull`):
+// Product data lives in content/*.json (pulled from Directus with `pnpm cms:pull`):
 //   categories, sub-categories, products, and product-matrix, which places products under a
 //   category and optionally a sub category. Text fields are HTML.
 // Images and PDFs live in content/, named by convention:

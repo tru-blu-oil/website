@@ -1,7 +1,7 @@
-// Sync product data between the local Directus CMS and content/*.json (the copy the site builds from).
-//   node scripts/cms.js pull   Directus -> content/*.json
-//   node scripts/cms.js push   content/*.json -> Directus (replaces everything in Directus)
-// Product images and MSDSs are uploaded in Directus and synced to content/products/ as
+// Sync product data between the local Directus CMS and packages/website/content/*.json (the copy the site builds from).
+//   node scripts/cms.js pull   Directus -> packages/website/content/*.json
+//   node scripts/cms.js push   packages/website/content/*.json -> Directus (replaces everything in Directus)
+// Product images and MSDSs are uploaded in Directus and synced to packages/website/content/products/ as
 // <code>.<ext> (image) and <code>.pdf (MSDS), which is what the site builds from.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -53,9 +53,9 @@ const TABLES = [
 	}
 ];
 
-const file = (name) => new URL(`../content/${name}.json`, import.meta.url);
+const file = (name) => new URL(`../packages/website/content/${name}.json`, import.meta.url);
 
-const FILES_DIR = new URL('../content/products/', import.meta.url).pathname;
+const FILES_DIR = new URL('../packages/website/content/products/', import.meta.url).pathname;
 const MIME = {
 	png: 'image/png',
 	jpg: 'image/jpeg',
