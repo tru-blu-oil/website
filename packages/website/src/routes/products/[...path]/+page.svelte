@@ -69,9 +69,6 @@
   </aside>
 
   <div class="min-w-0 space-y-14">
-    {#if place.sub?.intro || (!place.sub && place.category.intro)}
-      <div class="prose-tb max-w-3xl card p-6 sm:p-8">{@html place.sub?.intro ?? place.category.intro}</div>
-    {/if}
     {#each groups as g, i (g.sub?.slug ?? `products-${i}`)}
       <section id={g.sub?.slug} class="scroll-mt-28">
         {#if g.sub && !place.sub}

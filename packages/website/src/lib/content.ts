@@ -12,7 +12,7 @@ import matrixJson from '../../content/product-matrix.json';
 import productsJson from '../../content/products.json';
 import subCategoriesJson from '../../content/sub-categories.json';
 
-type Listed = { slug: string; name: string; sort_order?: number; intro?: string };
+type Listed = { slug: string; name: string; sort_order?: number };
 export type Category = Listed;
 export type SubCategory = Listed;
 export type Product = {
@@ -20,6 +20,8 @@ export type Product = {
   id: string;
   name: string;
   slug: string;
+  /** Flagship products are listed first. */
+  is_flagship?: boolean;
   description?: string;
   applications?: string;
   benefits?: string;
@@ -27,7 +29,7 @@ export type Product = {
   packaging?: string;
   more?: string;
 };
-export type MatrixRow = { category: string; sub_category?: string; product?: string };
+export type MatrixRow = { category: string; sub_category: string; product?: string };
 
 export const categories = categoriesJson as Category[];
 export const subCategories = subCategoriesJson as SubCategory[];
@@ -38,7 +40,7 @@ const matrix = matrixJson as MatrixRow[];
 const badRows = matrix.flatMap((r, i) => {
   const missing = [
     !categories.some((c) => c.slug === r.category) && `category "${r.category}"`,
-    r.sub_category && !subCategories.some((s) => s.slug === r.sub_category) && `sub_category "${r.sub_category}"`,
+    !r.sub_category ? 'sub_category' : !subCategories.some((s) => s.slug === r.sub_category) && `sub_category "${r.sub_category}"`,
     r.product && !products.some((p) => p.id === r.product) && `product "${r.product}"`,
   ].filter(Boolean);
   return missing.length ? [`  row ${i + 1}: no ${missing.join(', no ')}`] : [];
@@ -68,8 +70,8 @@ export const placePath = (p: Place) => [p.category.slug, p.sub?.slug].filter(Boo
 export type ListItem = { sub: SubCategory; product?: undefined } | { product: Product; sub?: undefined };
 
 /**
- * What is listed directly under a place: sub categories first, by their sort_order, then products
- * by name.
+ * What is listed directly under a place: sub categories first, by their sort_order, then products,
+ * flagship ones first, then by name.
  */
 export function listing(p: Place): ListItem[] {
   const rows = matrix.filter((r) => r.category === p.category.slug);
@@ -79,7 +81,7 @@ export function listing(p: Place): ListItem[] {
     ...subs.sort(bySort).map((sub) => ({ sub })),
     ...placed
       .map((id) => products.find((x) => x.id === id)!)
-      .sort((a, b) => a.name.localeCompare(b.name))
+      .sort((a, b) => Number(!!b.is_flagship) - Number(!!a.is_flagship) || a.name.localeCompare(b.name))
       .map((product) => ({ product })),
   ];
 }

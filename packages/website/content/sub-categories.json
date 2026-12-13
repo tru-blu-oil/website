@@ -120,11 +120,6 @@
 		"sort_order": 2400
 	},
 	{
-		"slug": "other-automotive",
-		"name": "Other Automotive",
-		"sort_order": 2500
-	},
-	{
 		"slug": "agritrans-utto",
 		"name": "Agritrans UTTO",
 		"sort_order": 2600
@@ -218,5 +213,55 @@
 		"slug": "stern-tube-oil",
 		"name": "Stern Tube Oil",
 		"sort_order": 4400
+	},
+	{
+		"slug": "other-automotive",
+		"name": "Other Automotive",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-garden-care",
+		"name": "Other Garden Care",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-speciality",
+		"name": "Other Speciality",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-transport-sector",
+		"name": "Other Transport Sector",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-grease",
+		"name": "Other Grease",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-mining-and-construction",
+		"name": "Other Mining & Construction",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-marine",
+		"name": "Other Marine",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-agriculture",
+		"name": "Other Agriculture",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-timber",
+		"name": "Other Timber",
+		"sort_order": 100000
+	},
+	{
+		"slug": "other-refining-and-power-generation",
+		"name": "Other Refining and Power Generation",
+		"sort_order": 100000
 	}
 ]

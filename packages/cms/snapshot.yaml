@@ -75,8 +75,8 @@ collections:
       item_duplication_fields: null
       note: >-
         Each product gets a generated id, which also names its files:
-        content/products/<id>.png|jpg|webp, <id>.pdf (SDS) and
-        <id>--<label>.pdf (other PDFs).
+        content/products/<id>.png|jpg|webp, <id>.pdf (SDS) and <id>--<label>.pdf
+        (other PDFs).
       preview_url: null
       singleton: false
       sort: null
@@ -134,7 +134,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 1
+      sort: 2
       special: null
       translations: null
       validation: null
@@ -174,7 +174,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 2
+      sort: 1
       special: null
       translations: null
       validation: null
@@ -237,46 +237,6 @@ fields:
       has_auto_increment: false
       foreign_key_table: null
       foreign_key_column: null
-  - collection: categories
-    field: intro
-    type: text
-    meta:
-      collection: categories
-      conditions: null
-      display: formatted-value
-      display_options: null
-      field: intro
-      group: null
-      hidden: false
-      interface: input-rich-text-html
-      note: Optional text above the listing
-      options: null
-      readonly: false
-      required: false
-      searchable: true
-      sort: 4
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-    schema:
-      name: intro
-      table: categories
-      data_type: text
-      default_value: null
-      max_length: null
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
   - collection: product_matrix
     field: id
     type: integer
@@ -294,7 +254,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 1
+      sort: 4
       special: null
       translations: null
       validation: null
@@ -377,7 +337,7 @@ fields:
       options:
         template: '{{name}}'
       readonly: false
-      required: false
+      required: true
       searchable: true
       sort: 3
       special:
@@ -405,7 +365,7 @@ fields:
       foreign_key_column: slug
   - collection: product_matrix
     field: product
-    type: uuid
+    type: string
     meta:
       collection: product_matrix
       conditions: null
@@ -422,7 +382,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 4
+      sort: 1
       special:
         - m2o
       translations: null
@@ -458,12 +418,14 @@ fields:
       group: null
       hidden: true
       interface: input
-      note: Generated when the product is created. Also names its image and SDS files.
+      note: >-
+        Generated when the product is created. Also names its image and SDS
+        files.
       options: null
       readonly: true
       required: false
       searchable: true
-      sort: 1
+      sort: 13
       special:
         - uuid
       translations: null
@@ -504,7 +466,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 2
+      sort: 1
       special: null
       translations: null
       validation: null
@@ -545,7 +507,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 3
+      sort: 2
       special: null
       translations: null
       validation: null
@@ -850,7 +812,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 4
+      sort: 3
       special:
         - file
       translations: null
@@ -891,7 +853,7 @@ fields:
       readonly: false
       required: false
       searchable: true
-      sort: 5
+      sort: 4
       special:
         - file
       translations: null
@@ -915,6 +877,47 @@ fields:
       has_auto_increment: false
       foreign_key_table: directus_files
       foreign_key_column: id
+  - collection: products
+    field: is_flagship
+    type: boolean
+    meta:
+      collection: products
+      conditions: null
+      display: boolean
+      display_options: null
+      field: is_flagship
+      group: null
+      hidden: false
+      interface: boolean
+      note: Flagship products are listed first.
+      options: null
+      readonly: false
+      required: false
+      searchable: true
+      sort: 5
+      special:
+        - cast-boolean
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      name: is_flagship
+      table: products
+      data_type: boolean
+      default_value: false
+      max_length: null
+      numeric_precision: null
+      numeric_scale: null
+      is_nullable: false
+      is_unique: false
+      is_indexed: false
+      is_primary_key: false
+      is_generated: false
+      generation_expression: null
+      has_auto_increment: false
+      foreign_key_table: null
+      foreign_key_column: null
   - collection: sub_categories
     field: slug
     type: string
@@ -933,7 +936,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 1
+      sort: 2
       special: null
       translations: null
       validation: null
@@ -973,7 +976,7 @@ fields:
       readonly: false
       required: true
       searchable: true
-      sort: 2
+      sort: 1
       special: null
       translations: null
       validation: null
@@ -1023,46 +1026,6 @@ fields:
       name: sort_order
       table: sub_categories
       data_type: integer
-      default_value: null
-      max_length: null
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
-  - collection: sub_categories
-    field: intro
-    type: text
-    meta:
-      collection: sub_categories
-      conditions: null
-      display: formatted-value
-      display_options: null
-      field: intro
-      group: null
-      hidden: false
-      interface: input-rich-text-html
-      note: Optional text above the listing
-      options: null
-      readonly: false
-      required: false
-      searchable: true
-      sort: 4
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: full
-    schema:
-      name: intro
-      table: sub_categories
-      data_type: text
       default_value: null
       max_length: null
       numeric_precision: null

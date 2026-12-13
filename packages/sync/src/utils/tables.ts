@@ -6,19 +6,19 @@ export const TABLES: Table[] = [
     collection: 'categories',
     file: 'categories',
     pk: 'slug',
-    fields: ['slug', 'name', 'sort_order', 'intro'],
+    fields: ['slug', 'name', 'sort_order'],
   },
   {
     collection: 'sub_categories',
     file: 'sub-categories',
     pk: 'slug',
-    fields: ['slug', 'name', 'sort_order', 'intro'],
+    fields: ['slug', 'name', 'sort_order'],
   },
   {
     collection: 'products',
     file: 'products',
     pk: 'id',
-    fields: ['id', 'name', 'slug', 'description', 'applications', 'benefits', 'spec_details', 'packaging', 'more'],
+    fields: ['id', 'name', 'slug', 'is_flagship', 'description', 'applications', 'benefits', 'spec_details', 'packaging', 'more'],
   },
   {
     collection: 'product_matrix',

@@ -70,28 +70,27 @@ Then add the new field to `packages/sync/src/utils/tables.ts` and `packages/webs
 
 ### Data model
 
-Four tables. All long text fields use Directus's WYSIWYG editor and are stored as HTML.
+Four tables. All long product text fields use Directus's WYSIWYG editor and are stored as HTML.
 
-- **categories**: top level on the Products page (Automotive, Marine...). `slug` (key, URL), `name`,
-  `sort_order`, `intro`.
-- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `slug`, `name`,
-  `sort_order`, `intro`.
-- **products**: `id` (key and file names; a UUID Directus generates when a product is created, hidden in the editor), `name`, `slug` (URL), `image` and `msds` (uploads),
+- **categories**: top level on the Products page (Automotive, Marine...). `name`, `slug` (key, URL),
+  `sort_order`.
+- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `name`, `slug`,
+  `sort_order`. Products that fit no other sub category go in an "Other …" one (Other Grease,
+  Other Garden Care…); these all have `sort_order` 100000 so they come last.
+- **products**: `id` (key and file names; a UUID Directus generates when a product is created, hidden in the editor), `name`, `slug` (URL), `image` and `msds` (uploads), `is_flagship`,
   and the sections `description`,
   `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
   Series pages such as "SX MAX SN/CF Series" are products too.
-- **product_matrix**: where products are listed. Each row has a `category`, an optional
-  `sub_category` and a `product`, each picked from a searchable dropdown. A product listed in
-  three industries has three rows. Leave `sub_category` empty to list a product directly under
-  the category.
+- **product_matrix**: where products are listed. Each row has a `product`, a `category`
+  and a `sub_category` (required), each picked from a searchable dropdown. A product listed in
+  three industries has three rows.
 
 Listing order:
 
 - Categories and sub categories by their own `sort_order`, lowest first (blanks go last,
   alphabetically). Sub categories are numbered in hundreds (100, 200…) and keep the same relative
   order on every category page.
-- Products alphabetically by name. On a category page, its sub categories come first, then any
-  products listed directly under it.
+- Products with `is_flagship` ticked first, then alphabetically by name.
 
 Pages follow the matrix: `/products/<category>/<sub-category>`, and each product is at
 `/product/<slug>`. A product's breadcrumbs use its first matrix row. In Directus, a product's
