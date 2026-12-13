@@ -39,7 +39,7 @@
     bind:value={query}
     {placeholder}
     autocomplete="off"
-    class="h-14 w-full rounded-full border-0 bg-white pr-5 pl-13 text-[15px] text-ink shadow-lg ring-1 ring-slate-200 placeholder:text-slate-400 focus:ring-2 focus:ring-accent focus:outline-none"
+    class="h-14 w-full scroll-mt-40 rounded-full border-0 bg-white pr-5 pl-13 text-[15px] text-ink shadow-lg ring-1 ring-slate-200 placeholder:text-slate-400 focus:ring-2 focus:ring-accent focus:outline-none"
   />
   {#if query.trim().length >= 2}
     <div class="absolute inset-x-0 top-full z-30 mt-2 overflow-hidden card text-left shadow-xl">
