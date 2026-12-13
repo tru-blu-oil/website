@@ -24,17 +24,20 @@ There is no CMS: edit the files in `cms/` and commit. The site reads them when i
 cms/
   product-categories/
     01-automotive/
-      index.yaml        name, slug and its sub categories
+      data.yaml         name, slug and its sub categories
       image.jpg         banner, used by every page under the category
   products/
     303-spray-lube/
-      index.yaml        name, slug, isFlagship, listedUnder and the text sections
+      data.yaml         name, slug, isFlagship and listedUnder
+      description.html  text sections, one file each (see below)
+      applications.html
+      packaging.html
       image.jpg         product image (png, jpg or webp)
       msds.pdf          safety data sheet
       flyer.pdf         any other PDF, shown as a download labelled by its file name
 ```
 
-A category's `index.yaml`:
+A category's `data.yaml`:
 
 ```yaml
 name: Automotive
@@ -46,7 +49,7 @@ subCategories:
     slug: other
 ```
 
-A product's `index.yaml`:
+A product's `data.yaml`:
 
 ```yaml
 name: 303 Spray Lube
@@ -55,17 +58,16 @@ isFlagship: false
 listedUnder:
   - automotive/other
   - garden-care/other
-description: <p>…</p>
-applications: <ul><li><p>…</p></li></ul>
-packaging: <p>…</p>
 ```
 
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
   product slugs must be unique; a sub category slug only needs to be unique within its category.
 - **listedUnder** puts the product on `category/sub-category` pages. Every product page is at
   `/product/<slug>`; its breadcrumbs use the first place by category and sub category order.
-- **Text sections** are HTML: `description`, `applications`, `benefits`, `specDetails` (shown as
-  "Specifications"), `packaging`, `more`. Leave out any the product doesn't have.
+- **Text sections** are HTML files in the product's folder, shown in this order:
+  `description.html`, `applications.html`, `benefits.html`, `specifications.html`,
+  `packaging.html`, `more.html`. Leave out any the product doesn't have; an empty file is
+  skipped too. `pnpm format` tidies the HTML.
 
 Listing order:
 

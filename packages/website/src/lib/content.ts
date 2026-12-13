@@ -1,9 +1,10 @@
 // Product data lives in flat files in the repository's cms/ folder (edited by hand, no CMS):
-//   cms/product-categories/NN-<slug>/index.yaml   name, slug and its sub categories (in display order);
+//   cms/product-categories/NN-<slug>/data.yaml   name, slug and its sub categories (in display order);
 //                                                 NN sets the category order
 //   cms/product-categories/NN-<slug>/image.*      category banner, also used by everything under it
-//   cms/products/<slug>/index.yaml                name, slug, isFlagship, listedUnder (category/sub paths)
-//                                                 and HTML text sections
+//   cms/products/<slug>/data.yaml                name, slug, isFlagship, listedUnder (category/sub paths)
+//   cms/products/<slug>/<section>.html            text sections: description, applications, benefits,
+//                                                 specifications, packaging, more (leave a file out to skip it)
 //   cms/products/<slug>/image.*                   product image
 //   cms/products/<slug>/msds.pdf                  safety data sheet
 //   cms/products/<slug>/<label>.pdf               any other document, e.g. flyer.pdf
@@ -32,7 +33,7 @@ export type Product = {
   description?: string;
   applications?: string;
   benefits?: string;
-  specDetails?: string;
+  specifications?: string;
   packaging?: string;
   more?: string;
 };
@@ -41,15 +42,24 @@ const yamlFiles = (files: Record<string, string>) =>
   Object.entries(files)
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([path, text]) => ({ dir: path.split('/').at(-2)!, data: parse(text) }));
-const categoryFiles = yamlFiles(import.meta.glob('../../../../cms/product-categories/*/index.yaml', { query: '?raw', import: 'default', eager: true }));
-const productFiles = yamlFiles(import.meta.glob('../../../../cms/products/*/index.yaml', { query: '?raw', import: 'default', eager: true }));
+const categoryFiles = yamlFiles(import.meta.glob('../../../../cms/product-categories/*/data.yaml', { query: '?raw', import: 'default', eager: true }));
+const sectionFiles = import.meta.glob('../../../../cms/products/*/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const SECTIONS = ['description', 'applications', 'benefits', 'specifications', 'packaging', 'more'] as const;
+const sectionsOf = (dir: string) =>
+  Object.fromEntries(
+    SECTIONS.flatMap((k) => {
+      const html = sectionFiles[`../../../../cms/products/${dir}/${k}.html`]?.trim();
+      return html ? [[k, html]] : [];
+    })
+  );
+const productFiles = yamlFiles(import.meta.glob('../../../../cms/products/*/data.yaml', { query: '?raw', import: 'default', eager: true }));
 
 type CategoryFile = { name: string; slug: string; subCategories?: { name: string; slug: string }[] };
 export const categories: Category[] = categoryFiles.map(({ dir, data }, order) => ({ id: data.slug, name: data.name, slug: data.slug, order, dir }));
 export const subCategories: SubCategory[] = categoryFiles.flatMap(({ data }: { data: CategoryFile }) =>
   (data.subCategories ?? []).map((x, order) => ({ id: `${data.slug}/${x.slug}`, name: x.name, slug: x.slug, order, category: data.slug }))
 );
-export const products: Product[] = productFiles.map(({ dir, data }) => ({ ...data, id: dir, listedUnder: data.listedUnder ?? [] }));
+export const products: Product[] = productFiles.map(({ dir, data }) => ({ ...data, ...sectionsOf(dir), id: dir, listedUnder: data.listedUnder ?? [] }));
 
 // Fail the build with a readable message if the files disagree with each other.
 const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
@@ -104,7 +114,7 @@ export const allPlacePaths = () => categories.flatMap((category) => [placePath({
 export const productPlace = (p: Product): Place | undefined => productPlaces(p)[0];
 
 const files = {
-  ...import.meta.glob('../../../../cms/{products,product-categories}/*/*.*', { query: '?url', import: 'default', eager: true }),
+  ...import.meta.glob('../../../../cms/{products,product-categories}/*/*.{png,jpg,jpeg,webp,gif,svg,avif,pdf}', { query: '?url', import: 'default', eager: true }),
   ...import.meta.glob('/content/site/*', { query: '?url', import: 'default', eager: true }),
 } as Record<string, string>;
 
