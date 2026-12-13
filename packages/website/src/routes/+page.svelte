@@ -171,7 +171,8 @@
         <h2 class="font-display text-3xl font-bold text-white">Not sure which product you need?</h2>
         <p class="mt-3 text-white/75">Have your equipment’s make, model and year handy and our team will find the right product for you.</p>
       </div>
-      <div class="flex flex-wrap gap-3">
+      <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
+      <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
         <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>

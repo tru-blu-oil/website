@@ -63,7 +63,8 @@
         <h2 class="font-display text-3xl font-bold text-white">Let’s talk about your product</h2>
         <p class="mt-3 text-white/75">Speak with our sales and technical staff about a custom solution.</p>
       </div>
-      <div class="flex flex-wrap gap-3">
+      <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
+      <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
         <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>
