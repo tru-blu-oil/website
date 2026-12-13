@@ -117,8 +117,8 @@
               <h2 class="font-display text-xl font-bold">Also listed under</h2>
               <div class="mt-4 flex flex-wrap gap-2">
                 {#each places as x (placePath(x))}
-                  <a href={placeHref(x)} class="rounded-full bg-navy/5 px-3.5 py-1.5 text-sm text-navy hover:bg-navy/10">
-                    {x.category.name}{#if x.sub}<span class="text-navy/50"> · </span>{x.sub.name}{/if}
+                  <a href={placeHref(x)} class="inline-flex items-center gap-1 rounded-full bg-navy/5 px-3.5 py-1.5 text-sm text-navy hover:bg-navy/10">
+                    {x.category.name}{#if x.sub}<Icon name="chevronRight" class="size-3.5 text-navy/40" /><span class="sr-only">, </span>{x.sub.name}{/if}
                   </a>
                 {/each}
               </div>

@@ -15,7 +15,7 @@
 </script>
 
 <footer class="bg-navy-deep text-slate-300">
-  <div class="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[minmax(0,22rem)_auto_auto] lg:justify-between lg:gap-x-16">
+  <div class="container-x grid gap-7 py-16 md:grid-cols-2 md:gap-12 lg:grid-cols-[minmax(0,22rem)_auto_auto] lg:justify-between lg:gap-x-16">
     <div>
       <div class="flex items-center gap-4">
         {#if logo}<img src={logo} alt="" class="h-16 w-auto" />{/if}
