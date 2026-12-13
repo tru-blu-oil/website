@@ -17,13 +17,13 @@ export const TABLES: Table[] = [
   {
     collection: 'products',
     file: 'products',
-    pk: 'code',
-    fields: ['code', 'name', 'slug', 'description', 'applications', 'benefits', 'spec_details', 'packaging', 'more'],
+    pk: 'id',
+    fields: ['id', 'name', 'slug', 'description', 'applications', 'benefits', 'spec_details', 'packaging', 'more'],
   },
   {
     collection: 'product_matrix',
     file: 'product-matrix',
     pk: 'id',
-    fields: ['category', 'sub_category', 'product', 'sort_order'],
+    fields: ['category', 'sub_category', 'product'],
   },
 ];

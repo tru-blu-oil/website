@@ -68,15 +68,15 @@ collections:
       collapse: open
       collection: products
       color: null
-      display_template: '{{name}} ({{code}})'
+      display_template: '{{name}}'
       group: null
       hidden: false
       icon: oil_barrel
       item_duplication_fields: null
       note: >-
-        Image: content/products/<code>.png|jpg|webp. SDS:
-        content/products/<code>.pdf. Other PDFs:
-        content/products/<code>--<label>.pdf
+        Each product gets a generated id, which also names its files:
+        content/products/<id>.png|jpg|webp, <id>.pdf (SDS) and
+        <id>--<label>.pdf (other PDFs).
       preview_url: null
       singleton: false
       sort: null
@@ -405,20 +405,20 @@ fields:
       foreign_key_column: slug
   - collection: product_matrix
     field: product
-    type: string
+    type: uuid
     meta:
       collection: product_matrix
       conditions: null
       display: related-values
       display_options:
-        template: '{{name}} ({{code}})'
+        template: '{{name}}'
       field: product
       group: null
       hidden: false
       interface: select-dropdown-m2o
       note: null
       options:
-        template: '{{name}} ({{code}})'
+        template: '{{name}}'
       readonly: false
       required: false
       searchable: true
@@ -432,9 +432,9 @@ fields:
     schema:
       name: product
       table: product_matrix
-      data_type: varchar
+      data_type: char
       default_value: null
-      max_length: 255
+      max_length: 36
       numeric_precision: null
       numeric_scale: null
       is_nullable: true
@@ -445,78 +445,37 @@ fields:
       generation_expression: null
       has_auto_increment: false
       foreign_key_table: products
-      foreign_key_column: code
-  - collection: product_matrix
-    field: sort_order
-    type: integer
-    meta:
-      collection: product_matrix
-      conditions: null
-      display: null
-      display_options: null
-      field: sort_order
-      group: null
-      hidden: false
-      interface: input
-      note: >-
-        Position in its list (lower first). On a category page, products share
-        the sequence with sub categories (100, 200…), so 150 sits between them.
-      options: null
-      readonly: false
-      required: false
-      searchable: true
-      sort: 5
-      special: null
-      translations: null
-      validation: null
-      validation_message: null
-      width: half
-    schema:
-      name: sort_order
-      table: product_matrix
-      data_type: integer
-      default_value: null
-      max_length: null
-      numeric_precision: null
-      numeric_scale: null
-      is_nullable: true
-      is_unique: false
-      is_indexed: false
-      is_primary_key: false
-      is_generated: false
-      generation_expression: null
-      has_auto_increment: false
-      foreign_key_table: null
-      foreign_key_column: null
+      foreign_key_column: id
   - collection: products
-    field: code
-    type: string
+    field: id
+    type: uuid
     meta:
       collection: products
       conditions: null
       display: null
       display_options: null
-      field: code
+      field: id
       group: null
-      hidden: false
+      hidden: true
       interface: input
-      note: Product code. Also the file name for the image and SDS.
+      note: Generated when the product is created. Also names its image and SDS files.
       options: null
-      readonly: false
-      required: true
+      readonly: true
+      required: false
       searchable: true
       sort: 1
-      special: null
+      special:
+        - uuid
       translations: null
       validation: null
       validation_message: null
       width: full
     schema:
-      name: code
+      name: id
       table: products
-      data_type: varchar
+      data_type: char
       default_value: null
-      max_length: 255
+      max_length: 36
       numeric_precision: null
       numeric_scale: null
       is_nullable: false
@@ -1226,7 +1185,7 @@ relations:
       table: product_matrix
       column: product
       foreign_key_table: products
-      foreign_key_column: code
+      foreign_key_column: id
       constraint_name: null
       on_update: NO ACTION
       on_delete: CASCADE

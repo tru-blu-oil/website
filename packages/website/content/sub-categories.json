@@ -95,11 +95,6 @@
 		"sort_order": 1900
 	},
 	{
-		"slug": "motorcycle-oil",
-		"name": "Motorcycle Oil",
-		"sort_order": 1950
-	},
-	{
 		"slug": "transmission-fluid",
 		"name": "Transmission Fluid",
 		"sort_order": 2000

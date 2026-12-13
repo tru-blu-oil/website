@@ -49,7 +49,7 @@
           <span class="font-semibold text-ink">{c.name}</span>
         </a>
       {/each}
-      {#each results as p (p.code)}
+      {#each results as p (p.id)}
         {@const img = productImage(p)}
         <a href={resolve('/product/[slug]', { slug: p.slug })} class="flex items-center gap-4 px-5 py-2.5 hover:bg-slate-50">
           <span class="grid size-10 shrink-0 place-items-center rounded-lg bg-slate-50">

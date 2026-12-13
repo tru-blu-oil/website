@@ -14,9 +14,9 @@ import { splitName } from './splitName.ts';
 export const pullFiles = async () => {
   const products = await api<ProductFiles[]>(
     'GET',
-    '/items/products?limit=-1&fields=code,image.id,image.filename_download,image.filesize,msds.id,msds.filename_download,msds.filesize'
+    '/items/products?limit=-1&fields=id,image.id,image.filename_download,image.filesize,msds.id,msds.filename_download,msds.filesize'
   );
-  const codes = new Set(products.map((p) => p.code));
+  const ids = new Set(products.map((p) => p.id));
   let downloaded = 0;
   const removed: string[] = [];
   const remove = (f: string) => {
@@ -28,8 +28,8 @@ export const pullFiles = async () => {
     for (const slot of SLOTS) {
       const f = p[slot.field];
       const ext = f && (splitName(f.filename_download).ext || (slot.field === 'msds' ? 'pdf' : 'png'));
-      const want = f ? `${p.code}.${ext}` : undefined;
-      for (const old of localFiles().filter((n) => ownedBy(n, p.code, slot) && n !== want)) remove(old);
+      const want = f ? `${p.id}.${ext}` : undefined;
+      for (const old of localFiles().filter((n) => ownedBy(n, p.id, slot) && n !== want)) remove(old);
       if (!f || !want) continue;
       // shortcut: same size is taken to mean unchanged; compare checksums if edits get missed.
       if (fs.existsSync(FILES_DIR + want) && fs.statSync(FILES_DIR + want).size === Number(f.filesize)) continue;
@@ -47,7 +47,7 @@ export const pullFiles = async () => {
   // Image/MSDS files left behind by deleted or renamed products.
   for (const f of localFiles()) {
     const { base } = splitName(f);
-    if (!base.includes('--') && !codes.has(base) && SLOTS.some((s) => ownedBy(f, base, s))) remove(f);
+    if (!base.includes('--') && !ids.has(base) && SLOTS.some((s) => ownedBy(f, base, s))) remove(f);
   }
   console.log(`Files: downloaded ${downloaded}, removed ${removed.length}${removed.length ? ` (${removed.join(', ')})` : ''}`);
 };

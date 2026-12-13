@@ -85,7 +85,7 @@
         {/if}
         {#if g.products.length}
           <div class="grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3 xl:grid-cols-4">
-            {#each g.products as p (p.code)}<ProductCard product={p} />{/each}
+            {#each g.products as p (p.id)}<ProductCard product={p} />{/each}
           </div>
         {:else}
           <p class="text-sm text-slate-500">Products coming soon — <a href={resolve('/contact')} class="font-semibold text-navy">ask our team</a>.</p>

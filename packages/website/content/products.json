@@ -1,6 +1,6 @@
 [
 	{
-		"code": "08-088",
+		"id": "6ba4098c-70e8-48a7-9d34-28b4428cc23c",
 		"name": "303 Spray Lube",
 		"slug": "303-spray-lube",
 		"description": "<p><strong>303 SPRAY LUBE</strong> is a unique low cost lubricant that has a multitude of uses and is supplied in a “take anywhere” manual pump container.</p>\n<p><strong>303 SPRAY LUBE</strong> is a penetrating / lubricant spray that will remain on the object and provide lubrication, rust protection, penetrate and water proof for periods of up to 12 months</p>\n<p><strong>303 SPRAY LUBE’s</strong> petroleum base gives the product unique qualities of being able to remain effective for extended periods of time.</p>",
@@ -8,7 +8,7 @@
 		"packaging": "<p>303 SPRAY LUBE Atomiser, 500ml, 250ml.</p>"
 	},
 	{
-		"code": "08-156",
+		"id": "2aeb95dc-e28c-4d56-a65a-5f9dfc8a7892",
 		"name": "4 Stroke Multi 10W30 Mower Oil",
 		"slug": "4-stroke-multi-10w30-mower-oil",
 		"description": "<p><strong>4 Stroke Multi 10w30 Mower Oil</strong> is a high performance and versatile engine oil primarily manufactured to meet the performance requirements of Honda mowers, and others requiring an API SL10W/30 grade of oil.</p>",
@@ -16,7 +16,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-573",
+		"id": "5d92172b-ed87-4c9b-ba71-61ced56daa4a",
 		"name": "ATF DEX III",
 		"slug": "atf-dex-iii",
 		"description": "<p><strong>ATF DEX III</strong> is a premium quality fluid blended for use in automatic transmissions requiring the use of DEXRON® III specification fluids. This product is a high viscosity index fluid containing superior anti-wear protection, oxidation control and friction performance which provides exceptional thermal stability as well as oxidation resistance and sludge control.</p>",
@@ -24,7 +24,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-572",
+		"id": "df659204-8069-4915-a653-6262fc55a224",
 		"name": "ATF Dexron 6 Synthetic 10W",
 		"slug": "atf-dexron-6-synthetic-10w",
 		"description": "<p><strong>ATF DEX VI Synthetic</strong> is premium quality oil blended for use in automatic transmissions requiring the use of Dexron VI specification fluids. The combination of high viscosity index synthetic base stocks with advanced performance additives gives superior anti-wear protection, exceptional thermal stability and excellent control of oxidation and sludge. ATF Dex VI Synthetic offers better shifting performance and fluid durability than Dexron III fluids, improving driveability between services.</p>",
@@ -32,7 +32,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-064",
+		"id": "d7a5f211-c6f1-47c3-965d-948575a8ff2d",
 		"name": "ATF LE95 10W",
 		"slug": "atf-le95-10w",
 		"description": "<p><strong>ATF LE95</strong> is a premium quality automatic transmission fluid blended to provide the correct frictional characteristics for the clutch packs of the BTR transmissions fitted to Ford vehicles.</p>",
@@ -41,7 +41,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-570-2",
+		"id": "935658d3-4ca8-46c2-b50d-ed938710f72f",
 		"name": "ATF Multisyn Heavy Duty",
 		"slug": "atf-multisyn-heavy-duty",
 		"description": "<p><strong>ATF MULTISYN HEAVY DUTY</strong> is a multi-vehicle automatic transmission fluid (ATF) that is suitable for use in a wide range of light duty and heavy duty transmissions in use around the world. The synthetic formulation ensures exceptional oxidative stability, including full protection for transmission fluids operating under extended drain intervals. The balanced detergent/inhibitor/friction modifier combination bestows excellent cleanliness, optimum shifting characteristics and consistent shift feel between fluid changes.</p>",
@@ -51,13 +51,13 @@
 		"packaging": "<p>1000L cube, 205 litre drum, 20 litre drum</p>"
 	},
 	{
-		"code": "08-190",
+		"id": "6f987e36-d729-4d7e-a263-f485828af84c",
 		"name": "Aerolene Hydraulic Fluid",
 		"slug": "aerolene-hydraulic-fluid",
 		"description": "<p><strong>AEROLENE SHF220</strong> is a new generation hydraulic fluid for applications where extreme and/or critical conditions apply, and where a less fire hazardous fluid is required.</p>\n<p><strong>AEROLENE SHF220</strong> is a shear stable, thermally stable and clean running “fill for life” fluid. The result of extensive product development, AEROLENE SHF220 is engineered to give exceptional anti-wear performance, rust and oxidation protection, operating in a wide temperature range. AEROLENE SHF has excellent viscometric properties, good lubricity and Factory Mutual approval as a less hazardous hydraulic fluid, FM Group 2.</p>"
 	},
 	{
-		"code": "AGRITRANS-GL-4-UTTO-10W30",
+		"id": "eefc476f-5162-43b2-8107-c60a028898ce",
 		"name": "Agritrans GL-4 UTTO 10w30",
 		"slug": "agritrans-gl-4-utto-10w30",
 		"description": "<p><strong>AgriTrans Plus GL4 10w30</strong> is the latest in premium Universal tractor transmission oils meeting the requirements of all of today’s tractors, providing the final drive, hydraulic, wet-brake, clutch and transmission performance needed in today’s tractors. The latest optimized detergency and balanced friction system contained within AgriTrans GL4 is particularly useful in imparting friction stability to tractor oils. Friction stability is a key solution to robust wet-brake, pump and transmission performance.</p>\n<p><strong>AgriTrans Plus GL4 10w30</strong> enables superior transmission performance, chatter suppression and superior hydraulic performance in all tractors. Equipment operating under low temperature conditions will also benefit from the extended low-temperature rating.</p>",
@@ -66,7 +66,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-050",
+		"id": "1b2ad371-ba35-4c86-bb61-7ae458ab8cc2",
 		"name": "Agritrans Plus GL-4 UTTO 15w40",
 		"slug": "agritrans-plus-gl-4-utto-15w40",
 		"description": "<p><strong>AgriTrans Plus GL4 15w40</strong> is the latest in premium Universal tractor transmission oils meeting the requirements of all of today’s tractors, providing the final drive, hydraulic, wet-brake, clutch and transmission performance needed in today’s tractors. The latest optimized detergency and balanced friction system contained within AgriTrans GL4 is particularly useful in imparting friction stability to tractor oils. Friction stability is a key solution to robust wet-brake, pump and transmission performance.</p>\n<p><strong>AgriTrans Plus GL4 15w40</strong> enables superior transmission performance, chatter suppression and superior hydraulic performance in all tractors. Equipment operating under low temperature conditions will also benefit from the extended low-temperature rating.</p>\n<p>Benefits include:</p>\n<ul>\n<li>Advanced final drive performance</li>\n<li>Superior Pump Anti-Wear / Abrasion protection</li>\n<li>Excellent cleanliness</li>\n<li>Superior friction stability and durability</li>\n</ul>",
@@ -74,7 +74,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-093",
+		"id": "1ccacfbe-c9f1-4ee0-8948-ac08238d02b8",
 		"name": "Arctic Defence",
 		"slug": "arctic-defence",
 		"description": "<p><strong>Tru-Blu Artic Defence</strong> is an ashless cold flow improver additive which improves operability for a range of diesel and biodiesel fuels and blends, at low temperatures. Used throughout the cold regions of Australia by Oil Companies, Fuel Terminals and end users in stationary and mobile diesel engine equipment. Diesel fuels from many different origins contain varying amounts of wax which will crystallise and gel below certain temperatures.</p>\n<p><strong>Tru-Blu Artic Defence</strong> inhibits and modifies wax crystal growth, offering effective cold flow management for many of the currently available diesel fuels and blends.\nBest results for reducing Cold Filter Plugging Point are achieved when diesel/heating oil blends/(winter/alpine/ highland diesel) &amp; <strong>Tru-Blu Artic Defence</strong> at efficient treat rates are employed.</p>",
@@ -83,7 +83,7 @@
 		"more": "<h2>Additional Information</h2>\n<p>It is important to add the <strong>Tru-Blu Artic Defence</strong> to the fuel when the temperature of the fuel is above its cloud point. Dose the fuel at the fuel depot or directly into the diesel engine fuel tank.\nAdd the <strong>Tru-Blu Artic Defenc</strong> e to the fuel prior to topping up with the new fuel delivery. The turbulence will successfully mix the <strong>Tru-Blu Artic Defence</strong> through the fuel.\nAlternatively the <strong>Tru-Blu Artic Defence</strong> can be added at any time to the fuel in storage and action of recirculating will ensure adequate dispersion.</p>\n<p><strong>NOTE:</strong> Values stated herein are typical and do not represent a specification.</p>"
 	},
 	{
-		"code": "BENTONITE",
+		"id": "3e06d298-6305-462a-b254-c95fcac7927a",
 		"name": "Bentonite",
 		"slug": "bentonite",
 		"description": "<p><strong>Tru-Blu Nevermelt Bentonite Grease</strong> is high temperature grease suitable for use in extreme environments such as high temperature ovens and kilns that with correct monitoring will still provide protection at temperatures above 300°C.</p>\n<p><strong>Tru-Blu Nevermelt Bentonite Grease</strong> , based on an inorganic non-soap thickener and a specially selected base oil, will provide lubrication beyond the temperature limitations of lithium based greases.</p>\n<p><strong>Tru-Blu Nevermelt Bentonite Grease</strong> does not melt like soap thickened greases and as such its consistency changes only minimally with increased temperatures. In bearings operating at high temperatures it resists softening and remains in place providing good sealing and continuous lubrication.</p>\n<p>Conventional greases use organometallic soap thickeners which break down at high temperature making them unsuitable for very high temperature applications. The inorganic clay thickener in <strong>Tru-Blu Nevermelt Bentonite Grease</strong> does not melt and continues to provide protection under extreme conditions.</p>\n<p>The base oil component of <strong>Tru-Blu Nevermelt Bentonite Grease</strong> is a high quality, solvent refined, high viscosity mineral oil with excellent oxidation and evaporation resistance. Oxidation stability is also improved by the addition of a special high temperature oxidation inhibitor.</p>",
@@ -91,7 +91,7 @@
 		"packaging": "<p>180kg drums, 20kg drums, 2.5kg tubs, 450g cartridge.</p>"
 	},
 	{
-		"code": "08-629",
+		"id": "38b18929-0d80-4dcd-be0d-cdbd9027fca0",
 		"name": "Bio Degreaser",
 		"slug": "bio-degreaser",
 		"description": "<p><strong>Water Based Degreaser</strong> has been specially formulated for the removal oil and grease in general engineering, automotive and mining/construction industries.</p>\n<p><strong>Water Based Degreaser</strong> is free of hydrocarbon solvents and caustic alkalis, ph neutral and non-flammable, making it perfect for safe cleaning in enclosed workshops or underground mining applications.</p>",
@@ -100,7 +100,7 @@
 		"packaging": "<p>1,000 litre, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "BIODEGRADABLE-LOG-END-SEALER",
+		"id": "a7ad2f97-0acb-46e4-a63a-8eea46047fad",
 		"name": "Biodegradable Log End Sealer",
 		"slug": "biodegradable-log-end-sealer",
 		"description": "<p>LOG END SEALER BIO-DEGRADABLE is a fully biodegradable white fluid emulsion of water and fatty materials designed to prevent “end checks” in cut or sawn timber.</p>\n<p>LOG END SEALER BIO-DEGRADABLE controls the loss of moisture from the ends of sawn timber to acceptable limits, thus preventing excessive “end checking” of timber, particularly while stacking in sawmills.</p>\n<p>LOG END SEALER BIO-DEGRADABLE was developed to be stable over a wide range of temperatures, particularly low ambient temperatures.</p>\n<p>LOG END SEALER BIO-DEGRADABLE is stable in extended storage. Because the product is not wax based, splitting is not experienced at low ambient temperatures. However, it is always worth a quick stir or shake before use.</p>",
@@ -109,7 +109,7 @@
 		"more": "<h2>Application Rate</h2>\n<p>1 Litre to 4sq. meters or similar to one “heavy coat of paint”. Do not over apply as product may run off and be wasted. Multiple light coats are better than one heavy one. Works best when a coat is left to dry before adding more.</p>"
 	},
 	{
-		"code": "BIODEGRADABLE-SAW-BLADE-OIL",
+		"id": "f8594fa6-fa38-45ee-bc53-cbb48c94946e",
 		"name": "Biodegradable Saw Blade Oil",
 		"slug": "biodegradable-saw-blade-oil",
 		"description": "<p><strong>Tru-Blu Saw Blade Oil™</strong> is biodegradable vegetable based oil, specifically formulated for to give excellent lubrication, resist resin build-up on blades and reduce bacterial contamination in Saw Mill equipment.</p>\n<p>Saw Blade Oil is based on locally grown vegetable oil.</p>\n<p>Tru-Blu Saw Blade Oil provides an environment on the metal surface that resists adhesion by contaminates to the metals.</p>",
@@ -119,7 +119,7 @@
 		"more": "<h2>Operational problems in Sawmills</h2>\n<p>During use, saw blades become contaminated with pitch, sap, resins and other wood-based materials that cling to the teeth and surrounding areas of the blade body. This effectively coats the body and cutting edges, making the blade act as though it is dull. Friction and heat increase, cutting is more difficult and the cut edges of the timber are not as clean. Resins also insulate the blade, preventing the normal dissipation of heat, increasing heat build-up even more. Excessive heat not only accelerates the dulling process, it could cause the blade to warp or otherwise distort during use, increasing the chances of binding or kickback.</p>\n<p>Though it may seem counterintuitive, dull blades are more dangerous than sharp blades. And blades that cut at maximum efficiency place less strain on your saw motor.</p>\n<p>A dirty blade sometimes needs more push-through force, slower feed rates, can cause the timber to skew sideways and it could even generate smoke. There have been many good blades discarded when a simple cleaning could have reclaimed much of its useable life. Rollers Wheels and guides have similar problems.</p>\n<h2>Additional Information</h2>\n<p>Saw Blade Oil should be stored in a cool dry environment away from direct sunlight and away from strong oxidising agents (i.e. class 5.1 or 5.2).</p>\n<p>Although Saw Blade Oil is readily biodegradable, used lubricants should not be allowed to enter ground water,\nwater-courses, sewerage or drainage systems. Refer to local waste authority and dispose of lubricant in a responsible manner.</p>\n<p>Saw Blade Oil is considered non-hazardous according to Worksafe.</p>"
 	},
 	{
-		"code": "BIODEGRADABLE-STERN-TUBE-220",
+		"id": "62b418ba-eab7-409b-b28d-ab318c357fe3",
 		"name": "Biodegradable Stern Tube 220",
 		"slug": "biodegradable-stern-tube-220",
 		"description": "<p><strong>Biodegradable Stern Tube 220</strong> is a more than 85% Ester Base synthetic biodegradable oil designed\nspecifically for stern tubes with both circulatory &amp; non-circulatory oil-filled lubrication systems and is\nparticularly recommended where oil must be prevented from leaking past damaged or worn aft seals in\nenvironmentally sensitive areas.</p>\n<p>The vast majority of ships today are fitted with oil lubricated stern tubes. The stern tube bearings and the\ntail shaft are required to operate reliably, often in extreme conditions due to vibration, water ingress,\nflexing of the vessel’s structure, movement of the vessel in heavy seas and with variations of speed and\ntemperature. Any leakage into seawater can be detrimental to the environment.</p>\n<p><strong>Biodegradable Stern Tube 220</strong> is the answer to that problem.</p>\n<p><strong>Biodegradable Stern Tube 220</strong> is specifically designed as a stern tube lubricant where face or\nlabyrinth seals and rubber lift type seals or the new bio seals are employed.</p>",
@@ -128,7 +128,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "05-058",
+		"id": "8db3ce4a-8a69-41f7-b66a-63ec9a4c6efe",
 		"name": "CVT10 High Viscosity",
 		"slug": "cvt10-high-viscosity",
 		"description": "<p><strong>Tru-Blu CVT10 High Viscosity</strong> is a multi-vehicle continuously variable transmission (CVT) fluid that is suitable for use in most automotive vehicles fitted with CVTs.</p>\n<p>The formulation is the result of many years’ research and development in close collaboration with transmission designers and vehicle manufacturers. The synthetic base stock is complemented with a complex, carefully-balanced additive package to ensure exceptional oxidative stability and outstanding protection for all parts of the latest CVT systems.</p>",
@@ -136,7 +136,7 @@
 		"packaging": "<p>1000L cube, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "CHAIN-AND-BAR-100",
+		"id": "5b1ff472-f5e5-45c1-a886-dc853a1955b7",
 		"name": "Chain & Bar 100",
 		"slug": "chain-and-bar-100",
 		"description": "<p><strong>Chain &amp; Bar Oil 100</strong> is a good quality chain and bar lubricant intended to provide cost effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers.</p>\n<p><strong>Chain &amp; Bar Oil 100</strong> is recommended for the lubrication of the chain bar and sprockets of all types of chainsaws, using either hand – operated or automatic oilers for light to medium use applications.</p>\n<p>It is not recommended for use in severe conditions. Use Chain &amp; Bar Oil 220 for these applications.</p>",
@@ -144,7 +144,7 @@
 		"packaging": "<p>1,000 Litres, 205 litre drum, 20 litre cube, 5 litre bottles, 1 litre bottles</p>"
 	},
 	{
-		"code": "08-099",
+		"id": "20627028-a733-4399-9480-87c26432b6d1",
 		"name": "Chain & Bar Biodegradable 150",
 		"slug": "chain-and-bar-biodegradable-150",
 		"description": "<p><strong>Bio Chain &amp; Bar Oil</strong> is a good quality chain and bar lubricant manufactured with a biodegradable canola oil base. It provides effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers..</p>\n<p><strong>Bio Chain &amp; Bar Oil</strong> is recommended for the lubrication of the chain bar and sprockets of all types of chainsaws, using either hand – operated or automatic oilers for light to medium use applications.</p>\n<p><strong>Bio Chain &amp; Bar Oil</strong> is biodegradable, reducing the environmental impact of any product lost during use. Tru-Blu Oil recommends that this feature of the product should not be relied upon to protect the environment and advises that care should be taken to keep losses to a minimum. The tackifier incorporated into the product will assist this and also minimise dispersion of the product.</p>",
@@ -152,7 +152,7 @@
 		"packaging": "<p>1000L IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "CHAIN-AND-BAR-HEAVY-DUTY-ISO-320",
+		"id": "b8ab2f1a-dc74-469a-9f3c-df0951c22fcd",
 		"name": "Chain & Bar Heavy Duty ISO 320",
 		"slug": "chain-and-bar-heavy-duty-iso-320",
 		"description": "<p><strong>Chain &amp; Bar (ISO 320)</strong> is a good quality very heavy chain and bar lubricant intended to provide cost effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers.</p>",
@@ -161,7 +161,7 @@
 		"packaging": "<p>1,000 Litres, 205 litre drums, 20 litre cube, 5 litre bottles, 1 litre bottles.</p>"
 	},
 	{
-		"code": "CHAIN-AND-BAR-HEAVY-ISO-150",
+		"id": "80778029-4a77-482a-8bc6-b182c3ba7d61",
 		"name": "Chain & Bar Heavy ISO 150",
 		"slug": "chain-and-bar-heavy-iso-150",
 		"description": "<p><strong>Chain &amp; Bar Heavy (ISO 150)</strong> is a good quality chain and bar lubricant intended to provide cost effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers.</p>",
@@ -170,7 +170,7 @@
 		"packaging": "<p>1,000 Litres, 205 litre drums, 20 litre cube, 5 litre bottles, 1 litre bottles</p>"
 	},
 	{
-		"code": "CHAIN-AND-BAR-OIL-220",
+		"id": "d95bddeb-81af-4a20-802e-2bce68ea2067",
 		"name": "Chain & Bar Oil 220",
 		"slug": "chain-and-bar-oil-220",
 		"description": "<p><strong>Chain &amp; Bar Oil 220</strong> is a good quality chain and bar lubricant intended to provide cost effective lubrication of chains, sprockets and guide bars of chain saws with either automatic or hand oilers.</p>",
@@ -178,12 +178,12 @@
 		"packaging": "<p>1,000 Litres, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "08-123",
+		"id": "0202bf59-837e-458a-859a-186a21386864",
 		"name": "Chain Lube",
 		"slug": "chain-lube"
 	},
 	{
-		"code": "COMPROIL",
+		"id": "6d277697-5ce7-4fde-95af-f1c0c859d8f9",
 		"name": "Comproil",
 		"slug": "comproil",
 		"description": "<p><strong>COMPROIL HV4000</strong> is a long life synthetic lubricant for HYDROVANE and other rotary vane compressors. This product is formulated from high quality base stocks and selected additives to provide superior thermal and oxidation stability resulting in reduced deposits and lessened explosion hazard. The low volatility of this synthetic lubricant compared with mineral oils results in lower consumption.</p>\n<p><strong>COMPROIL HV4000</strong> exhibits very low coking tendency, good reclassification, foam separation and demulsibility properties. In addition to a high viscosity index, the anti-wear performance of this product is exceptional. Typical life expectancy in HYDROVANE compressors is 4000 hours and up to 8000 hours in rotary screw compressors.</p>",
@@ -191,7 +191,7 @@
 		"more": "<h2>Compatibility</h2>\n<p><strong>COMPROIL HV4000</strong> is compatible with the seal materials, paints, plastics and metals that are commonly used in HYDROVANE compressors. Excessive swelling of certain types of seals used with petroleum\noils can occur. Some early HYDROVANES were fitted with neoprene seals. These should be changed to a compatible material prior to converting to COMPROIL HV4000.</p>\n<p><strong>COMPROIL HV4000</strong> is compatible with common construction materials such as the following: Polyurethane, Chlorsuophonated Polyethylene, Nylon, Epoxy paint, Oil-resistant Alkyd.\nNot Recommended – Neoprene, Polysulphide, Natural Rubber, Butyl Rubber, Low Nitrile Buna N, Buna S, EPM, EPDM, Acrylic paint, Lacquer, PVC, ABS, Polystyrene.</p>\n<h2>Health &amp; Safety</h2>\n<p><strong>COMPROIL HV4000</strong> is regarded as having low toxicity and is therefore unlikely to pose any toxic hazard to health or safety in normal use and the recommended application. It is, however, always advisable to observe good standards of industrial hygiene and to avoid prolonged skin contact.</p>\n<p><em>The information contained herein is considered to be correct but should only be taken as a guideline. No guarantee or warranty is expressed or implied for the product described and we assume no responsibility for its use.</em></p>"
 	},
 	{
-		"code": "COPPER-ANTI-SEIZE",
+		"id": "594607f3-3f03-4abd-a404-2d7e88cf005c",
 		"name": "Copper Anti-Seize",
 		"slug": "copper-anti-seize",
 		"description": "<p>Lubricating gearbox systems with <strong>TRU-BLU COPPER ANTI-SEIZE GREASE</strong> is crucial for optimal performance and longevity. Given the extreme temperatures and heavy loads experienced within gearboxes, Pneumatic Hammers, geothermal wells, etc, a lubricant must be sufficiently resilient to prevent melting and effectively adhere under vibration. This robust formulation not only protects components from wear but also prevents galling, ensuring smooth operation and reliability in demanding environments. With almost 21% lubricating solids this grease is unparalleled for extreme pressure and extreme temperature applications</p>",
@@ -200,7 +200,7 @@
 		"packaging": "<p>180kg drum, 20kg pail, 2.5kg tub, 500g tub, 450g cartridge</p>"
 	},
 	{
-		"code": "08-000-2",
+		"id": "0305ebdb-7da6-4dd8-ac7e-68d755b20fc3",
 		"name": "DELTA Industrial Gear Oil ISO 100",
 		"slug": "delta-industrial-gear-oil-iso-100",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 100</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 100</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -209,7 +209,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "DEL150.T",
+		"id": "45322b63-0453-4036-b5ed-a03ed7d2b78b",
 		"name": "DELTA Industrial Gear Oil ISO 150",
 		"slug": "delta-industrial-gear-oil-iso-150",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 150</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 150</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -218,7 +218,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-000-3",
+		"id": "b1b681b8-9fd6-421a-b570-1e40273e79ea",
 		"name": "DELTA Industrial Gear Oil ISO 220",
 		"slug": "delta-industrial-gear-oil-iso-220",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 220</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 220</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -227,7 +227,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-000-4",
+		"id": "30b9f210-02a2-4e27-bdb8-623e389268e1",
 		"name": "DELTA Industrial Gear Oil ISO 320",
 		"slug": "delta-industrial-gear-oil-iso-320",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 320</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 320</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -236,7 +236,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-000-5",
+		"id": "8eed6c2e-8659-42af-a8d2-1431ea2641fd",
 		"name": "DELTA Industrial Gear Oil ISO 460",
 		"slug": "delta-industrial-gear-oil-iso-460",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 460</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 460</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -245,7 +245,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-000",
+		"id": "7489645a-e3ba-4afb-8593-7ffd4a2ae9ef",
 		"name": "DELTA Industrial Gear Oil ISO 68",
 		"slug": "delta-industrial-gear-oil-iso-68",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 68</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 68</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -254,7 +254,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "DELTA-INDUSTRIAL-GEAR-OIL-ISO-680",
+		"id": "ef1f9d92-1970-4a6b-92b6-7e047096d2ee",
 		"name": "DELTA Industrial Gear Oil ISO 680",
 		"slug": "delta-industrial-gear-oil-iso-680",
 		"description": "<p><strong>DELTA Industrial Gear Oil ISO 680</strong> is a modern multi-use lubricant for the widest range of industrial gearing. Based on clean gear sulphur phosphorus EP additives to give minimum gear wear, maximum load carrying capacity, corrosion protection, and outstanding resistance to high-temperature sludging. They have Timken OK loads of 27.5kg, and pass FZG load stage 10.</p>\n<p><strong>DELTA Industrial Gear Oil ISO 680</strong> has a long charge life due to their superior quality chemical and thermal stability additives.</p>",
@@ -263,13 +263,13 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-146",
+		"id": "e84b905a-296d-42c6-9ead-8b3da1fb7dd2",
 		"name": "De-watering Fluid",
 		"slug": "de-watering-fluid",
 		"description": "<p><strong>De-Watering Fluid</strong> is formulated to ensure the best possible protection against rust and corrosion for exposed metallic surfaces and machinery. They find application in the automotive, agricultural, marine, industrial, construction and mining fields where finished components or equipment require protection.</p>\n<p><strong>De-Watering Fluid</strong> is a mineral oil based rust preventive with water displacing, penetrating and fingerprint suppressing properties. It is designed for the protection of:</p>\n<ul>\n<li>Sheet and strip steel during storage and protected shipment.</li>\n<li>Finely machined and precision parts after cutting and grinding operations involving soluble oils. Process equipment and tools. Sporting and electrical equipment, motor mowers, hinges, locks and catches, etc.</li>\n</ul>\n<p><strong>De-Watering Fluid</strong> is designed primarily for indoor use where it will provide protection for up to 12 months. However, it will provide sheltered outdoor protection for 2 to 6 months depending upon the climate conditions.</p>\n<p>It may be applied by swab, brush or spray and is easily removed with petroleum solvent.</p>"
 	},
 	{
-		"code": "08-178",
+		"id": "31f4049f-3279-47c8-8845-20bcbcb8fa38",
 		"name": "Delta Sapphire PAO Industrial Gear Oil",
 		"slug": "delta-sapphire-pao-industrial-gear-oil",
 		"description": "<p><strong>DELTA Sapphire PAO Industrial Gear Oils</strong> are made from high performing Group IV synthetic base oils and premium additives to produce an advanced heavy duty synthetic industrial gear oil. This product offers outstanding protection under severe operating conditions which are found in enclosed industrial gear systems and wind turbine gear boxes. This product has excellent phosphorus retention, ensuring extended wear protection. It is ideal for applications where you would like to increase service intervals when compared to conventional mineral based industrial gear oils.</p>\n<p><strong>DELTA Sapphire PAO Industrial Gear Oils</strong> are produced with a blend of additives to give minimum gear wear, maximum load carrying capacity, outstanding corrosion protection, and outstanding resistance to high-temperature sludging and high resistance to micro-pitting.</p>",
@@ -278,7 +278,7 @@
 		"spec_details": "<p><strong>DELTA Industrial Gear Oils</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Flender (Revision 9, 2005);</li>\n<li>AIST 224;</li>\n<li>AGMA 9005-E02;</li>\n<li>ISO 12925-1;</li>\n<li>DIN 51517 Part 3</li>\n<li>Wind Turbine Gear Boxes</li>\n</ul>"
 	},
 	{
-		"code": "DIESEL-FUEL-CONDITIONER",
+		"id": "c67082c8-0531-428e-a762-992ae8a76910",
 		"name": "Diesel Fuel Conditioner",
 		"slug": "diesel-fuel-conditioner",
 		"description": "<p><strong>Diesel Fuel Conditioner</strong> is an internationally-proven diesel fuel performance enhancer combined with a biocide and can be added to any diesel fuel.</p>\n<p><strong>Diesel Fuel Conditioner</strong> when continually used applies a coating on the rings and valves to prevent loss of compression and combustion gases, effectively sealing the combustion chamber to maximise power and reduce wear.</p>\n<p><strong>Diesel Fuel Conditioner</strong> cleans injectors of gum and resin build up that that holds carbon in place in the combustion chamber. Diesel Fuel Conditioner promotes complete combustion of diesel inhibiting the build-up of carbon deposits in the combustion chamber. As a result, black diesel smoke and soot levels in oil are dynamically reduced.</p>",
@@ -287,7 +287,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre, 1 litre pack</p>"
 	},
 	{
-		"code": "08-177",
+		"id": "36b02d12-0157-4fc2-ab13-4fbee59c5eb4",
 		"name": "Drive Axle FD-1",
 		"slug": "drive-axle-fd-1",
 		"description": "<p><strong>Drive Axle FD-1 SAE 60</strong> has been designed for use in final drives, axels, bevel gears and differentials to provide extreme protection, for gears and bearings under high load and high temperature conditions incurred by off road vehicles such as Mine Haul Trucks, wheeled and track type tractors.</p>\n<p><strong>Drive Axle FD-1 SAE 60</strong> provides excellent oxidation performance, it oxidizes at a low rate, thus extending oil life and extending drain intervals.</p>\n<p><strong>Drive Axle FD-1 SAE 60</strong> oil has a sustained film thickness which provides excellent continuous ant-wear protection.</p>",
@@ -295,7 +295,7 @@
 		"benefits": "<ul>\n<li>Extends gear and bearing life by minimizing contact fatigue</li>\n<li>Ensures no fluid loss due to foaming and protects against fluid overflow and fire hazards</li>\n<li>Oxidizes at a lower rate extending the life of the oil</li>\n<li>Contains advanced inhibitors reducing deposit formation while providing excellent protection against rust</li>\n<li>Excellent viscosity characteristics ensuring rapid oil circulation on start-up thus preventing wear</li>\n</ul>\n<p><strong>Drive Axle FD-1 SAE 60</strong> embodies unsurpassed thermal and oxidation stability protecting against deposit formation and viscosity increase leading to a typical 4000 hour drain interval. The result is costs saved on down time, mechanical replacement and fluid.</p>\n<p><strong>Drive Axle FD-1 SAE 60</strong> is fully metal and seal compatible.</p>"
 	},
 	{
-		"code": "DURO-100-TO-320",
+		"id": "1925a2eb-d23a-4608-ac2d-490b709b3bc7",
 		"name": "Duro 100 to 320",
 		"slug": "duro-100-to-320",
 		"description": "<p><strong>DURO HYDRAULIC OILS</strong> high viscosity range are premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO HYDRAULIC OILS</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -304,7 +304,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "DURO-32-TO-68",
+		"id": "f9433031-9ffa-483e-8752-f8089b8b414b",
 		"name": "Duro 32 to 68",
 		"slug": "duro-32-to-68",
 		"description": "<p><strong>DURO HYDRAULIC OILS</strong> are premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO HYDRAULIC OILS</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -313,7 +313,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "DURO-5-TO-22",
+		"id": "b1278d5f-541a-429e-b254-cb8fe7e80ae6",
 		"name": "Duro 5 to 22",
 		"slug": "duro-5-to-22",
 		"description": "<p><strong>DURO HYDRAULIC OILS</strong> low viscosity range, are premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO HYDRAULIC OILS</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -322,7 +322,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "DURO-EL-HYDRAULIC-OIL-ISO-32",
+		"id": "4f5dfbf9-9ba3-4c7b-89a9-de96dd8f7274",
 		"name": "Duro EL Hydraulic Oil ISO 32",
 		"slug": "duro-el-hydraulic-oil-iso-32",
 		"description": "<p><strong>DURO EL HYDRAULIC OIL ISO 32</strong> is a general purpose anti-wear hydraulic oil.</p>",
@@ -331,7 +331,7 @@
 		"packaging": "<p>205 litre Drums, 20 litre Cube, 5 litre pack.</p>"
 	},
 	{
-		"code": "DUROEL46.T",
+		"id": "646cbc8e-4e7e-4dd5-94a5-f5c76420a500",
 		"name": "Duro EL Hydraulic Oil ISO 46",
 		"slug": "duro-el-hydraulic-oil-iso-46",
 		"description": "<p><strong>DURO EL HYDRAULIC OIL ISO 46</strong> is a general purpose anti-wear hydraulic oil.</p>",
@@ -340,7 +340,7 @@
 		"packaging": "<p>205 litre Drums, 20 litre Cube, 5 litre pack.</p>"
 	},
 	{
-		"code": "DUROEL68.T",
+		"id": "04b2c0cd-3fe8-46f3-852c-7951e27710c0",
 		"name": "Duro EL Hydraulic Oil ISO 68",
 		"slug": "duro-el-hydraulic-oil-iso-68",
 		"description": "<p><strong>DURO EL HYDRAULIC OIL ISO 68</strong> is a general purpose anti-wear hydraulic oil.</p>",
@@ -349,7 +349,7 @@
 		"packaging": "<p>205 litre Drums, 20 litre Cube, 5 litre pack.</p>"
 	},
 	{
-		"code": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-100",
+		"id": "30b4a685-3538-4b14-bbc5-e3a4d52cd781",
 		"name": "Duro HVI Hi-Temp Hydraulic Oil ISO 100",
 		"slug": "duro-hvi-hi-temp-hydraulic-oil-iso-100",
 		"description": "<p><strong>DURO HVI Hydraulic Oil ISO 100</strong> is a premium anti-wear hydraulic oil incorporating rust, oxidation and foam inhibitors and zinc containing anti-wear additives. They offer excellent cleanliness, longer fluid life, demulsibility and filtering ability. Their superior high temperature viscosity is designed for use in hydraulic systems which are subjected to high operating temperatures.</p>",
@@ -357,7 +357,7 @@
 		"spec_details": "<p><strong>DURO HVI HYDRAULIC OIL</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Denison HF-0, HF-02</li>\n<li>Wet phase (II) of the Denison T6C-020 vane pump</li>\n<li>DIN 51 51524 Parts 2 and 3 (HLP &amp; HVLP)</li>\n<li>Eaton Vickers M-2950-S (35VQ25)</li>\n<li>Eaton Vickers I-286-S</li>\n<li>Cincinnati Machine P-68, P-69 and P-70</li>\n<li>AFNOR NF E 48-603 (HM, HV)</li>\n<li>AFNOR NF E 48-609, NF E 48-691 Filterability</li>\n</ul>"
 	},
 	{
-		"code": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-32",
+		"id": "a989741d-b9ce-48e5-8178-7be6b5394235",
 		"name": "Duro HVI Hi-Temp Hydraulic Oil ISO 32",
 		"slug": "duro-hvi-hi-temp-hydraulic-oil-iso-32",
 		"description": "<p><strong>DURO HVI Hydraulic Oil ISO 32</strong> is a premium anti-wear hydraulic oil incorporating rust, oxidation and foam inhibitors and zinc containing anti-wear additives. They offer excellent cleanliness, longer fluid life, demulsibility and filtering ability. Their superior high temperature viscosity is designed for use in hydraulic systems which are subjected to high operating temperatures.</p>",
@@ -365,7 +365,7 @@
 		"spec_details": "<p><strong>DURO HVI HYDRAULIC OIL ISO 32</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Denison HF-0, HF-02</li>\n<li>Wet phase (II) of the Denison T6C-020 vane pump</li>\n<li>DIN 51 51524 Parts 2 and 3 (HLP &amp; HVLP)</li>\n<li>Eaton Vickers M-2950-S (35VQ25)</li>\n<li>Eaton Vickers I-286-S</li>\n<li>Cincinnati Machine P-68, P-69 and P-70</li>\n<li>AFNOR NF E 48-603 (HM, HV)</li>\n<li>AFNOR NF E 48-609, NF E 48-691 Filterability</li>\n</ul>"
 	},
 	{
-		"code": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-46",
+		"id": "c140e380-d13b-48ab-8bd1-311da664c86f",
 		"name": "Duro HVI Hi-Temp Hydraulic Oil ISO 46",
 		"slug": "duro-hvi-hi-temp-hydraulic-oil-iso-46",
 		"description": "<p><strong>DURO HVI Hydraulic Oil ISO 46</strong> is a premium anti-wear hydraulic oil incorporating rust, oxidation and foam inhibitors and zinc containing anti-wear additives. They offer excellent cleanliness, longer fluid life, demulsibility and filtering ability. Their superior high temperature viscosity is designed for use in hydraulic systems which are subjected to high operating temperatures.</p>",
@@ -373,7 +373,7 @@
 		"spec_details": "<p><strong>DURO HVI HYDRAULIC OIL ISO 46</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Denison HF-0, HF-02</li>\n<li>Wet phase (II) of the Denison T6C-020 vane pump</li>\n<li>DIN 51 51524 Parts 2 and 3 (HLP &amp; HVLP)</li>\n<li>Eaton Vickers M-2950-S (35VQ25)</li>\n<li>Eaton Vickers I-286-S</li>\n<li>Cincinnati Machine P-68, P-69 and P-70</li>\n<li>AFNOR NF E 48-603 (HM, HV)</li>\n<li>AFNOR NF E 48-609, NF E 48-691 Filterability</li>\n</ul>"
 	},
 	{
-		"code": "DUROHVI68.T",
+		"id": "dc83be63-9605-44e2-8f1a-6cef34d675e6",
 		"name": "Duro HVI Hi-Temp Hydraulic Oil ISO 68",
 		"slug": "duro-hvi-hi-temp-hydraulic-oil-iso-68",
 		"description": "<p><strong>DURO HVI Hydraulic Oil ISO 68</strong> is a premium anti-wear hydraulic oil incorporating rust, oxidation and foam inhibitors and zinc containing anti-wear additives. They offer excellent cleanliness, longer fluid life, demulsibility and filtering ability. Their superior high temperature viscosity is designed for use in hydraulic systems which are subjected to high operating temperatures.</p>",
@@ -381,7 +381,7 @@
 		"spec_details": "<p><strong>DURO HVI HYDRAULIC OIL ISO 68</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Denison HF-0, HF-02</li>\n<li>Wet phase (II) of the Denison T6C-020 vane pump</li>\n<li>DIN 51 51524 Parts 2 and 3 (HLP &amp; HVLP)</li>\n<li>Eaton Vickers M-2950-S (35VQ25)</li>\n<li>Eaton Vickers I-286-S</li>\n<li>Cincinnati Machine P-68, P-69 and P-70</li>\n<li>AFNOR NF E 48-603 (HM, HV)</li>\n<li>AFNOR NF E 48-609, NF E 48-691 Filterability</li>\n</ul>"
 	},
 	{
-		"code": "08-304",
+		"id": "59a9dbb6-ef2d-44bf-9c20-4dc799771cb0",
 		"name": "Duro Ultra Hydraulic Oil ISO 100",
 		"slug": "duro-ultra-hydraulic-oil-iso-100",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 100</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 100</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -390,7 +390,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "DURO-ULTRA-HYDRAULIC-OIL-ISO-150",
+		"id": "15165354-b330-4ac1-a802-429f6890204d",
 		"name": "Duro Ultra Hydraulic Oil ISO 150",
 		"slug": "duro-ultra-hydraulic-oil-iso-150",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 150</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 150</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -399,7 +399,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-301",
+		"id": "36168dfc-239a-4c86-93fe-fe094a608d5d",
 		"name": "Duro Ultra Hydraulic Oil ISO 32",
 		"slug": "duro-ultra-hydraulic-oil-iso-32",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 32</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 32</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -408,7 +408,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "DURO-ULTRA-HYDRAULIC-OIL-ISO-320",
+		"id": "8367a9d9-9bfc-4500-a7e0-85b57906b9e2",
 		"name": "Duro Ultra Hydraulic Oil ISO 320",
 		"slug": "duro-ultra-hydraulic-oil-iso-320",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 320</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 320</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -417,7 +417,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-302",
+		"id": "d57df370-24e4-4be1-9b7e-f505dd7b30b5",
 		"name": "Duro Ultra Hydraulic Oil ISO 46",
 		"slug": "duro-ultra-hydraulic-oil-iso-46",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 46</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 46</strong> have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -426,7 +426,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-068",
+		"id": "3ae7d79c-e8eb-4e6f-90cf-30e2f503e71b",
 		"name": "Duro Ultra Hydraulic Oil ISO 68",
 		"slug": "duro-ultra-hydraulic-oil-iso-68",
 		"description": "<p><strong>DURO ULTRA HYDRAULIC OIL ISO 68</strong> is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, extended fluid life, demulsibility and filtering ability even when water contaminated.</p>\n<p><strong>DURO ULTRA HYDRAULIC OIL ISO 68</strong> has an exceptionally long life due to the use of premium hydrotreated\nmineral base stocks. These ultra-clear oils provide an improvement in hydraulic fluid life of up to 2x\nwhen compared to conventional mineral oil products. Excellent air release properties minimise\ncompressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -435,7 +435,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "DURO-ZF-HYDRAULIC-OIL",
+		"id": "330645db-9dcd-4628-b399-72c465bcaa1e",
 		"name": "Duro ZF Hydraulic Oil",
 		"slug": "duro-zf-hydraulic-oil",
 		"description": "<p><strong>Duro ZF Hydraulic Oil</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Duro ZF Hydraulic Oil</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -444,7 +444,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-024",
+		"id": "3880ec03-05a9-4a0b-b53e-596c1b1bad8e",
 		"name": "Engine Flush",
 		"slug": "engine-flush",
 		"description": "<p><strong>Tru-Blu Engine Flush</strong> is manufactured from refined mineral oils and selected detergent additives which quickly remove contaminants from internal engine surfaces.</p>",
@@ -453,7 +453,7 @@
 		"more": "<h2>Treatment Methods</h2>\n<p>Using 0.325 litre Flush per 5 litres of engine oil:</p>\n<ol>\n<li>Make sure the engine is warm and that the sump can hold the extra capacity without being over full after the Engine Flush is added.</li>\n<li>Pour in the required amount.</li>\n<li>Idle the car for the desired time</li>\n<li>Immediately remove the sump oil and oil filter when complete.</li>\n<li>Allow to drain until all the fluid is removed. Replace the sump plug.</li>\n<li>Fit a new oil filter and fill the sump with new oil.</li>\n</ol>"
 	},
 	{
-		"code": "ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-46",
+		"id": "2b5ed7fa-7b0b-4533-bd00-bc49cd03c602",
 		"name": "Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 46",
 		"slug": "envirol-duro-bio-degradable-hydraulic-oil-hvi-iso-46",
 		"description": "<p><strong>Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 46</strong> is a superior, environmentally sensitive vegetable oil based hydraulic lubricant exhibiting good high pressure and high temperature properties, with excellent biodegradable characteristics.</p>\n<p><strong>Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 46</strong> has better lubricating properties than a mineral oil but with the added advantage of being less harmful to the environment owing to its vegetable oil based origins and biodegradable performance additives.</p>",
@@ -462,7 +462,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-68",
+		"id": "e384ce67-6b87-42d8-9ef1-a4befc0bf553",
 		"name": "Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 68",
 		"slug": "envirol-duro-bio-degradable-hydraulic-oil-hvi-iso-68",
 		"description": "<p><strong>Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 68</strong> is a superior, environmentally sensitive vegetable oil based hydraulic lubricant exhibiting good high pressure and high temperature properties, with excellent biodegradable characteristics.</p>\n<p><strong>Envirol Duro Bio-Degradable Hydraulic Oil HVI ISO 68</strong> has better lubricating properties than a mineral oil but with the added advantage of being less harmful to the environment owing to its vegetable oil based origins and biodegradable performance additives.</p>",
@@ -471,7 +471,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-090",
+		"id": "2fb64d22-fd4b-4a0a-9788-9efe59ff5f99",
 		"name": "Extended Life Coolant Concentrate",
 		"slug": "extended-life-coolant-concentrate",
 		"description": "<p><strong>Extended Life Coolant</strong> is a premium quality organic, extended life, fully formulated ethylene glycol based anti-boil / anti-freeze coolant concentrate. It is based on carboxylate technology, containing no silicates, borates, phosphates, nitrites, nitrates or amines. Containing 94% monoethylene glycol and a double inhibitor package, it ensures ultimate corrosion protection and extended service life for both automotive and heavy duty diesel engines.</p>\n<p><strong>Extended Life Coolant</strong> has been specifically formulated to protect all metals used in the manufacture of modern engines while having no deleterious affect on plastics, rubber hoses or gaskets. It significantly increases the operating life of water pumps and exceeds corrosion performance levels required to meet Australian Standard AS2108.1-2004.</p>",
@@ -481,7 +481,7 @@
 		"more": "<h2>Usage</h2>\n<p><strong>Extended Life Coolant</strong> is a concentrated product, manufactured to meet Australian Standard AS2108.1-2004. Please follow engine manufacturers’ recommendations to ensure dosage rates are complied with. It can be used at 50% dilution rate with deionised water. A 50:50 premix is available (No Boil 50) from Tru-Blu Oil which is compliant with most recommendations.</p>\n<h2>Maintenance</h2>\n<p>Testing of coolant on a regular basis is extremely important. Appropriate levels of ethylene glycol and reserve alkalinity can be tested using test strips or by refractometer.\nSystems should only be topped up with Coolant or a coolant mixture and not with water. This will ensure that ethylene glycol levels do not vary.</p>"
 	},
 	{
-		"code": "COOL50.RED",
+		"id": "67a608b5-eb3b-4fc5-b7fb-80151221d678",
 		"name": "Extended Life Coolant Premix 50%",
 		"slug": "extended-life-coolant-premix-50",
 		"description": "<p>A blend of organic, inorganic corrosion inhibitors, ethylene glycol and water, designed to provide excellent corrosion protection and anti-freeze/anti-boil protection for all types of petrol, diesel and gas engines in light commercial and passenger vehicles.</p>\n<p><strong>COOLANT PREMIX</strong> has been specifically formulated to protect all metals used in the manufacture of modern engines while having no deleterious effect on plastics, rubber hoses or gaskets. It significantly increases the operating life of water pumps and exceeds corrosion performance levels required to meet Australian Standard AS2108.1-2004.</p>",
@@ -490,7 +490,7 @@
 		"more": "<h2>Instructions for Use</h2>\n<p>Before treatment, pre-clean the cooling system by: –\nDraining the existing coolant and chemically clean the system to remove any rust, dirt, oil and built up residue.\nUse a suitable radiator flush to clean the system effectively and thoroughly.</p>\n<p><strong>Initial Dosage:</strong></p>\n<p><strong>Tru-Blu Coolant</strong> is a 50/50 premix product, manufactured to meet Australian Standard AS2108.1-2004. Please follow engine manufacturers’ recommendations to ensure dosage rates are complied with. It is mixed at 50% dilution rate with deionised water.</p>\n<p>Passenger Vehicles:</p>\n<ul>\n<li>Coolant should be drained and replaced every 100,000 kms or 3 years, whichever comes first.</li>\n<li>Consult your Tru-Blu representative if clarification is required.</li>\n<li>Tru-Blu recommends that this product does not get mixed with other brands of coolants or inhibitors.</li>\n</ul>\n<p><strong>NOTE:</strong> Values stated herein are typical and do not represent a specification.</p>"
 	},
 	{
-		"code": "08-052",
+		"id": "f0fe2e97-1978-4792-8728-73f01f50388a",
 		"name": "Farmall STOU CF-4/SF 10w30",
 		"slug": "farmall-stou-cf-4-sf-10w30",
 		"description": "<p><strong>Farmall STOU CF-4/SF 10w30</strong> is a premium quality “Super Tractor Oil Universal”, a truly universal multi-purpose tractor oil for use where a common oil is required for all applications in older model tractors, including Massey Ferguson and International.</p>\n<p><strong>Farmall STOU CF-4/SF 10w30</strong> can be used for engine as well as main transmissions, agricultural hydraulic systems, tractor gearboxes and ancillary equipment. Equipment operating under low temperature conditions will also benefit from the product’s ability to be pumped quickly to all moving parts of the equipment when it is first started.</p>",
@@ -498,7 +498,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "08-052-2",
+		"id": "2d7eb4bb-92b1-43e4-ad64-c3059fdbfcf3",
 		"name": "Farmall STOU CF-4/SF 15w40",
 		"slug": "farmall-stou-cf-4-sf-15w40",
 		"description": "<p><strong>Farmall STOU CF-4/SF 15w40</strong> is a premium quality “Super Tractor Oil Universal”, a truly universal multi-purpose tractor oil for use where a common oil is required for all applications in older model tractors, including Massey Ferguson and International.</p>\n<p><strong>Farmall STOU CF-4/SF 15w40</strong> can be used for engine as well as main transmissions, agricultural hydraulic systems, tractor gearboxes and ancillary equipment. Equipment operating under low temperature conditions will also benefit from the product’s ability to be pumped quickly to all moving parts of the equipment when it is first started.</p>",
@@ -506,7 +506,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "FARMALL-STOU-SERIES",
+		"id": "1a064d46-1dc2-46cd-9814-45286c40a6c2",
 		"name": "Farmall STOU Series",
 		"slug": "farmall-stou-series",
 		"description": "<p><strong>Farmall STOU CF-4/SF Series</strong> is a premium quality “Super Tractor Oil Universal”, a truly universal multi-purpose tractor oil for use where a common oil is required for all applications in older model tractors, including Massey Ferguson and International.</p>\n<p><strong>Farmall STOU CF-4/SF Series</strong> can be used for engines (where a 10W20 or 15W/40 grade is required), as well as main transmissions, agricultural hydraulic systems, tractor gearboxes and ancillary equipment.\nEquipment operating under low temperature conditions will also benefit from the product’s ability to be pumped quickly to all moving parts of the equipment when it is first started.</p>",
@@ -514,7 +514,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "FILTER-OIL",
+		"id": "84633a90-b04c-42c4-9aed-fba48d3c32e0",
 		"name": "Filter Oil",
 		"slug": "filter-oil",
 		"description": "<p>Filter Oil specially formulated to provide long life to all air filter elements that require oil lubrication.</p>",
@@ -523,7 +523,7 @@
 		"packaging": "<p>20 litre cube, 5 litre and 1 litre containers</p>"
 	},
 	{
-		"code": "08-563",
+		"id": "50cb21ab-a241-431a-8c54-bb430816cc36",
 		"name": "Food Armor FM1",
 		"slug": "food-armor-fm1",
 		"description": "<p><strong>FOOD ARMOR FM1</strong> is a premium, Aluminium Complex grease specially developed for the lubrication of all types of machinery used in the food processing industry. It is composed entirely with ingredients that meet the requirements of FDA (Food and Drug) Regulation 178.3570 for incidental contact with food.</p>\n<p>The Department of Primary Industries and Energy also approves FOOD ARMOR FM1 as Food Grade LUBRICANT TYPE A. This approval is a very specific and mandatory requirement when lubricants are used in processing food and food support products, such as packages, cartons etc. where incidental contact with the lubricants may occur in the process.</p>",
@@ -531,14 +531,14 @@
 		"more": "<h2>Operating Temperature Range</h2>\n<p><strong>FOOD ARMOR FM1</strong> is recommended for service down to -30°C and up to 120°C. The product can also endure higher temperatures of 140°C for short periods or if the lubrication frequency is increased.</p>\n<h2>Performance Characteristics</h2>\n<p><strong>Pure White, Odourless &amp; Tasteless</strong>\nFOOD ARMOR FM1 is off white, odourless and tasteless. It is made with a USP white mineral oil and a special aluminium complex thickener. It contains an advanced additive technology system that will provide outstanding Extreme Pressure and Antiwear performance along with protection from corrosion, oxidation and water washout.</p>\n<p><strong>Considered practically sterile</strong>\nFOOD ARMOR FM1 has been tested for bacteria and fungi and considered practically sterile. It is not a source of microbiological contamination.</p>\n<p><strong>Won’t breakdown under mechanical stress</strong>\nFOOD ARMOR FM1 will not breakdown under mechanical stress and will not release oil in storage.</p>\n<p><strong>Can be registered</strong>\nIt can be, where required, be registered as NSF H-1 and the Halal certificate can also be obtained.</p>"
 	},
 	{
-		"code": "08-547",
+		"id": "dcf6390b-db3e-449a-a26b-d5e27084229b",
 		"name": "Food Armor Hydraulic Oil",
 		"slug": "food-armor-hydraulic-oil",
 		"description": "<p><strong>Food Armor Hydraulic Oils</strong> , are specialised FOOD GRADE lubricants, available in a complete ISO Viscosity range, are approved by the Department of Primary Industries and Energy as FOOD GRADE LUBRICANT TYPE A. This approval is a very specific and mandatory requirement when lubricants are used in processing food and food support products, such as packages, cartons etc. where incidental contact with the lubricant may occur in the process.</p>\n<p>There are viscosity grades of Food Armor is available for service in gears, compressors, hydraulics, bearings, slides, guide rails, chains and other equipment, particularly those operating in “establishments” registered under the Export Control Act 1982, which process meat, poultry, fish and allied products where incidental lubricant contact may occur during processing. Even so, special Food Grade approved TACKINESS additives are formulated in Food Armor, which greatly reduces any tendency for food contact. Food Armor tackiness minimises lubricant drip because Food Armor STAY ON where they are meant to STAY PUT. They are also fortified with Food Grade rust; oxidation and anti-wear inhibitors to promote increased lubricant service life. This is a major breakthrough, as in the past only uninhibited Medicinal Grade White Oils without tackiness were available.</p>",
 		"more": "<h2>Recommendations</h2>\n<ul>\n<li>Rollers, track and rail lubrication.</li>\n<li>Plain and anti-friction bearings, chain drives, slides, guides.</li>\n<li>Gear drives, both splash and circulation.</li>\n<li>Hydraulic and pneumatic equipment.</li>\n<li>Compressor, vane, reciprocating and screw units.</li>\n</ul>\n<h2>Characteristics</h2>\n<p><strong>Food Armor Hydraulic Oils</strong> are special approved lubricants when processing food products for human consumption where incidental contact may occur onto the food.</p>\n<p>Every component of Food Armor meets the requirements of Section 21 CFR 178.3570 of the United States FDA regulation.</p>\n<p>They are also recommended for non-food lubricating applications, thereby rationalising any need for both food and non-food grade lubricants.</p>\n<p><strong>TACKINESS/ANTI-DRIP</strong>\nA very essential requirement especially for overhead rail track systems, chains and conveyors. The “STAZON” virtue that keeps the lubricant where it is meant to be, not only minimises unnecessary incidental food contact, but also is more economical in use since drip wastage is overcome.</p>\n<p><strong>CORROSION &amp; RUST PROTECTION</strong>\nFood Armor incorporate proven rust and corrosion inhibitors, thereby avoiding food contamination with offensive rust and corrosion products. This protection is very important in abattoirs, as overhead carcass rail track systems, for cleanliness, are hosed down at the end of each day’s processing. In this application, the tackiness further assists in eliminating water wash-off of this lubricant, which further reduces lubricant wastage.</p>\n<p><strong>WEAR PROTECTION</strong>\nIs maintained in all equipment operating with Food Armor. Special anti-wear, friction reducing, mild extreme pressure additives provide this wear reducing characteristic. These additives ensure lubricant is maintained between mating surfaces of equipment operating under moderate load conditions.</p>\n<p><strong>OXIDATION INHIBITED</strong>\nPowerful Oxidation Inhibitors promote long lubricant service life. These inhibitors overcome the end results of high temperature oxidation, oil thickening, acid formation and insoluble oxidation products which, if not controlled, will result in premature oil deterioration and shortened equipment life.</p>\n<p><strong>FILTERABILITY</strong>\nWhere water contamination cannot be avoided, good separation of the oil from water is required, otherwise stubborn emulsion, if formed, inhibits filtration processes. Food Armor has excellent filterability. In hydrolytic service, filtration is maintained because filter blocking decomposition products are not formed as a result of hydrolytic instability.</p>\n<p><strong>GEAR LUBRICANT</strong>\nThere is a viscosity grade for most transmission service.They are recommended for mild to moderate load conditions. Food Armor mild EP additives are not corrosive to yellow metals. Protection is assured to bronze and copper alloys and all other common metals.</p>"
 	},
 	{
-		"code": "08-022",
+		"id": "fc87a25b-683c-4fed-a30d-6cfb056caf45",
 		"name": "Fuel Saver",
 		"slug": "fuel-saver",
 		"description": "<p><strong>Fuel Saver</strong> is 100% petroleum based and can be added to any fuel, Tru-Blu Fuel Saver when continually used applies a coating on the rings and valves to prevent loss of compression and combustion gases, effectively sealing the combustion chamber to maximise power and reduce wear.</p>\n<p><strong>Tru-Blu Fuel Saver</strong> cleans injectors of gum and resin build up that that holds carbon in place in the combustion chamber.</p>",
@@ -547,7 +547,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre, 1 litre pack</p>"
 	},
 	{
-		"code": "BF.T",
+		"id": "39abbbb3-cbe5-4769-8109-6c5e11097d40",
 		"name": "Full Stop Brake Fluid – DOT4",
 		"slug": "full-stop-brake-fluid-dot4",
 		"description": "<p><strong>Full Stop Brake Fluid (DOT 4)</strong> is a premium quality brake and clutch fluid with a minimum boiling point of 230°C, exceeding SAE J1703 J1704 and United States Federal Motor Vehicle Safety Standard Nr.116 DOT 3 and DOT 4 and ISO 4925 specifications.</p>",
@@ -556,25 +556,25 @@
 		"more": "<h2>Performance Features</h2>\n<p><strong>Full Stop Brake Fluid (DOT 4)</strong> is a premium glycol-type automotive brake fluid. It is recommended for use in hydraulic disc and drum brake systems requiring a fluid which meets the DOT 4 performance standards. Full Stop Brake Fluid (DOT 4) has a high Equilibrium Reflux Boiling Point. This reduces the chance of vapour lock.</p>\n<p>Thanks to its higher boiling point, Full Stop Brake Fluid (DOT 4) offers additional safety margin against water pick-up. The abililty of Full Stop Brake Fluid (DOT 4) to absorb a certain amount of moisture reduces the likelihood of cylinder corrosion.</p>"
 	},
 	{
-		"code": "FYRQUEL-GT",
+		"id": "cbd750c0-02aa-4830-871c-fc9160ed28db",
 		"name": "Fyrquel GT",
 		"slug": "fyrquel-gt",
 		"description": "<p><strong>Fyrquel ® GT</strong> is a premium ISO 32 viscosity grade fire resistant synthetic phosphate ester turbine lubricant used in:</p>\n<ul>\n<li>Large frame industrial gas turbine bearing lubrication;</li>\n<li>Centrifugal compressor bearing lubrication;</li>\n<li>Steam isolation valves; and</li>\n<li>Plant hydraulics</li>\n</ul>\n<p><strong>Fyrquel ® GT</strong> is formulated with synthetic butylated triphenyl phosphates to provide:</p>\n<ul>\n<li>Self Extinguishing fire resistant properties;</li>\n<li>Superior oxidation and thermal stability;</li>\n<li>Good hydrolytic stability;</li>\n<li>Excellent lubrication properties; and</li>\n<li>Biodegradable fluid</li>\n</ul>\n<p><strong>Fyrquel ®</strong> fluids are self extinguishing, non-aqueous hydrualic fluids that do not support their own combustion. This self extinguishing property exceeds the limits established for “Less Hazardous Hydraulic Fluids” and incorporates phosphate esters’ unique true self extinguishing property easily proven by simple flame and wick tests. Fyrquel fire resistant fluids reduce the risk of catatrophic fires.</p>\n<p>For more information on this product or any other products in the Fyrquel ® range please contact our sales team on +61 3 9720 4400.</p>"
 	},
 	{
-		"code": "08-505",
+		"id": "0fd1e4f2-f973-47df-82fc-934a96d90295",
 		"name": "Fyrquel Hydraulic Fluid",
 		"slug": "fyrquel-hydraulic-fluid",
 		"description": "<p><strong>FYRQUEL</strong> fire-resistant hydraulic fluids are additive free pure tri-aryl phosphate esters produced for a wide variety of applications in which the highest standards of fire resistance, purity, and performance are required.</p>\n<p>The many advantages of <strong>FYRQUEL</strong> fire-resistant fluids include:</p>\n<ul>\n<li>Wide range of viscosities for virtually every application.</li>\n<li>Operational at high temperatures and pressures.</li>\n<li>Lubrication properties as good as or better than petroleum oils.</li>\n<li>Easily maintained to promote long service life.</li>\n<li>Low volatility resulting in reduced fluid make-up.</li>\n<li>No viscosity change due to mechanical shear.</li>\n<li>No additives to deposit in the system.</li>\n</ul>\n<p>The <strong>Fyrquel</strong> Range includes:</p>\n<ul>\n<li>Fyrquel EHC</li>\n<li>Fyrquel 220</li>\n<li>Fyrquel 300</li>\n</ul>"
 	},
 	{
-		"code": "GLYCOSAFE-HYDRAULIC-FLUID",
+		"id": "d8d7438b-b76f-43e1-bee3-fefebee3ca49",
 		"name": "Glycosafe Hydraulic Fluid",
 		"slug": "glycosafe-hydraulic-fluid",
 		"description": "<p><strong>GlycolSafe C46</strong> is a “fighting grade” water-glycol type fire resistant fluid at the bottom of the ISO 46 viscosity classification range. It is a blend of simple and complex non-thixotropic polyglycols, which provide basic lubrication properties and low temperature fluidity, combined with additives which promote high anti-wear, anti-corrosion and anti-foaming properties.</p>"
 	},
 	{
-		"code": "HAMMER-OIL-320-WITH-MOLY",
+		"id": "7452216a-c671-4aa9-98b8-77342eba8d55",
 		"name": "Hammer Oil 320 (With Moly)",
 		"slug": "hammer-oil-320-with-moly",
 		"description": "<p>HAMMER OIL 320 (WITH MOLY) is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out. They are a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -583,7 +583,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums, 20 litre cube</p>"
 	},
 	{
-		"code": "HAMMER-OIL-320-WITHOUT-MOLY",
+		"id": "1fda18e7-3ba2-4163-ab96-08e73cf46de8",
 		"name": "Hammer Oil 320 (Without Moly)",
 		"slug": "hammer-oil-320-without-moly",
 		"description": "<p>HAMMER OIL 320 (WITHOUT MOLY) is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out. They are a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -592,7 +592,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums, 20 litre cube</p>"
 	},
 	{
-		"code": "HAMMER-OIL-460-WITHOUT-MOLY",
+		"id": "e28be827-d452-4041-a95d-1d28bdee18c2",
 		"name": "Hammer Oil 460 (Without Moly)",
 		"slug": "hammer-oil-460-without-moly",
 		"description": "<p>HAMMER OIL 460 (WITHOUT MOLY) is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out. They are a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -601,7 +601,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums, 20 litre cube</p>"
 	},
 	{
-		"code": "08-116",
+		"id": "3ba19051-8c10-4a64-b3b5-a6f5487cdd9b",
 		"name": "Heat Transfer Oil 22, 32 & 46",
 		"slug": "heat-transfer-oil-22-32-and-46",
 		"description": "<p><strong>Heat Transfer Oil 22, 32 &amp; 46</strong> is a high performance product intended for use in closed indirect heating systems, but can also be used in an open heating system at a lower temperature range.</p>\n<p>It is formulated from highly refined base stocks that are resistant to thermal cracking and chemical oxidisation. It has good heat transfer qualities and the viscosity is such that it can be pumped easily at start and up temperatures. The flash point of this oil will not decrease significantly during service owing to its resistance to thermal cracking at the recommended operating temperature.</p>",
@@ -610,7 +610,7 @@
 		"more": "<h2>Recommendations</h2>\n<p><strong>Heat Transfer Oil 22, 32 &amp; 46</strong> should not be mixed with other oils as this will affect the heat transfer properties and stability of the oil. If the oil is used above the recommended maximum temperature, fluid life will be shortened.</p>\n<p>The system should be free of hot spots, which will degrade the oil and cause a carbon formation. The oil should circulate through the system with a fully turbulent flow, at a surface speed of between 2 and 3 metres per second depending on the surface geometry of the system and the operating temperature.</p>\n<p>The system should:</p>\n<ul>\n<li>The circulating pump must start before the heat is applied.</li>\n<li>The circulating pump must continue to run for some time after the heater is turned off.</li>\n<li>The heater will cut out in the event the pump fails or the temperature rises excessively.</li>\n</ul>"
 	},
 	{
-		"code": "HEAVY-HAUL-204009-5",
+		"id": "cc4ba995-db06-4f2b-be4f-d62e0fcfa07a",
 		"name": "Heavy Haul 204009.5",
 		"slug": "heavy-haul-204009-5",
 		"description": "<p><strong>Tru-Blu Heavy Haul 204009.5</strong> is a premium quality SAE 20W40 TBN 9.5 semi synthetic diesel oil blended specifically for use in EMD &amp; GE engines in marine, railroad and power generation application.</p>\n<p><strong>Tru-Blu Heavy Haul 204009.5</strong> has been formulated for use with Low Sulphur (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels and for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen &amp; aromatics to increase oxidation resistance, it uses dispersants, detergents &amp; oxidation inhibitors to help give outstanding oil life with minimal ash content.</p>",
@@ -620,7 +620,7 @@
 		"packaging": "<p>Bulk, 1000 Litre IBC, 205 litre drums.</p>"
 	},
 	{
-		"code": "HEAVY-HAUL-204013",
+		"id": "5051920c-535a-413f-9c07-df1fd4dae4f7",
 		"name": "Heavy Haul 204013",
 		"slug": "heavy-haul-204013",
 		"description": "<p><strong>Tru-Blu Heavy Haul 204013</strong> is a premium quality SAE 20W40 TBN 13 diesel oil blended specifically for use in EMD &amp; GE engines in marine, railroad and power generation application.</p>\n<p><strong>Tru-Blu Heavy Haul 204013</strong> has been formulated for use with Low Sulphur (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels and for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen &amp; aromatics to increase oxidation resistance, it uses dispersants, detergents &amp; oxidation inhibitors to help give outstanding oil life with minimal ash content.</p>",
@@ -630,7 +630,7 @@
 		"packaging": "<p>Bulk, 1000 Litre Cube, 205 Litre Drums</p>"
 	},
 	{
-		"code": "HEAVY-HAUL-4009-1",
+		"id": "b96379cf-24a9-4ad2-b63f-32698b1504a7",
 		"name": "Heavy Haul 4009.1",
 		"slug": "heavy-haul-4009-1",
 		"description": "<p><strong>Tru-Blu Heavy Haul 4009.1</strong> is a premium quality SAE 40 TBN 9.1 diesel oil blended specifically for use in EMD &amp; GE engines in marine, railroad and power generation application.</p>\n<p><strong>Tru-Blu Heavy Haul 4009.1</strong> has been formulated for use with Low Sulphur (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels and for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen &amp; aromatics to increase oxidation resistance, it uses dispersants, detergents &amp; oxidation inhibitors to help give outstanding oil life with minimal ash content.</p>",
@@ -640,7 +640,7 @@
 		"packaging": "<p>Bulk, 1000 Litre IBC, 205 Litre Drums.</p>"
 	},
 	{
-		"code": "HEAVY-HAUL-4013",
+		"id": "30ba3c1a-c609-4b49-b96e-812ee999164d",
 		"name": "Heavy Haul 4013",
 		"slug": "heavy-haul-4013",
 		"description": "<p><strong>Tru-Blu Heavy Haul 4013</strong> is a premium quality SAE 40 TBN 13 diesel oil blended specifically for use in EMD &amp; GE engines in marine, railroad and power generation application.</p>\n<p><strong>Tru-Blu Heavy Haul 4013</strong> has been formulated for use with Low Sulphur Diesel (LSD) and Ultra Low Sulphur Diesel (ULSD) fuels as well as for new “low emission” engines. Using extremely pure and high quality base oils that have exceptionally low levels of sulphur, nitrogen &amp; aromatics to increase oxidation resistance, it uses dispersants, detergents &amp; oxidation inhibitors to help give outstanding oil life with minimal ash content.</p>",
@@ -650,7 +650,7 @@
 		"packaging": "<p>Bulk, 1000 Litre Cube, 205 Litre Drums</p>"
 	},
 	{
-		"code": "HEAVY-HAUL-4013-6",
+		"id": "65f8d1e3-c4ee-4d92-bc35-8e1d30bb48fc",
 		"name": "Heavy Haul 4013.6",
 		"slug": "heavy-haul-4013-6",
 		"description": "<p>Tru-Blu, Heavy Haul 4013.6 is a superior quality SAE 40 with a TBN of 13.6, chlorine &amp; zinc free railroad and marine engine oil carefully blended to provide outstanding engine cleanliness. Tru-Blu Heavy Haul 4013.6 contains a shear stable viscosity index improver and anti-wear additives to provide better fuel economy and drain intervals along, reduced oil consumption and wear.</p>",
@@ -659,7 +659,7 @@
 		"packaging": "<p>Bulk, 1000 Litre IBC, 205 litre drums, 20 litre cube.</p>"
 	},
 	{
-		"code": "HI-MELT-2",
+		"id": "7fe75a32-d9e7-410f-8546-efa728088846",
 		"name": "Hi-Melt 2",
 		"slug": "hi-melt-2",
 		"description": "<p><strong>HI-MELT 2 GREASE</strong> is a premium quality bentone thickened automotive grease designed to be fully compatible with all types of natural and synthetic rubber. When in contact with rubber components, this grease will not cause cracking or undue swelling. It acts as an excellent lubricant between rubber components and steel or other metals. Due to the base oil, the grease is resistant to hydrocarbon solvents such as petrol and diesel.</p>",
@@ -667,7 +667,7 @@
 		"packaging": "<p>180kg drum, 500g can</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-100",
+		"id": "7733478b-df54-404d-8d0d-27fa901423a0",
 		"name": "INDO Machine Oil ISO 100",
 		"slug": "indo-machine-oil-iso-100",
 		"description": "<p><strong>INDO Machine Oil ISO 100</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -676,7 +676,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-150",
+		"id": "8f92a515-f99a-4e84-ac7b-1e15ac7474ea",
 		"name": "INDO Machine Oil ISO 150",
 		"slug": "indo-machine-oil-iso-150",
 		"description": "<p><strong>INDO Machine Oil ISO 150</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -685,7 +685,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-22",
+		"id": "2f2303e7-245e-496b-b404-d3a9bbedb5be",
 		"name": "INDO Machine Oil ISO 22",
 		"slug": "indo-machine-oil-iso-22",
 		"description": "<p><strong>INDO Machine Oil ISO 22</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -694,7 +694,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-114",
+		"id": "903d40e5-a05d-4794-a451-a1a92e7e9894",
 		"name": "INDO Machine Oil ISO 220",
 		"slug": "indo-machine-oil-iso-220",
 		"description": "<p><strong>INDO Machine Oil ISO 220</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -703,7 +703,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-32",
+		"id": "7a6dc228-3fd6-4c27-861e-ab49912651ef",
 		"name": "INDO Machine Oil ISO 32",
 		"slug": "indo-machine-oil-iso-32",
 		"description": "<p><strong>INDO Machine Oil ISO 32</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -712,7 +712,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-320",
+		"id": "b03d5693-418e-47b0-979b-a9320b88bc44",
 		"name": "INDO Machine Oil ISO 320",
 		"slug": "indo-machine-oil-iso-320",
 		"description": "<p><strong>INDO Machine Oil ISO 320</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -721,7 +721,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-46",
+		"id": "6557caaa-ec90-44ad-aa35-4ca8745c6b5f",
 		"name": "INDO Machine Oil ISO 46",
 		"slug": "indo-machine-oil-iso-46",
 		"description": "<p><strong>INDO Machine Oil ISO 46</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -730,7 +730,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "INDO-MACHINE-OIL-ISO-68",
+		"id": "a212505b-995e-4524-911f-31845e848a93",
 		"name": "INDO Machine Oil ISO 68",
 		"slug": "indo-machine-oil-iso-68",
 		"description": "<p><strong>INDO Machine Oil ISO 68</strong> is a general purpose Industrial machine oil.</p>\n<p>Appropriate viscosity grades meet the requirements of AGMA specification 250.04 for rust and oxidisation inhibited gear oils.</p>",
@@ -739,7 +739,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-32",
+		"id": "5039be1c-34aa-433e-af0e-1ec18ec3669c",
 		"name": "Kelcomp N – Refrigeration Compressor Oil ISO 32",
 		"slug": "kelcomp-n-refrigeration-compressor-oil-iso-32",
 		"description": "<p><strong>Tru-Blu Kelcomp N ISO 32</strong> mineral oil is a premium quality hydrotreated compressor lubricant designed to be used with a range of traditional refrigerants and is able to be used in almost all applications, all compressors and evaporators.</p>",
@@ -748,7 +748,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-68",
+		"id": "f8e55d5c-16d5-4a9d-bf3d-fc0afbe2641c",
 		"name": "Kelcomp N – Refrigeration Compressor Oil ISO 68",
 		"slug": "kelcomp-n-refrigeration-compressor-oil-iso-68",
 		"description": "<p><strong>Tru-Blu Kelcomp N ISO 68</strong> mineral oil is a premium quality hydrotreated compressor lubricant designed to be used with a range of traditional refrigerants and is able to be used in almost all applications, all compressors and evaporators.</p>",
@@ -757,7 +757,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "KOOLKUT-EP-II",
+		"id": "d21923da-1e00-4de6-9b94-6de67c21254b",
 		"name": "Koolkut EP II",
 		"slug": "koolkut-ep-ii",
 		"description": "<p><strong>KoolKut EP II</strong> is a bio-stable multi-purpose environmentally friendly metal working fluid. It is free from nitrite, nonyl- phenol, boron and heavy metals. It is a concentrate that when added to water forms a stable milky emulsion. It contains emulsifiers, biocide corrosion inhibitors and lubricity improvers.\nBiocide aids in the preservation of Koolkut EPII as it has a broad activity spectrum against bacteria, moulds\nand yeasts that cause deterioration of water-based metal working fluids.</p>\n<p><em><strong>To produce an homogeneous emulsion KoolKut EP II should always be added slowly to water with agitation. DO NOT add water to the oil.</strong></em></p>",
@@ -767,7 +767,7 @@
 		"more": "<h2>MACHINING</h2>\n<p>For general machining requirements, a concentration of 1 part KoolKut EP II added to 20 parts of water (5%) will give good results on free machining requirements. A concentration stronger than 1 part oil / 10 parts water (10%) is seldom necessary as performance is not significantly improved beyond this level, while detrimental effects such as foaming can be created.</p>\n<h2>GRINDING</h2>\n<p>When used as a grinding fluid, KoolKut EP II should not be used at a weaker concentration than 1 part oil / 50 parts water (2%). Weaker concentrations can significantly reduce the protection against corrosion. Conversely, stronger concentrations may result in clogging of grinding wheels and glazing of the work piece.</p>\n<h2>General Recommendations for use</h2>\n<table>\n<thead>\n<tr>\n<th><strong>Process</strong></th>\n<th><strong>Parts Water : Parts Oil</strong></th>\n<th></th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Machining</td>\n<td>Mild Steel and Brass</td>\n<td>20:1</td>\n</tr>\n<tr>\n<td>Medium Steels</td>\n<td>15:1</td>\n<td></td>\n</tr>\n<tr>\n<td>Aluminium</td>\n<td>25:1</td>\n<td></td>\n</tr>\n<tr>\n<td>Grinding</td>\n<td>50:1</td>\n<td></td>\n</tr>\n<tr>\n<td>Rolling (suggested as a starting point)</td>\n<td>10:1</td>\n<td></td>\n</tr>\n</tbody></table>"
 	},
 	{
-		"code": "08-136",
+		"id": "f45b456a-cfc3-461a-8cbe-3392a7f65326",
 		"name": "Koolkut S",
 		"slug": "koolkut-s",
 		"description": "<p><strong>Koolkut S</strong> is a synthetic biostable soluble cutting oil for use with metals containing a highly sophisticated system of extreme pressure additives, anti-foam, anti-rust and anti-bacterial agents which forms a stable milky white emulsion when added to agitated water.</p>\n<p>The EP additive is a chlorine based branched chain, near pure compound.</p>",
@@ -776,7 +776,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack, 1 litre pack</p>"
 	},
 	{
-		"code": "08-029",
+		"id": "581e4a06-f828-4a4b-aa39-88ab3014e321",
 		"name": "KwikKut 31W ISO 32",
 		"slug": "kwikkut-31w-iso-32",
 		"description": "<p><strong>KwikKut 31W</strong> is a moderately heavy, transparent, non-emulsifying EP cutting oil for use on ferrous metals.</p>",
@@ -784,7 +784,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "KWIKKUT-33-ISO-46",
+		"id": "2e5f7e2d-dde8-4c69-b02d-1c8f9c3b8b23",
 		"name": "KwikKut 33 ISO 46",
 		"slug": "kwikkut-33-iso-46",
 		"description": "<p><strong>KwikKut 33</strong> is a heavy (ISO 46), active, non-emulsifying, high additive EP cutting oil for use on ferrous metals, stainless and nickel/chrome steels.</p>",
@@ -792,7 +792,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "KWIKKUT-III-ISO-22",
+		"id": "6b5153a0-b86b-4669-a3e8-73179da9a4be",
 		"name": "KwikKut III ISO 22",
 		"slug": "kwikkut-iii-iso-22",
 		"description": "<p><strong>KwikKut III</strong> is a low viscosity (ISO 22), transparent, inactive type cutting oil recommended for high-speed machining of free cutting steels and all non-ferrous metals. It is an excellent dual-purpose cutting and lubricating oil for higher speed machining of free cutting steels, brass, aluminium, copper, etc. in multiple spindle automatics.</p>",
@@ -800,7 +800,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "08-035A",
+		"id": "1751ed0d-6fee-45ba-bc21-91517f368f2d",
 		"name": "LA GAS 40 CF",
 		"slug": "la-gas-40-cf",
 		"description": "<p><strong>Tru-Blu LA GAS 40 CF</strong> is a premium low ash (LA), high performance engine oil for stationary natural gas engines which due to the specially developed, high performance additives is able to provide a high level of resistance (even under extremely severe operating conditions) to oil oxidation and nitration as well as effectively preventing the formation of sludge, deposits and corrosion.</p>",
@@ -809,7 +809,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums</p>"
 	},
 	{
-		"code": "LA-GAS-CF-15W40",
+		"id": "7beb9778-a65c-4211-ab94-58ebe816afd4",
 		"name": "LA GAS CF 15w40",
 		"slug": "la-gas-cf-15w40",
 		"description": "<p><strong>Tru-Blu LA GAS CF 15w40</strong> is a premium low ash, high performance engine oil for stationary natural gas engines which due to the specially developed, high performance additives is able to provide a high level of resistance (even under extremely severe operating conditions) to oil oxidation and nitration as well as effectively preventing the formation of sludge, deposits and corrosion.</p>",
@@ -818,7 +818,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums</p>"
 	},
 	{
-		"code": "08-196",
+		"id": "8be5fd64-06f1-4d60-80c7-ef48e26c31ef",
 		"name": "Log End Sealer",
 		"slug": "log-end-sealer",
 		"description": "<p><strong>Log End Sealer</strong> is a white fluid emulsion of water and fatty materials designed to prevent “end checks” in cut or sawn timber.</p>\n<p><strong>Log End Sealer</strong> controls the loss of moisture from the ends of sawn timber to acceptable limits, thus preventing excessive “end checking” of timber, particularly while stacking at sawmills.</p>\n<p><strong>Log End Sealer</strong> was developed to be stable over a wide range of temperatures, particularly low ambient temperatures.</p>\n<p><strong>Log End Sealer</strong> should be applied at approximately four square metres per litre,\ni.e.: comparable to one heavy coat of paint.</p>\n<p><strong>Log End Sealer</strong> is stable in extended storage. Because the product is not waxed based, “splitting” is not experiences at low ambient temperatures.</p>",
@@ -826,7 +826,7 @@
 		"more": "<h2>Application Rate</h2>\n<p>1 litre to 4 sq. meters or similar to one “heavy coat of paint”.</p>"
 	},
 	{
-		"code": "08-550",
+		"id": "93f6fba1-922f-4019-9e63-5e81169048e8",
 		"name": "Mower Oil SAE 30",
 		"slug": "mower-oil-sae-30",
 		"description": "<p><strong>4 Stroke Mower Oil</strong> is a high performance and versatile engine oil primarily manufactured to meet the performance requirements of Briggs and Stratton motors, and others requiring an SAE 30 grade of oil.</p>",
@@ -834,7 +834,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "MOWER-OIL-SAE-30-SEMI-SYNTHETIC",
+		"id": "9053cf64-8a74-4f69-aaa0-84d7f2041d52",
 		"name": "Mower Oil SAE 30 Semi Synthetic",
 		"slug": "mower-oil-sae-30-semi-synthetic",
 		"description": "<p><strong>Semi Synthetic 4 Stroke Mower Oil</strong> is a high performance and versatile engine oil primarily manufactured to meet the performance requirements of Briggs and Stratton motors, and others requiring an SAE 30 grade of oil.</p>",
@@ -842,7 +842,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-570",
+		"id": "5ba0b12d-45b5-4b59-b4ca-f693d2543a7f",
 		"name": "Multisyn ATF",
 		"slug": "multisyn-atf",
 		"description": "<p><strong>ATF MULTISYN</strong> is a multi-vehicle automatic transmission fluid (ATF) that is suitable for use in a wide range of light duty and heavy duty transmissions in use around the world. The full synthetic formulation ensures exceptional oxidative stability, including full protection for transmission fluids operating under extended drain intervals. The balanced detergent/inhibitor/friction modifier combination bestows excellent cleanliness, optimum shifting characteristics and consistent shift feel between fluid changes.</p>",
@@ -850,7 +850,7 @@
 		"packaging": "<p>1000L cube, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-555",
+		"id": "ca8c362c-d953-49a5-b111-623d0a094735",
 		"name": "OB40 2 Stroke Semi Synthetic",
 		"slug": "ob40-2-stroke-semi-synthetic",
 		"description": "<p><strong>OB40 SS Stroker</strong> is a versatile ashless high performance semi synthetic Two Stroke engine oil developed for marine outboards. Designed to mix easily and completely with all types of petrol in both pre-mix and oil injection systems and once mixed will not separate.</p>\n<p><strong>OB40 SS Stroker</strong> provides outstanding detergency in outboard water-cooled two-cycle gasoline engines giving the lowest combustion deposits. Provides excellent rust protection during extended engine storage periods. Does not contribute to pre-ignition or spark plug fouling.</p>",
@@ -859,7 +859,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-049",
+		"id": "72c5394d-8910-4ce0-8ea6-4183d2a1f1e0",
 		"name": "OB40 4 Stroke 10W40",
 		"slug": "ob40-4-stroke-10w40",
 		"description": "<p><strong>OB40 4 Stroke 10W40</strong> The current trend among engine manufacturers is to achieve improved fuel consumption, lower exhaust emissions and higher specific horsepower; but also to have smaller sump capacity and extended oil change intervals.</p>\n<p>Engines run hotter due to reduced cooling capacity and increased use of accessories such as air-conditioning. Lubricants intended for these demanding conditions must continue to keep components clean, free from gum/varnish and be sludge free even at the end of their service.</p>\n<p><strong>OB40 4 Stroke 10W40</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness assisting engine management pollution control systems.</p>",
@@ -868,7 +868,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "OB40-STROKER",
+		"id": "18cbf1e6-a82d-490a-8e7e-5965971b4224",
 		"name": "OB40 Stroker",
 		"slug": "ob40-stroker",
 		"description": "<p><strong>OB40 Stroker</strong> is a versatile ashless high performance Two Stroke engine oil developed for marine outboards. Designed to mix easily and completely with all types of petrol in both pre-mix and oil injection systems and once mixed will not separate. Provides outstanding detergency in outboard water-cooled two-cycle gasoline engines. Provides excellent rust protection during extended engine storage periods. Does not contribute to preignition or spark plug fouling.</p>",
@@ -877,7 +877,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-069",
+		"id": "d6efef31-98ff-462c-859c-7424a5a3c209",
 		"name": "OB90 Marine Gear Oil 80W90",
 		"slug": "ob90-marine-gear-oil-80w90",
 		"description": "<p><strong>OB 80w 90 Marine Gear Oil</strong> is specially designed to protect and lubricate manual shift Marine Transmission systems.</p>\n<p><strong>OB 80w 90</strong> satisfied the requirements of major manufacturers specifying an extreme pressure oil.</p>",
@@ -886,7 +886,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "OIL-STABILISER-T-O-S",
+		"id": "e7d4ec98-9c58-455f-a0a3-2af54d0088e1",
 		"name": "Oil Stabiliser – T.O.S",
 		"slug": "oil-stabiliser-t-o-s",
 		"description": "<p><strong>TRU-BLU OIL STABILISER</strong> is a totally petroleum-based product that has a high viscosity index which improves the lubrication properties of conventional oils to reduce wear, power loss due to friction, heat generation and gum varnish build up.</p>",
@@ -895,7 +895,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack, 1 litre pack</p>"
 	},
 	{
-		"code": "08-078",
+		"id": "decddd73-c12d-4da9-a17a-825017ed12e5",
 		"name": "Oil Waterproofer",
 		"slug": "oil-waterproofer",
 		"description": "<p><strong>Oil Water Proofer</strong> is a totally petroleum-based product that has a high viscosity index which improves the lubrication properties of conventional oils, especially when contaminated by water, to reduce wear, power loss due to friction, heat generation and gum varnish build up and loss of oil via air breathers. ‘Make sure you get back to port’</p>",
@@ -905,7 +905,7 @@
 		"more": "<h2>Directions</h2>\n<p>Suitable for use in all Marine (commercial and leisure) ,Agricultural, Automotive, Heavy diesel, Trucking, Power Generation, Mining, &amp; Industrial, equipment running mineral or synthetics, including outboard legs, all petrol and diesel motors, gearboxes, twin disc trans, winches, hydraulics, etc.</p>\n<p>Directions – (% to use for new equipment – older/worn/stressed equipment)</p>\n<ul>\n<li>Outboard legs 35%-50%</li>\n<li>Gearboxes 25%- 50%</li>\n<li>Diesel Engines 20%-50%</li>\n<li>Petrol Engines 25%-50%</li>\n<li>Twin Discs Trans 10% to 50%</li>\n<li>Auto Transmissions 8%-20%</li>\n<li>Hydraulics –Hydrostatics &amp;power Steering 8% – 25%\\</li>\n<li>Winches 25% – 100%</li>\n<li>Compressors 10%- 50%</li>\n</ul>\n<p><strong>Note-</strong> ensure sump is not over filled and water is drained from upper cylinder area after water ingress and before using.</p>"
 	},
 	{
-		"code": "RX-GEAR-OIL-GL4-75W80",
+		"id": "51ffc15b-c96f-48bb-a8fd-aedd1d777596",
 		"name": "RX Gear Oil GL4 75W80",
 		"slug": "rx-gear-oil-gl4-75w80",
 		"description": "<p><strong>RX GEAR OIL 75W80</strong> , is a multi-purpose, sophisticated extreme pressure gear lubricant designed to meet the requirements of the API Service Classification GL4. It is fully inhibited against foaming, oxidation and corrosion, and contains extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -914,7 +914,7 @@
 		"packaging": "<p>1000 litre IBC, 205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-070",
+		"id": "21ddfdc8-3348-4d58-9c00-d431d4227921",
 		"name": "RX Gear Oil GL4 75W90",
 		"slug": "rx-gear-oil-gl4-75w90",
 		"description": "<p><strong>RX GEAR OIL 75W90</strong> is a heavy duty automotive multi-purpose, sophisticated extreme pressure gear lubricant designed to meet the requirements of the API Service Classification GL4. It is fully inhibited against foaming, oxidation and corrosion, and contains extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -923,7 +923,7 @@
 		"packaging": "<p>1000 litre IBC, 205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-072",
+		"id": "fab69139-5366-4651-a5ca-1104ecf84a91",
 		"name": "RX Gear Oil GL4 80W",
 		"slug": "rx-gear-oil-gl4-80w",
 		"description": "<p><strong>RX GEAR OIL 80W</strong> is an automotive gear lubricant formulated from high performance base oils and an advanced additive system. This product is formulated for commercial transmissions, axles, and final drives where protection against wear and scoring is required. It provides excellent performance where API GL-4 service is required.</p>\n<p>It is chemically and thermally stable at high temperature, good performance at low temperatures and excellent rust and corrosion control normally experienced with water contamination in wet conditions. It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, heavy duty non-synchronised manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -933,7 +933,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "RX-GEAR-OIL-GL5-75W90",
+		"id": "f1bf59aa-953a-46bf-bcb4-9a0dafabc6e4",
 		"name": "RX Gear Oil GL5 75W90",
 		"slug": "rx-gear-oil-gl5-75w90",
 		"description": "<p><strong>RX GEAR OIL 75W90</strong> is a heavy duty automotive multi-purpose, sophisticated extreme pressure gear lubricant designed to meet the requirements of the API Service Classification GL5 and Military Specification MIL-L-2105D. It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -942,7 +942,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-569",
+		"id": "5893ef3e-63bc-4a8c-aba4-e2568a047ff7",
 		"name": "RX Gear Oil GL5 80W140 Synthetic",
 		"slug": "rx-gear-oil-gl5-80w140-synthetic",
 		"description": "<p><strong>RX SYNTHETIC GEAR OIL 80W/140</strong> is a full synthetic base oil coupled with a robust additive system and an improved viscosity modifier to provide a high viscosity index, low pour-point, fully synthetic gear oil providing reduced friction, fuel savings, better low temperature start-up protection and longer life than most conventional gear oils.</p>\n<p>It is a proven heavy duty automotive multi-purpose, sophisticated extreme pressure gear lubricant and meets the requirements of the API Service Classification GL5 and Military Specification MIL-PRF-2105E.</p>\n<p>It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -951,7 +951,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "RX-GEAR-OIL-GL5-80W90",
+		"id": "c085c66f-5250-4743-b00a-54a4c2fa611e",
 		"name": "RX Gear Oil GL5 80W90",
 		"slug": "rx-gear-oil-gl5-80w90",
 		"description": "<p><strong>RX GEAR OIL 80W90</strong> is a heavy duty automotive multi-purpose, sophisticated extreme pressure gear lubricant designed to meet the requirements of the API Service Classification GL5 and Military Specification MIL-L-2105D. It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -960,7 +960,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-075",
+		"id": "70767e0e-aa24-4ba5-8074-37ae720c3404",
 		"name": "RX Gear Oil GL5 85W140",
 		"slug": "rx-gear-oil-gl5-85w140-transport",
 		"description": "<p><strong>RX GEAR OIL 85W140</strong> is a multi-purpose gear lubricant designed to meet the requirements of the API Service Classification GL5. It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, automotive transmissions operating under high speed/shock load, low speed/high torque or high speed/low torque conditions, automotive axle units subject to heavy duty operating conditions, or where such oils are required.</p>",
@@ -970,7 +970,7 @@
 		"packaging": "<p>1,000 litre, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "RX-GEAR-OIL-GL5-85W140",
+		"id": "0ab83c8b-ac9f-43da-9602-51abc0ab224a",
 		"name": "RX Gear Oil GL5 85W140",
 		"slug": "rx-gear-oil-gl5-85w140",
 		"description": "<p><strong>RX GEAR OIL 85W140</strong> is a heavy duty automotive multi-purpose, sophisticated extreme pressure gear lubricant designed to meet the requirements of the API Service Classification GL5 and Military Specification MIL-L-2105D. It is fully inhibited against foaming, oxidation and corrosion, and contains sulphur/phosphorous extreme pressure additives which ensure that the oil meets all the requirements of modern automotive differentials, manual transmissions and final drives to operate at high load-carrying capacity at sustained high speed under high torque loading conditions, where such gear oils are required.</p>",
@@ -979,7 +979,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "RX-LIMITED-SLIP-GL5-LS140",
+		"id": "3cab212d-0708-4bdd-a696-5e56e32d654a",
 		"name": "RX Limited Slip GL5 LS140",
 		"slug": "rx-limited-slip-gl5-ls140",
 		"description": "<p><strong>RX Limited Slip LS140</strong> is a high performance, EP automotive gear oil specifically designed for limited slip rear drive differentials, particularly those with the “cone clutch” design. This product has special friction modifiers to provide smooth, noise free operation and provide extended life for your differential.</p>",
@@ -987,7 +987,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "RX-LIMITED-SLIP-GL5-LS90",
+		"id": "5d4a2faf-e138-4e3c-adf2-c8e9d35afa2c",
 		"name": "RX Limited Slip GL5 LS90",
 		"slug": "rx-limited-slip-gl5-ls90",
 		"description": "<p><strong>RX Limited Slip LS90</strong> is a high performance, EP automotive gear oil specifically designed for limited slip rear drive differentials, particularly those with the “cone clutch” design. This product has special friction modifiers to provide smooth, noise free operation and provide extended life for your differential.</p>",
@@ -995,7 +995,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-076",
+		"id": "c549aab8-8836-416d-820f-9f5e011073f9",
 		"name": "RX Marine Gear Oil Full Synthetic 80W",
 		"slug": "rx-marine-gear-oil-full-synthetic-80w",
 		"description": "<p><strong>RX MARINE GEAR SYN 80W Marine Gear Oil</strong> is specially designed to protect and lubricate manual shift Marine Transmission systems. The full synthetic formulation gives exceptional life and cleanliness and peforms under the most challenging conditions.</p>\n<p><strong>RX MARINE GEAR SYN 80W</strong> satisfies the requirements of major manufacturers specifying an extreme pressure oil.</p>",
@@ -1004,7 +1004,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "08-117",
+		"id": "ef28ddad-5a85-4312-b67d-40a8d36e5727",
 		"name": "Red Vacuum Pump Oil ISO 68",
 		"slug": "red-vacuum-pump-oil-iso-68",
 		"description": "<p><strong>RED VACUUM PUMP OIL ISO 68</strong> is blended from high quality solvent refined paraffinic base stocks. As Vacuum Pump oil does not contain additives it eliminates the possibility of vapour pressure increases that can be caused by additive introduced volatility.</p>",
@@ -1012,7 +1012,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-186",
+		"id": "2a9fd538-a480-48c8-a11b-5e84c3798c08",
 		"name": "Rock Drill Oil ISO 100",
 		"slug": "rock-drill-oil-iso-100",
 		"description": "<p><strong>Tru-Blu Rock Drill Oil ISO 100</strong> provides excellent lubrication and rust and corrosion protection for percussion type pneumatic tools.</p>",
@@ -1022,7 +1022,7 @@
 		"more": "<h2>Suitable for use</h2>\n<p>ISO 6743-11 Types PAC and PBC</p>\n<p>Note: always refer to your OEM Manual to confirm the correct grade of oil for use in your application.</p>"
 	},
 	{
-		"code": "ROCK-DRILL-OIL-ISO-150",
+		"id": "1fc382e1-f900-4433-96e4-a0bb97e30a5e",
 		"name": "Rock Drill Oil ISO 150",
 		"slug": "rock-drill-oil-iso-150",
 		"description": "<p><strong>Tru-Blu Rock Drill Oil ISO 150</strong> is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out.</p>\n<p>It is a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -1031,7 +1031,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "ROCK-DRILL-OIL-ISO-320",
+		"id": "b1cc34c0-797c-47b2-9aa6-7fe9dbaf9602",
 		"name": "Rock Drill Oil ISO 320",
 		"slug": "rock-drill-oil-iso-320",
 		"description": "<p><strong>Tru-Blu Rock Drill Oil ISO 320</strong> is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out.</p>\n<p>It is a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -1040,7 +1040,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "ROCK-DRILL-OIL-ISO-320-WITH-MOLY",
+		"id": "a46a06b7-42d6-46da-8a93-22679b3895a3",
 		"name": "Rock Drill Oil ISO 320 with Moly",
 		"slug": "rock-drill-oil-iso-320-with-moly",
 		"description": "<p><strong>Tru-Blu Rock Drill Oil ISO 320</strong> with Molybdenum is specially formulated products for the lubrication of percussion-type air tools. They have excellent EP properties and rust protection, are non-corrosive to air tool parts and resist water wash-out.</p>\n<p>It is a blend of highly refined base oils and special additives which produce a superior lubricant for air powered equipment. The naturally high viscosity index provides optimum lubrication for both low start up temperatures and high operation temperatures.</p>",
@@ -1049,7 +1049,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "STROKER-TPE-15-SERIES",
+		"id": "156167c6-123b-4765-97a0-9cdec9956d38",
 		"name": "STROKER TPE 15 Series",
 		"slug": "stroker-tpe-15-series",
 		"description": "<p><strong>STROKER TPE Monograde</strong> oils are high performance oils with increased dispersancy for high BMEP main medium and high speed diesel engines that operate on distillate and MDO fuels. They are available in SAE 30,40 and 50 grades.</p>\n<p><strong>STROKER TPE</strong> 15 Series contain a unique balance of detergent and dispersant properties that provide an increased resistance to cylinder liner lacquer formation in severe service applications as well as also resisting sludge and deposit formation.</p>\n<p>Using the <strong>STROKER TPE</strong> 15 Series avoids the high oil consumption usually associated with cylinder liner lacquering, improves overall engine cleanliness and can increase the time between engine overhauls. Their superior load carrying properties minimise piston ring and liner wear, which also make them suitable for marine gearing applications.</p>",
@@ -1058,7 +1058,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "STROKER-TPE-30-SERIES",
+		"id": "d3523a7a-f381-4723-b4a1-9e28ea13933b",
 		"name": "STROKER TPE 30 Series",
 		"slug": "stroker-tpe-30-series",
 		"description": "<p><strong>STROKER TPE Monograde</strong> oils are high performance oils with increased dispersancy for modern medium speed diesel engines that operate on residual fuels. They are available in SAE 30, and 40 grades.</p>\n<p><strong>STROKER TPE</strong> Series contain a unique balance of detergent and dispersant properties that provide an increased resistance to cylinder liner lacquer formation in severe service applications as well as also resisting sludge and deposit formation.</p>\n<p>Using the <strong>STROKER TPE</strong> Series avoids the high oil consumption usually associated with cylinder liner lacquering, improves overall engine cleanliness and can increase the time between engine overhauls. Their superior load carrying properties minimise piston ring and liner wear, which also make them suitable for marine gearing applications.</p>",
@@ -1068,7 +1068,7 @@
 		"more": "<h2>Additional Information</h2>\n<p>Because of the sump volumes involved in these engines, oil is commonly filtered to remove contaminants with continuous centrifugal cleaning equipment.</p>\n<p>Stroker TPE 30 Series oil doesn’t contain ashless additives so that contaminants can be removed by centrifuge.</p>\n<p>The most important factor to keep in mind – is the oil fit for continued use? You should maintain the TBN not less than 5 times the percentage of sulphur level of the fuel being used. Please follow the engine manufacturer’s recommendations.</p>\n<p>Oil monitoring samples should be taken no longer than 750 hours of use. Sample kits and testing are available from TRU-BLU Oil Australia Pty Ltd.</p>"
 	},
 	{
-		"code": "STROKER-TPE-4012F",
+		"id": "23dbc34e-eb98-4f13-8228-d54d9d5be2d9",
 		"name": "STROKER TPE 4012F",
 		"slug": "stroker-tpe-4012f",
 		"description": "<p><strong>STROKER TPE 4012F Monograde oils</strong> are high performance oils with increased dispersancy for main propulsion and auxiliary medium speed diesel engines that operate on distillate and MDO fuels. They are available in SAE 40 grade.</p>\n<p><strong>STROKER TPE 4012F</strong> contains a unique balance of detergent and dispersant properties that provide an increased resistance to cylinder liner lacquer formation in severe service applications as well as also resisting sludge and deposit formation.</p>\n<p>Using the <strong>STROKER TPE 4012F</strong> avoids the high oil consumption usually associated with cylinder liner lacquering, improves overall engine cleanliness and can increase the time between engine overhauls. Their superior load carrying properties minimise piston ring and liner wear, which also make them suitable for marine gearing applications.</p>",
@@ -1077,7 +1077,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "STROKER-TPE-4030F",
+		"id": "4c8963f4-a8de-48e0-b67b-92b7a796f6ca",
 		"name": "STROKER TPE 4030F",
 		"slug": "stroker-tpe-4030f",
 		"description": "<p><strong>STROKER TPE 4030F Monograde oil</strong> is a high performance oil with increased dispersancy for modern medium speed diesel engines that operate on residual fuels.\nSTROKER TPE 4030F contain a unique balance of detergent and dispersant properties that provide an increased resistance to cylinder liner lacquer formation in severe service applications as well as also resisting sludge and deposit formation.\nUsing the STROKER TPE 4030F avoids the high oil consumption usually associated with cylinder liner lacquering, improves overall engine cleanliness and can increase the time between engine overhauls. Their superior load carrying properties minimise piston ring and liner wear, which also make them suitable for marine gearing applications.</p>",
@@ -1086,7 +1086,7 @@
 		"packaging": "<p>1,000 litre IBC, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "SN.530.C3.SYN-2",
+		"id": "8fa7c652-4520-4e59-b088-ea4973bbc905",
 		"name": "SX MAX C3 SN 5W/30 Synthetic Engine Oil",
 		"slug": "sx-max-c3-sn-5w-30-synthetic-engine-oil",
 		"description": "<p><strong>SX MAX C3 SN 5W/30 SYNTHETIC ENGINE OIL</strong> is fully synthetic stay-in-grade oil intended for use as a catalyst-compatible lubricant in vehicles with Diesel Particulate Filters (DPF) and Three Way Catalysts (TWC), particularly high performance car and light van diesel and gasoline engines; with a minimum high temperature high shear viscosity of 3.5 mPa.s. Use of this product will increase the DPF and TWC life.</p>\n<p><strong>SX MAX C3 SN 5W/30 SYNTHETIC ENGINE OIL</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness, assisting engine management and pollution control systems. It meets both European and American specifications for lubrication of high performance engines.</p>",
@@ -1094,7 +1094,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "SN.530.C3.SYN",
+		"id": "f682d12c-4d51-4003-8335-1a178777c798",
 		"name": "SX MAX C3 SN/CF 5W30 Synthetic",
 		"slug": "sx-max-c3-sn-cf-5w30-synthetic",
 		"description": "<p><strong>SX MAX C3 SN/CF 5W30 SYNTHETIC</strong> is a full synthetic stay-in-grade oil intended for use as a catalyst-compatible lubricant in vehicles with Diesel Particulate Filters (DPF) and Three Way Catalysts (TWC), particularly high performance car and light van diesel and gasoline engines; with a minimum high temperature high shear viscosity of 3.5 mPa.s. Use of this product will increase the DPF and TWC life.</p>\n<p><strong>SX MAX C3 SN/CF 5W30 SYNTHETIC</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness, assisting engine management and pollution control systems. It meets both European and American specifications for lubrication of high performance engines.</p>",
@@ -1102,7 +1102,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-042C",
+		"id": "bbff1fbc-ee6d-4256-9a48-d284295f7416",
 		"name": "SX MAX SL/CF Series",
 		"slug": "sx-max-sl-cf-series",
 		"description": "<p>The current trend among engine manufacturers is to achieve improved fuel consumption, lower exhaust emissions and higher specific horsepower; but also to have smaller sump capacity and extended oil change intervals.</p>\n<p>Engines run hotter due to reduced cooling capacity and increased use of accessories such as air-conditioning. Lubricants intended for these demanding conditions must continue to keep components clean, free from gum/varnish and be sludge free even at the end of their service.</p>\n<p>SX MAX SL/CF Series conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness assisting engine management pollution control systems.</p>",
@@ -1111,7 +1111,7 @@
 		"packaging": "<p>1,000 litre, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "SX-MAX-SM-CF-SERIES",
+		"id": "35cf69e3-9955-42dd-9d46-436d4fc73e34",
 		"name": "SX MAX SM/CF Series",
 		"slug": "sx-max-sm-cf-series",
 		"description": "<p>The current trend among engine manufacturers is to achieve improved fuel economy, lower exhaust emissions and higher specific horsepower; but also to have a smaller sump capacity and extended oil change intervals.</p>\n<p>Engines run hotter due to reduced cooling capacity and increased use of accessories such as air-conditioning. Lubricants intended for these demanding conditions must continue to keep components clean, free from gum/varnish and be sludge free even at the end of their service life.</p>\n<p><strong>SX MAX SM/CF Series</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness, assisting engine management pollution control systems.</p>\n<p><strong>Recommended for pre-2010 engines.</strong></p>",
@@ -1120,7 +1120,7 @@
 		"packaging": "<p>1,000 litre, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "SN.020.SYN",
+		"id": "d9ef9028-b24f-48ee-aec4-4bd0f727b3c0",
 		"name": "SX MAX SN/CF 0W20 SYNTHETIC",
 		"slug": "sx-max-sn-cf-0w20-synthetic",
 		"description": "<p><strong>SX MAX SN/CF 0W20 SYNTHETIC</strong> uses the latest cleaning technology to keep your engine clean and running as efficiently as possible.</p>\n<p>The benefits and features of <strong>TRU-BLU SX Max SN/CF 0W20</strong> is enhanced fuel economy and emissions reductions that meet the ILSAC GF-5 fuel economy standards. Engine life is increased due to the advanced cleaning properties within the product which leads to reduced engine wear and deposits as well as very good sludge protection all of this leads to better protection and improved performance for your engine.</p>\n<p>This is a product designed to give easier engine start up in very cold climates, allowing the oil to flow faster therefore allowing the engine to reach peak operating temperature quicker.</p>\n<p><strong>SX MAX SN/CF 0W20 SYNTHETIC</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness, assisting engine management and pollution control systems. It meets both European and American specifications for lubrication for your engine.</p>",
@@ -1129,7 +1129,7 @@
 		"packaging": "<p>1,000 litre, 205 litre drums, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "08-552",
+		"id": "66dbd23d-d2e9-44d2-84a7-b46b47adb44a",
 		"name": "SX MAX SN/CF 0W40 Synthetic",
 		"slug": "sx-max-sn-cf-0w40-synthetic",
 		"description": "<p><strong>SX MAX SN/CF 0W40 SYNTHETIC</strong> uses the latest cleaning technology to keep your high performance engine clean and running as efficiently as possible.</p>\n<p>The benefits and features of TRU-BLU SX Max SN/CF 0W40. Engine life is increased due to the advanced cleaning properties within the product which leads to reduced engine wear and engine deposits as well as very good sludge protection all of this leads to better protection and improved performance for your engine.</p>\n<p>This is a product designed to give easier engine start up in very cold climates, allowing the oil to flow faster therefore allowing the engine to reach peak operating temperature quicker.</p>\n<p><strong>SX MAX SN/CF 0W40 SYNTHETIC</strong> conforms to the high standards required to achieve long engine life and less maintenance without sacrificing fuel consumption. It maintains excellent engine cleanliness, assisting engine management and pollution control systems. It meets both European and American specifications for lubrication for your high performance engine.</p>",
@@ -1138,7 +1138,7 @@
 		"packaging": "<p>1,000 litre, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "SX-MAX-SN-CF-10W30",
+		"id": "0d903d27-b042-46ac-b1e7-d472efcc49bd",
 		"name": "SX MAX SN/CF 10W30",
 		"slug": "sx-max-sn-cf-10w30",
 		"description": "<p><strong>SX MAX SN/CF 10W30</strong> conforms to the high standards required to achieve long engine life, excellent engine cleanliness and protection for engine management and pollution control systems.</p>\n<p>The API SN engine oil category was introduced in October 2010 for the latest gasoline engine equipped vehicles and is also suitable for older vehicles. SX MAX SN/CF Series is designed to provide improved high temperature deposit protection for pistons, more stringent sludge control and seal compatibility. It is formulated with components that meet the latest stringent requirements for emission control system compatibility.</p>\n<p>The current trend among engine manufacturers is to achieve fuel consumption, lower exhaust emissions and higher specific horsepower, but also to have smaller sump capacity and extended oil change intervals.</p>",
@@ -1147,13 +1147,13 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-564-2",
+		"id": "34a3ff6f-690a-44b0-80b6-1a952effe9af",
 		"name": "SX MAX SN/CF 10W40",
 		"slug": "sx-max-sn-cf-10w40",
 		"description": "<p><strong>SX MAX SN/CF 10W40</strong> conforms to the high standards required to achieve long engine life, excellent engine cleanliness and protection for engine management and pollution control systems.</p>\n<p><strong>The API SN</strong> engine oil category was introduced in October 2010 for the latest gasoline engine equipped vehicles and is also suitable for older vehicles. SX MAX SN 10W40 is designed to provide improved high temperature deposit protection for pistons, more stringent sludge control and seal compatibility. It is formulated with components that meet the latest stringent requirements for emission control system compatibility.</p>\n<p><strong>SX MAX SN/CF</strong> is also available in fuel economy viscosity grades that meet the requirements of ILSAC GF-5 and API Resource Conserving categories. The full synthetic version of SX MAX SN is suitable for use where GM Dexos® 1 oils are specified.</p>"
 	},
 	{
-		"code": "08-630",
+		"id": "37fa9652-b2d4-45e0-bba9-1143400b4585",
 		"name": "SX MAX SN/CF 10W40 Semi-Synthetic",
 		"slug": "sx-max-sn-cf-10w40-semi-synthetic",
 		"description": "<p><strong>SX MAX SN/CF 10w/40 Semi Syn</strong> conforms to the high standards required to achieve long engine life, excellent engine cleanliness and protection for engine management and pollution control systems. The Semi Synthetic base oil used further resists oxidation extending oil change intervals and component life.</p>\n<p>The API SN engine oil category was introduced in October 2010 for the latest gasoline engine equipped vehicles and is also suitable for older vehicles.</p>\n<p><strong>SX MAX SN/CF 10w40 Semi Syn</strong> is designed to provide improved high temperature deposit protection for pistons, more stringent sludge control and seal compatibility. It is formulated with components that meet the latest stringent requirements for emission control system compatibility.</p>\n<p>The current trend among engine manufacturers is to achieve improved fuel consumption, lower exhaust emissions and higher specific horsepower; but also to have smaller sump capacity and extended oil change intervals.</p>\n<p><strong>SX MAX SN/CF 10w/40 Semi Syn</strong> is specifically formulated to achieve that and the requirements of ACEA A3/B4.</p>",
@@ -1162,7 +1162,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-564-3",
+		"id": "2577042d-64eb-4584-bfd3-c1687cff2a51",
 		"name": "SX MAX SN/CF 15W40",
 		"slug": "sx-max-sn-cf-15w40",
 		"description": "<p><strong>SX MAX SN/CF 15w/40</strong> conforms to the high standards required to achieve long engine life, excellent engine cleanliness and protection for engine management and pollution control systems.</p>\n<p>The API SN engine oil category was introduced in October 2010 for the latest gasoline engine equipped vehicles and is also suitable for older vehicles.</p>\n<p><strong>SX MAX SN/CF 15w40</strong> is designed to provide improved high temperature deposit protection for pistons, more stringent sludge control and seal compatibility. It is formulated with components that meet the latest stringent requirements for emission control system compatibility.</p>\n<p>The current trend among engine manufacturers is to achieve improved fuel consumption, lower exhaust emissions and higher specific horsepower; but also to have smaller sump capacity and extended oil change intervals.</p>\n<p><strong>SX MAX SN/CF 15w/40</strong> is specifically formulated to achieve that and the requirements of ACEA A3/B4.</p>",
@@ -1171,7 +1171,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack.</p>"
 	},
 	{
-		"code": "08-565",
+		"id": "bc4e24df-5231-4cbe-a6bb-914acc08422d",
 		"name": "SX MAX SN/CF 5W40 SYNTHETIC",
 		"slug": "sx-max-sn-cf-5w40-synthetic",
 		"description": "<p><strong>SX MAX SN/CF 5W40 Full Synthetic Oil</strong> is based on a balanced additive/base oil system using advanced technology to conform to the high standards required to achieve long engine life and less maintenance.</p>\n<p><strong>SX MAX SN/CF 5W40 Full Synthetic Oil</strong> delivers maximum amount of engine protection under all Australian driving conditions. From prolonged use in hot or cold climates, to severe stop and go driving conditions, to highway driving where engine speeds and temperatures, SX MAX SN/CF 5W40 Full Synthetic Oil is recommended as it provides protection against engine wear, sludge formation and deposit build up.</p>",
@@ -1180,7 +1180,7 @@
 		"packaging": "<p>1,000 litres, 205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-564",
+		"id": "b0b676fe-daa7-4958-a83d-7dbc8ebd5110",
 		"name": "SX MAX SN/CF Series",
 		"slug": "sx-max-sn-cf-series",
 		"description": "<p><strong>SX MAX SN/CF Series</strong> conforms to the high standards required to achieve long engine life, excellent engine cleanliness and protection for engine management and pollution control systems.</p>\n<p>The API SN engine oil category was introduced in October 2010 for the latest gasoline engine equipped vehicles and is also suitable for older vehicles. <strong>SX MAX SN/CF Series</strong> is designed to provide improved high temperature deposit protection for pistons, more stringent sludge control and seal compatibility. It is formulated with components that meet the latest stringent requirements for emission control system compatibility.</p>\n<p>The current trend among engine manufacturers is to achieve improved fuel consumption, lower exhaust emissions and higher specific horsepower; but also to have smaller sump capacity and extended oil change intervals.</p>",
@@ -1189,7 +1189,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "SEMI-FLUID-GREASE",
+		"id": "ff22056b-9656-4a3e-abc6-9cf488d888ad",
 		"name": "Semi Fluid Grease",
 		"slug": "semi-fluid-grease",
 		"description": "<p><strong>SEMI FLUID GREASE</strong> is a Premium High Performance Multipurpose Grease based on a blend of high viscosity index Group II mineral oils and a lithium Complex soap thickener which contains extremepressure and other proven proprietary additives to enhance their performance in a broad range of applications.</p>\n<p><strong>SEMI FLUID GREASE</strong> is formulated for general grease lubrication of rolling element and plain bearings as well as horizontal gears sets, chassis parts, gears and couplings, hinges and sliding surfaces such as those found throughout most Industrial, Agricultural and Transport Industries.</p>\n<p><strong>SEMI FLUID GREASE</strong> tends to adhere to gears (especially horizontal gear sets) rather than being flung away from them leaving inadequate lubrication and resultant wear.</p>",
@@ -1199,7 +1199,7 @@
 		"more": "<h2>Health, Safety &amp; Environmental</h2>\n<p>This product is classified as non-hazardous. No special precautions are required if employed and handled in accordance with normal practice for this type of product. Good personal hygiene is recommended when handling this product. After any spills or personal contact, the skin area should be washed with soap and water. Clothing should be laundered. Additional health, safety and environmental information are available in the MSDS which can be obtained by contacting Tru-Blu Oil Australia Pty. Ltd.</p>"
 	},
 	{
-		"code": "STEAM-CYLINDER-OIL",
+		"id": "315c2c1b-e199-4e17-a8e1-306153a27ccd",
 		"name": "Steam Cylinder Oil",
 		"slug": "steam-cylinder-oil",
 		"description": "<p>Steam Cylinder Oils are refined bright stock mineral oils compounded with fatty oil to give preferential metal wetting in the presence of condensed steam, being oils that readily separate from condensate.</p>",
@@ -1207,7 +1207,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "STROKER-MARINE-STERN-TUBE-OIL",
+		"id": "1253f0c9-4488-48b7-bc5f-ec9026399598",
 		"name": "Stroker Marine Stern Tube Oil",
 		"slug": "stroker-marine-stern-tube-oil",
 		"description": "<p><strong>Stroker Marine Stern Tube Oil</strong> is designed specifically for stern tubes with both circulatory &amp; non-circulatory oil-filled lubrication systems and is particularly recommended where oil must be prevented from leaking past damaged or worn aft seals.</p>\n<p>The vast majority of ships today are fitted with oil lubricated stern tubes. The stern tube bearings and the tail shaft are required to operate reliably, often in extreme conditions due to vibration, water ingress, flexing of the vessel’s structure, movement of the vessel in heavy seas and with variations of speed and temperature.</p>\n<p>Stroker Marine Stern Tube Oil is specifically designed as a stern tube lubricant where face or labyrinth seals and rubber lift type seals are employed.</p>",
@@ -1216,7 +1216,7 @@
 		"packaging": "<p>1000 litre IBC, 205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "SL.550.SYN",
+		"id": "dee7b99c-7d3b-4166-afc0-3cb868b6efc9",
 		"name": "Synthetic Hydro Fluid 5W50",
 		"slug": "synthetic-hydro-fluid-5w50",
 		"description": "<p><strong>Tru-Blu Synthetic Hydro Fluid 5W50</strong> is a high performance synthetic lubricant oil primarily manufactured to meet the performance requirements of Hydrostatic Drive Commercial Mowers requiring an SAE 5W50 grade of oil.</p>",
@@ -1224,7 +1224,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "T-O-4-TRANS-SHIFT-CAT-FULL-SYNTHETIC-SERIES",
+		"id": "69633b09-df18-4d16-a5d9-8c829e686316",
 		"name": "T.O.4 Trans Shift (CAT) Full Synthetic Series",
 		"slug": "t-o-4-trans-shift-cat-full-synthetic-series",
 		"description": "<p><strong>T.O.4 Trans Shift (CAT) Series</strong> of fluids are designed primarily for axels &amp; final drives,\nPowershift transmissions, Powershift gear boxes, clutches and hydraulic systems in off highway equipment manufactured by Caterpillar, Case, Clark, Komatsu, Massey Ferguson and others, used in earth moving, mining, logging, road transport and agricultural applications.</p>\n<p><strong>T.O.4 Trans Shift Full Synthetic Fluids</strong> are high performance, non-friction modified, and heavy-duty transmission fluids.</p>",
@@ -1233,7 +1233,7 @@
 		"packaging": "<p>205 litre drum, 20 litre, 5 litre pack</p>"
 	},
 	{
-		"code": "T-O-4-TRANS-SHIFT-10-30-50-60",
+		"id": "61eba018-621b-465c-86ab-e249b85b6155",
 		"name": "T.O.4 Trans Shift 10, 30, 50, 60",
 		"slug": "t-o-4-trans-shift-10-30-50-60",
 		"description": "<p><strong>CAT Trans Shift Series</strong> of fluids are designed primarily for Powershift transmissions, drive chains, clutches, hydraulic systems and final drive axels in off highway equipment manufactured by Caterpillar, Case, Clark, Komatsu, Massey Ferguson and others. They are intended for use in earthmoving, mining, logging, road transport and agricultural applications.</p>\n<p><strong>TO-4 Trans Shift Fluids</strong> are high performance, non-friction modified and heavy-duty transmission fluids.</p>",
@@ -1242,7 +1242,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "AG10WTO4.T",
+		"id": "a9afb6b5-3a27-4219-9f4b-9369f97a3bee",
 		"name": "T.O.4 Trans Shift Plus 10 30 50 60",
 		"slug": "t-o-4-trans-shift-plus-10-30-50-60",
 		"description": "<p><strong>Trans Shift Plus Series</strong> of fluids are designed primarily for Powershift transmissions, drive chains, clutches, hydraulic systems and final drive axels in off highway equipment manufactured by Caterpillar, Case, Clark, Komatsu, Massey Ferguson and others. They are intended for use in earthmoving, mining, logging, road transport and agricultural applications.</p>\n<p><strong>Trans Shift Plus Fluids</strong> are high performance, non-friction modified and heavy-duty transmission fluids.</p>",
@@ -1252,7 +1252,7 @@
 		"packaging": "<p>Bulk, 1,000 Cube, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-142",
+		"id": "83da30a3-0305-429f-9946-a3c29e095799",
 		"name": "TRU-BLU Degreaser",
 		"slug": "tru-blu-degreaser",
 		"description": "<p><strong>TRU-BLU Degreaser</strong> is a high quality soluble product which emulsifies quickly for removal with water.</p>\n<p>Appearance is a clear colourless liquid free from suspended matter, water white</p>",
@@ -1260,7 +1260,7 @@
 		"packaging": "<p>205L, 20L</p>"
 	},
 	{
-		"code": "08-628",
+		"id": "3a3e1a79-de82-4459-b72c-2aed150df584",
 		"name": "TS40 FB Semi-Synthetic 2 Stroke",
 		"slug": "ts40-fb-semi-synthetic-2-stroke",
 		"description": "<p><strong>Semi-Synthetic TS40 Stroker 2 Stroke Oil</strong> is premium performance “low smoke” two stroke oil formulated with a special low ash additive system. It is pre-diluted with a high flash point solvent to facilitate mixing with petrol at all temperatures.</p>\n<p>Designed for engines requiring JASO FB / ISO LEGB performance lubricants, including high output machines operating in severe service.</p>",
@@ -1268,7 +1268,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre bottle</p>"
 	},
 	{
-		"code": "08-732",
+		"id": "28e394a3-ed15-45a8-a9dc-50efe62e694b",
 		"name": "TS40 FC Semi-Synthetic 2 Stroke",
 		"slug": "ts40-fc-semi-synthetic-2-stroke",
 		"description": "<p><strong>TS40 Stroker 2 stroke JASO FC Semi-Synthetic oil</strong> is premium performance “low smoke”, “genuine Low Ash” two stroke oil, formulated with a special low ash additive system. It is pre diluted with a high flash point solvent to facilitate mixing with petrol at all temperatures.</p>\n<p>Designed for engines requiring JASO FC / ISO LEGC performance lubricants, including high output machines operating in severe service.</p>",
@@ -1276,7 +1276,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre bottle</p>"
 	},
 	{
-		"code": "TS40-FD-PROSYN-2-STROKE",
+		"id": "f0571952-9bce-4f1d-85f5-d704af947423",
 		"name": "TS40 FD ProSYN 2 Stroke",
 		"slug": "ts40-fd-prosyn-2-stroke",
 		"description": "<p><strong>Tru-Blu TS40 FD ProSyn 2 STROKE Engine oil</strong> is an <strong>EXTREME performance</strong> “low smoke” <strong>Full synthetic</strong> two stroke oil formulated with a special high performance, low ash anti wear additive system. It is pre diluted with a high flash point solvent to facilitate mixing with petrol at all temperatures.</p>\n<p><strong>Tru-Blu TS40 FD ProSyn 2 STROKE Engine oil</strong> Designed for Professionally used engines requiring BETTER THAN Jaso FD and ISO-L- EGD oils passing the proposed but not finalised ISO-L-EGE performance levels with improved detergency and high temperature performance to exceed European and Japanese OEM requirements.</p>",
@@ -1284,7 +1284,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre bottle</p>"
 	},
 	{
-		"code": "08-157",
+		"id": "61a0d25b-8335-42a2-96e9-0c2e31ce0caa",
 		"name": "TS40 FD Semi-Synthetic 2 Stroke",
 		"slug": "ts40-fd-semi-synthetic-2-stroke",
 		"description": "<p><strong>TS40 FD Semi-Synthetic 2 Stroke Engine Oil</strong> is premium performance “low smoke” two stroke oil formulated with a special low ash additive system. It is pre diluted with a high flash point solvent to facilitate mixing with petrol at all temperatures.</p>\n<p>Designed for engines requiring JASO FD / ISO-L-EGD performance lubricants, with improved detergency and high temperature performance to meet European OEM requirements</p>",
@@ -1292,7 +1292,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre bottle</p>"
 	},
 	{
-		"code": "08-731",
+		"id": "8c21059e-083d-4880-b38b-56b8835f0a7a",
 		"name": "TS40 FD Synthetic 2 Stroke",
 		"slug": "ts40-fd-synthetic-2-stroke",
 		"description": "<p><strong>Tru-Blu TS40 FD Syn 2 STROKE Engine Oil</strong> is a high performance “low smoke” Full synthetic two stroke oil formulated with a special high performance, low ash anti wear additive system. It is pre diluted with a high flash point solvent to facilitate mixing with petrol at all temperatures.</p>\n<p>Tru-Blu TS40 FD Syn 2 STROKE Engine oil designed for high performance 2 stroke engines requiring at least Jaso FD and ISO-L- EGD performance level oils with improved detergency and high temperature performance to exceed European and Japanese OEM requirements.</p>",
@@ -1300,7 +1300,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre bottle</p>"
 	},
 	{
-		"code": "T100.T",
+		"id": "a5a2d7dc-2c30-4d43-a053-e36c3b26ff7c",
 		"name": "TURCOM 100 ULTRA Air Compressor Oil",
 		"slug": "turcom-100-ultra-air-compressor-oil",
 		"description": "<p><strong>TURCOM 100 ULTRA AIR COMPRESSOR OIL</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated. It has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1309,7 +1309,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-122",
+		"id": "9ed4030d-7da3-4ffc-8e5c-ba5909e46851",
 		"name": "Tab 68 to 220",
 		"slug": "tab-68-to-220",
 		"description": "<p><strong>TAB Oils</strong> are high quality mineral oils specially compounded to eliminate “stick slip” or, as it is often called, “jumpy table”. Providing excellent lubricity and EP properties, they are non-corrosive and have outstanding metal wetting and adhesive characteristics.</p>",
@@ -1318,7 +1318,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "THERMINOL-55",
+		"id": "844b28c9-199f-46b5-b5ee-c408ff0abb24",
 		"name": "Therminol 55",
 		"slug": "therminol-55",
 		"description": "<p>Tru-Blu Oil supplies the Therminol ® range of synthetic heat transfer fluids manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. All Therminol products provide superior benefits of economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, Therminol heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>Therminol 55 is a synthetic heat transfer fluid used in moderate temperature applications. Therminol 55 is designed for use in non-pressurised low pressure, indirect heating systems. It delivers efficient, dependable, uniform process heat with no need for high pressures. Even when operating continuously at the recommended maximum temperature of 290c you will get years of reliable cost effective service.</p>\n<p>Therminol 55 is specifically engineered to resist solids formation and system fouling. It resists the effects of oxidation 10 times better than mineral oils. For systems without nitrogen inerting, the performance advantages are significant.</p>\n<p>Therminol 55 offers excellent low temperature pumpability at -28c compared to some mineral oils that will not pump at temperatures below -7c. By using Therminol 55 your heat transfer fluid system can start up quickly and easily.</p>",
@@ -1326,7 +1326,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "THERMINOL-59",
+		"id": "2e5709ef-a845-4c66-958a-500652481194",
 		"name": "Therminol 59",
 		"slug": "therminol-59",
 		"description": "<p>Tru-Blu Oil supplies the Therminol ® range of synthetic heat transfer fluids manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. All Therminol products provide superior benefits of economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, Therminol heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>Therminol 59 is a synthetic heat transfer fluid with excellent low temperature pumping characteristics and thermal stability. Even when operating continuously at the recommended maximum temperature of 315c you will get years of reliable cost effective service. Long life means fewer fluid change outs and that means lower operating costs.</p>\n<p>Therminol 59 is specifically engineered for applications that require a combination of heating and cooling.</p>\n<p>Therminol 59 offers excellent low temperature pumpability at -49c compared to some mineral oils that will not pump at temperatures below -7c. By using Therminol 59 your heat transfer fluid system can start up quickly and easily.</p>",
@@ -1334,20 +1334,20 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "08-197",
+		"id": "a7654c38-b603-458b-b462-e41450e0f074",
 		"name": "Therminol 66",
 		"slug": "therminol-66",
 		"description": "<p>Tru-Blu Oil supplies the Therminol ® range of synthetic heat transfer fluids manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. All Therminol products provide superior benefits of economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, Therminol heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>Therminol 66 sets the performance standard for high temperature liquid phase fluids. Users can expect many years if reliable, trouble free operation, even when operating continuously at the recommended maximum temperature of 345c</p>\n<p>Therminol 66 is used in a wide variety of industries such as:</p>\n<ul>\n<li>Oil and Gas Processing</li>\n<li>Refining</li>\n<li>Gas to Liquid</li>\n<li>Plastics and Polymer Manufacturing</li>\n<li>Synthetic Fibre Manufacturing</li>\n<li>Plastic Moulding</li>\n<li>Chemical Manufacturing</li>\n<li>Concentrated Solar Power</li>\n<li>Organic Rankine Cycle</li>\n<li>Biofuel Manufacturing</li>\n<li>Desalination</li>\n<li>Food and Beverage Processing</li>\n</ul>\n<p>Therminol 66 is specifically engineered to resist solids formation and system fouling.</p>",
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "THERMINOL-RANGE",
+		"id": "3e42bea6-402c-4890-a14c-23b2cfee84d9",
 		"name": "Therminol Range",
 		"slug": "therminol-range",
 		"description": "<h3>Therminol</h3>\n<p><strong>Therminol 55</strong> is a synthetic heat transfer fluid used in moderate temperature applications. Therminol 55 fluid is designed for use in non-pressurized /low-pressure, indirect heating systems. It delivers efficient, dependable, uniform process heat with no need for high pressures.</p>\n<p><strong>Therminol 59</strong> is a synthetic heat transfer fluid with excellent low temperature pumping characteristics and thermal stability.</p>\n<p><strong>Therminol 66</strong> is the world’s most popular high temperature, liquid phase heat transfer fluid. Therminol 66 is pumpable at low temperatures, and offers high temperature thermal stability.</p>\n<p><strong>Therminol VP-1</strong> heat transfer fluid is an ultra-high temperature synthetic heat transfer fluid designed to meet the demanding requirements of vapor phase systems or liquid phase systems.</p>\n<p><strong>Therminol XP</strong> heat transfer fluid is an extremely pure white mineral oil which provides reliable heat transfer.</p>\n<p>Tru-Blu Oil supplies the THERMINOL®* range of synthetic heat transfer fluids, manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. Available in various types and operating temperature ranges, all provide superior benefits – economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, these heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>To help you choose the right Therminol product for your application please contact our technical sales staff.</p>"
 	},
 	{
-		"code": "THERMINOL-VP-1",
+		"id": "08ad74e8-27dd-4ace-995b-1226166dd98f",
 		"name": "Therminol VP-1",
 		"slug": "therminol-vp-1",
 		"description": "<p>Tru-Blu Oil supplies the Therminol ® range of synthetic heat transfer fluids manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. All Therminol products provide superior benefits of economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, Therminol heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>Therminol VP-1 heat transfer fluid is an ultra-high temperature synthetic heat transfer fluid designed to meet the demanding requirements of vapour phase systems or liquid phase systems. Therminol VP-1 has the highest thermal stability of all organic heat transfer fluids.</p>\n<p>Therminol VP-1 is a eutectic mixture of diphenyl oxide (DPO) and biphenyl. It can be used as a liquid heat transfer fluid or as a boiling-condensing heat transfer medium up to its maximum use temperature. It is miscible and interchangeable for top-up or design purposes with other similarly constituted diphenyl-oxide (DPO) biphenyl fluids. Due to its ability to operate as a vapour phase heat transfer fluid, Therminol VP-1 is excellent for use in heat transfer fluid systems requiring very precise temperature control.</p>\n<p>Therminol VP-1 has a low viscosity to 12c. Because of its crystallization point of 12c this fluid may require tracing in colder climates to avoid operational problems.</p>",
@@ -1355,7 +1355,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "THERMINOL-XP",
+		"id": "d16148ae-5abf-4989-9038-ee7402a2f9b8",
 		"name": "Therminol XP",
 		"slug": "therminol-xp",
 		"description": "<p>Tru-Blu Oil supplies the Therminol ® range of synthetic heat transfer fluids manufactured by Eastman Chemical Company through-out Australia.</p>\n<p>Therminol heat transfer fluids can meet the operating needs of virtually any heat-using system. All Therminol products provide superior benefits of economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, Therminol heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.</p>\n<p>Therminol XP heat transfer fluid is an extremely pure white mineral oil which provides reliable heat transfer.</p>\n<p>The chemical composition of Therminol XP has been carefully selected to minimise system fouling resulting from oxidation and degradation of the fluid.</p>\n<p>Users can expect many years of reliable, trouble free operation, even when operating Therminol XP continuously at the recommended maximum temperature of 315c</p>",
@@ -1363,7 +1363,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube</p>"
 	},
 	{
-		"code": "TRANS-DRIVE-T-O-4-80W110",
+		"id": "befb28b6-0b29-4e6b-8868-5ef224338a6b",
 		"name": "Trans Drive T.O.4 80W110",
 		"slug": "trans-drive-t-o-4-80w110",
 		"description": "<p><strong>Trans Drive 80w/110 T.O.4 (CAT) Series</strong> of fluids are designed primarily for Powershift Transmissions, Drive Train/Axles , clutches and hydraulic systems in off highway equipment manufactured by CATERPILLAR, Case, Clark, Komatsu, Massey Ferguson and others, used in earth moving, mining, logging, road transport and agricultural applications.</p>\n<p><strong>Trans Drive 80w/110 T.O.4 (CAT) Series Fluids</strong> are high performance, heavy-duty transmission fluids for use with equipment containing frictional materials.</p>",
@@ -1372,7 +1372,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-150",
+		"id": "353dcb6a-f034-4355-95c6-770766244f01",
 		"name": "Tru-Blu Envirol Biodegradable Rock Drill Oil ISO 150",
 		"slug": "tru-blu-envirol-biodegradable-rock-drill-oil-iso-150",
 		"description": "<p><strong>Tru-Blu Envirol Biodegradable Rock Drill Oil ISO 150</strong> is a vegetable oil based Rock Drill lubricant, is designed to markedly improve the lubrication and wear characteristics of pneumatically powered DTH hammers with an environmentally responsible product.</p>",
@@ -1382,7 +1382,7 @@
 		"more": "<h2>Typical Physical Characteristics</h2>\n<table>\n<thead>\n<tr>\n<th>Property</th>\n<th>Typical Value</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Appearance</td>\n<td>Light Yellow Liquid</td>\n</tr>\n<tr>\n<td>Specific Gravity</td>\n<td>0.926 – 0.934</td>\n</tr>\n<tr>\n<td>Solubility</td>\n<td>Insoluble</td>\n</tr>\n</tbody></table>\n<h2>Recommended Treatment</h2>\n<p>The following consumptions rates are a guide only, air pressures and down-hole conditions will dictate most appropriate addition rates to maximise production.\n<em>Consumption rates are based on 350 psi air</em></p>\n<table>\n<thead>\n<tr>\n<th>Holes Size</th>\n<th>Litre per Hour</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>89 – 127mm (3.5 – 5.0”)</td>\n<td>1.0 – 2.5</td>\n</tr>\n<tr>\n<td>127 – 190.5mm (5.0 – 7.5”)</td>\n<td>2.5 – 3.0</td>\n</tr>\n<tr>\n<td>190.5 – 216mm (7.5 – 8.5”)</td>\n<td>3.0 – 3.5</td>\n</tr>\n<tr>\n<td>216 – 222mm (8.5 – 8.75”)</td>\n<td>3.5 – 4.5</td>\n</tr>\n<tr>\n<td>222 – 508mm (8.75 – 20.0”)</td>\n<td>4.5 – 6.5</td>\n</tr>\n</tbody></table>"
 	},
 	{
-		"code": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-320",
+		"id": "a96bd8b7-801d-4ffe-8f55-d11ed35add63",
 		"name": "Tru-Blu Envirol Biodegradable Rock Drill Oil ISO 320",
 		"slug": "tru-blu-envirol-biodegradable-rock-drill-oil-iso-320",
 		"description": "<p><strong>Tru-Blu Envirol Biodegradable Rock Drill Oil ISO 320</strong> is a vegetable oil based Rock Drill lubricant, is designed to markedly improve the lubrication and wear characteristics of pneumatically powered DTH hammers with an environmentally responsible product.</p>",
@@ -1392,7 +1392,7 @@
 		"more": "<h2>Typical Physical Characteristics</h2>\n<table>\n<thead>\n<tr>\n<th>Property</th>\n<th>Typical Value</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Appearance</td>\n<td>Light Yellow Liquid</td>\n</tr>\n<tr>\n<td>Specific Gravity</td>\n<td>0.926 – 0.934</td>\n</tr>\n<tr>\n<td>Solubility</td>\n<td>Insoluble</td>\n</tr>\n</tbody></table>\n<h2>Recommended Treatment</h2>\n<p>The following consumptions rates are a guide only, air pressures and down-hole conditions will dictate most appropriate addition rates to maximise production.\n<em>Consumption rates are based on 350 psi air</em></p>\n<table>\n<thead>\n<tr>\n<th>Holes Size</th>\n<th>Litre per Hour</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>89 – 127mm (3.5 – 5.0”)</td>\n<td>1.0 – 2.5</td>\n</tr>\n<tr>\n<td>127 – 190.5mm (5.0 – 7.5”)</td>\n<td>2.5 – 3.0</td>\n</tr>\n<tr>\n<td>190.5 – 216mm (7.5 – 8.5”)</td>\n<td>3.0 – 3.5</td>\n</tr>\n<tr>\n<td>216 – 222mm (8.5 – 8.75”)</td>\n<td>3.5 – 4.5</td>\n</tr>\n<tr>\n<td>222 – 508mm (8.75 – 20.0”)</td>\n<td>4.5 – 6.5</td>\n</tr>\n</tbody></table>"
 	},
 	{
-		"code": "08-151",
+		"id": "1f590a7f-9fdd-4c69-99c2-bec540da4398",
 		"name": "Tru-Blu Lith EP2 Brown Grease",
 		"slug": "tru-blu-lith-ep2-brown-grease",
 		"description": "<p><strong>Tru-Blu Lith EP2 Brown Grease</strong> is an extra high performance multi-purpose grease intended for a large variety of applications. It is based on a blend of high viscosity index mineral oils, a lithium hydroxystreate soap thickener, specially selected lead free extreme pressure additives, rust and oxidation inhibitors plus a tackiness agent</p>",
@@ -1400,7 +1400,7 @@
 		"more": "<h2>Characteristics</h2>\n<ul>\n<li>Excellent anti-wear and EP performance: Important for reducing wear rates and achieving a high load-carrying capability even under conditions of high sliding and moderate shock loading, thus extending the equipment life.</li>\n<li>Superior resistance to water wash-out: Assures correct lubrication even in the most severe water exposure conditions.</li>\n<li>Adhesion and cohesion properties: In order to reduce leakages and extend re- lubrication intervals.</li>\n<li>Rust and corrosion resistance: Excellent performance in all operating conditions.</li>\n<li>Superior oxidation and thermal stability: Extends the grease life and enhance bearing protection in high temperature applications.</li>\n<li>Pumpability: Good in and low-high temperature performance.</li>\n</ul>\n<h2>Operating Temperature Range</h2>\n<p>The recommended temperature range is from – 25℃ to 175℃, however it may be used intermittently up to 200 ℃ with the lubrication frequency to be increased accordingly.</p>"
 	},
 	{
-		"code": "08-615",
+		"id": "fb98f26b-90e4-4cfb-ae8c-5772c8a8fd3a",
 		"name": "Tru-Blu Roadranger",
 		"slug": "tru-blu-roadranger",
 		"description": "<p><strong>Tru-Blu Roadranger Synthetic SAE50</strong> is a full synthetic oil for use in the trucking industry where heavy duty non-synchronised manual gearboxes are used such as Roadranger, Rockwell, Eaton Fuller and Spicer. The SAE MT-1 standard is for “clean gear” the additive used in this product protects against thermal degradation, component wear and oil seal deterioration which is not provided by products only meeting the API GL4 and GL-5 standard. The high viscosity index and low pour point provide a tough, highly adhesive film to protect gear teeth and bearings against wear.</p>",
@@ -1409,7 +1409,7 @@
 		"packaging": "<p>1000 Litre IBC, 205 litre drums, 20 litre cube</p>"
 	},
 	{
-		"code": "08-057",
+		"id": "108331df-f98b-4deb-a222-370402e2fea9",
 		"name": "Tru-Blu Saw Blade Oil – Mineral (F1)",
 		"slug": "tru-blu-saw-blade-oil-mineral-f1",
 		"description": "<p><strong>Tru-Blu Saw Blade Oil™ (F1)</strong> is a mineral based oil, specifically formulated to give excellent lubrication, resist resin build-up on blades and reduce bacterial contamination in Saw Mill equipment. Saw Blade Oil is formulated to give an economical answer to Saw Mill equipment problems.\n<strong>Tru-Blu Saw Blade Oil™ (F1)</strong> provides an environment on the metal surface that resists adhesion by contaminates to the metals.</p>",
@@ -1418,7 +1418,7 @@
 		"spec_details": "<p>Mineral oil base.</p>"
 	},
 	{
-		"code": "08-109",
+		"id": "26a17ffa-fd87-4117-a5c3-8ac03fd081f7",
 		"name": "Turcom 32 – 220",
 		"slug": "turcom-32-220",
 		"description": "<p><strong>Turcom Compressor Oil</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1427,7 +1427,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-354",
+		"id": "e359732c-6a4c-413f-a174-c83da4542a77",
 		"name": "Turcom Compressor Oil ISO 100",
 		"slug": "turcom-compressor-oil-iso-100",
 		"description": "<p><strong>Turcom Compressor Oil ISO 100</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil ISO 100</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1436,7 +1436,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-108",
+		"id": "fb435699-3e80-48db-b87e-c56cc376204d",
 		"name": "Turcom Compressor Oil ISO 15",
 		"slug": "turcom-compressor-oil-iso-15",
 		"description": "<p><strong>Turcom Hydraulic Oil</strong> is premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. Utilising “Group III” base oil it promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p>Turcom Hydraulic Oil has a long charge life and exhibits high protection of such components as tight tolerance servo and proportional valve due to the superior quality base oil and chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1445,7 +1445,7 @@
 		"packaging": "<p>205 litre drums, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "08-355",
+		"id": "1fa53aa4-fca2-4a29-bd48-20cdafd70602",
 		"name": "Turcom Compressor Oil ISO 150",
 		"slug": "turcom-compressor-oil-iso-150",
 		"description": "<p><strong>Turcom Compressor Oil ISO 150</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil ISO 150</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1454,7 +1454,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-351",
+		"id": "eb9fe9b6-1d6e-4512-a696-33522f38d307",
 		"name": "Turcom Compressor Oil ISO 32",
 		"slug": "turcom-compressor-oil-iso-32",
 		"description": "<p><strong>Turcom Compressor Oil ISO 32</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil ISO 32</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1463,7 +1463,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "TURCOM-COMPRESSOR-OIL-ISO-46",
+		"id": "85919239-568f-4df9-8f20-bb0c45c5710e",
 		"name": "Turcom Compressor Oil ISO 46",
 		"slug": "turcom-compressor-oil-iso-46",
 		"description": "<p><strong>Turcom Compressor Oil ISO 46</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil ISO 46</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1472,7 +1472,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-353",
+		"id": "cf4340d1-d1db-4b00-aaf0-0fd78666f6a9",
 		"name": "Turcom Compressor Oil ISO 68",
 		"slug": "turcom-compressor-oil-iso-68",
 		"description": "<p><strong>Turcom Compressor Oil ISO 68</strong> is a premium anti-wear compressor oil with rust, oxidation and foam inhibitors and non-zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when badly water contaminated.</p>\n<p><strong>Turcom Compressor Oil ISO 68</strong> has a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.</p>",
@@ -1481,7 +1481,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-189",
+		"id": "3a6a4c27-8d2b-4ac8-9aea-4958d45c14a2",
 		"name": "Turcom Sapphire Synthetic R",
 		"slug": "turcom-sapphire-synthetic-r",
 		"description": "<p><strong>Turcom Sapphire Syn R</strong> oils are full synthetic high temperature fluids specifically formulated for extended drain performance in high temperature rotary compressors. They are blended with a mixture of synthetic base oil stocks to give outstanding oxidative life and surface properties. The multifunctional additive combination is specially selected to control wear, oxidation and corrosion while making minimal contribution to sludge and deposit formation.</p>\n<p>Key features:</p>\n<ul>\n<li>Excellent oxidation stability</li>\n<li>Low sludge and deposit formation</li>\n<li>Superior wear protection and corrosion inhibition</li>\n<li>High viscosity index offering easy start-up over a wide temperature range and high viscosity when running</li>\n<li>Excellent water separation</li>\n<li>Excellent high temperature stability</li>\n<li>Excellent thermal stability</li>\n</ul>",
@@ -1490,7 +1490,7 @@
 		"packaging": "<p>1000 litre, 205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-557",
+		"id": "158c86a3-fa2f-4b51-b9b7-5e337547461e",
 		"name": "Turcom Synthetic 150 HP",
 		"slug": "turcom-synthetic-150-hp",
 		"description": "<p><strong>Turcom Syn 150 HP</strong> is an ashless high temperature turbine oil formulated with a precisely balanced mixture of antioxidants, corrosion inhibitors and metal deactivators. It is blended in a mixture of hydrotreated Group II base stocks fortified with Group IV polyalphaolefin (PAO) to give outstanding oxidative life and surface properties.</p>\n<p>Key features:</p>\n<ul>\n<li>Excellent oxidation stability</li>\n<li>Prevents sludge and controls deposits</li>\n<li>Good yellow metal and corrosion inhibition</li>\n<li>Excellent water compatibility</li>\n</ul>",
@@ -1499,7 +1499,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-187",
+		"id": "8a9776c3-8f7e-43ea-9263-6840765abe54",
 		"name": "Turcom Synthetic Turbine Oil",
 		"slug": "turcom-synthetic-turbine-oil",
 		"description": "<p><strong>Turcom Synthetic Turbine Oil</strong> is a high temperature turbine oil formulated with a precisely balanced mixture of antioxidants, corrosion inhibitors and metal deactivators. It is blended in Group III base stocks to give outstanding oxidative life and surface properties. This culminates in a product that will deliver significantly lower operating and maintenance costs when compared to mineral turbine oils.</p>\n<p>Key features:</p>\n<ul>\n<li>Extended oxidation stability</li>\n<li>Long fluid life</li>\n<li>Excellent thermal stability</li>\n<li>prevents sludge and controls deposits</li>\n<li>protects against rust and inhibits corrosion</li>\n<li>combats effects of water – good water separation and filterability</li>\n<li>prevents corrosion in tank surfaces when equipment is idle or rusting is being promoted by moisture</li>\n<li>Contains anti-corrosion agents to protect copper containing alloys</li>\n</ul>",
@@ -1507,7 +1507,7 @@
 		"spec_details": "<p><strong>Turcom Synthetic Turbine Oil</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Cincinnati Milacron P-38, P-55, P-54 and P-57</li>\n<li>General Electric GEK 32568, GEK 107395,</li>\n<li>Siemens TLV 9013 04</li>\n<li>Alstom HTGD 90 117</li>\n<li>Solar Turbines ES9-224</li>\n<li>DIN 51515-1, 51515-2</li>\n<li>Parker Denison HF-0 Bench Tests, HF-1</li>\n</ul>\n<p><strong>Note:</strong> always refer to your OEM Manual to confirm the correct grade of oil for use in your application.</p>"
 	},
 	{
-		"code": "08-188",
+		"id": "5452bcb0-e1e1-49e0-b376-6763bc173811",
 		"name": "Turcom Turbine Oil ISO 46",
 		"slug": "turcom-turbine-oil-iso-46",
 		"description": "<p><strong>Turcom Turbine Oil</strong> is a formulated with a balanced mixture of antioxidants, corrosion inhibitors and metal deactivators. It is blended in Group II base stocks to give outstanding oxidative life and surface properties.</p>\n<p>Key features:</p>\n<ul>\n<li>Provides excellent oxidation stability</li>\n<li>Prevents sludge and controls deposits</li>\n<li>Protects against rust and inhibits corrosion</li>\n<li>Combats effects of water – good water separation and filterability</li>\n<li>High resistance to foaming</li>\n</ul>",
@@ -1515,7 +1515,7 @@
 		"spec_details": "<p><strong>Turcom Turbine Oil</strong> meets or exceeds the requirements of:</p>\n<ul>\n<li>Cincinnati Milacron P-38, P-45, P-62, P-55, P-54 and P-57</li>\n<li>General Electric GEK 32568, GEK 101941A (FZG/FLS = 8), GEK 107395 A, GEK 28143A, GEK 46506D</li>\n<li>Siemens TLV 9013 04/01 (FZG/FLS = 8)</li>\n<li>Alstom HTGD 90 117</li>\n<li>Solar Turbines ES9-224</li>\n<li>DIN 51 424-1, 51515-1, 51515-2</li>\n<li>British Standard 489 (CIGRE)</li>\n<li>MIL-L 17672 D, MIL-L-17331-G, MIL-17331-B</li>\n<li>CEGB Standard 207001</li>\n<li>U.S. Steel 120, 126</li>\n<li>Siemens Westinghouse 21T0591 and 55125Z3</li>\n<li>ABB HTGD 90 117 V0001R 117 (FZG/FLS =9)</li>\n<li>ABB-Stal VTI 3200-3, 81 21 08</li>\n<li>AFNOR E-48600 HL</li>\n<li>Mitsubishi Heavy Industries E00-87182</li>\n<li>ASTM D 4304, Type II (EP)</li>\n</ul>\n<p><strong>Note:</strong> always refer to your OEM Manual to confirm the correct grade of oil for use in your application.</p>"
 	},
 	{
-		"code": "TURCOM-TURBINE-OIL-SERIES",
+		"id": "8aab4f67-aa74-4fc4-951d-782069af730f",
 		"name": "Turcom Turbine Oil Series",
 		"slug": "turcom-turbine-oil-series",
 		"description": "<p><strong>Turcom Turbine Oil Series</strong> are superior performance ashless high temperature turbine oils formulated with a precisely balanced mixture of antioxidants, corrosion inhibitors and metal deactivators. It is blended in a mixture of hydrotreated Group II base stocks designed for use in steam turbines, gas turbines and combined cycle gas turbine (CCGT) applications under the most severe operating conditions to give outstanding oxidative life, surface properties and to meet the load carrying requirements of geared turbines. The advanced additive system provides excellent thermal/oxidative resistance, deposit control and “keep-clean” performance required by severe duty gas turbines as well as excellent water separability needed for steam turbine operation.</p>\n<p>A high level of oxidation resistance is required together with good water separability in cases of steam leaks in modern steam turbines.\nTurcom Turbine Oil Series counters thermal stressing of the lubricant that can result in filter plugging, servo valve deposits or short oil life in severe operation causes.\nTurcom Turbine Oil Series are excellent choices for combined cycle applications that require a single oil for a steam turbine and a gas turbine run together. .</p>\n<p><strong>Turcom Turbine Oil Series</strong> provide the ultimate flexibility to the operator because they can be used in all turbine types: steam, gas and geared-turbines providing into excellent equipment protection, reliable operation, with reduced down-time and extended oil life.</p>\n<p>Key features:</p>\n<ul>\n<li>Excellent oxidation stability</li>\n<li>Prevents sludge and controls deposits</li>\n<li>One Oil avoids misapplication</li>\n<li>Good yellow metal and corrosion inhibition</li>\n<li>Excellent water compatibility.</li>\n<li>Reduces inventory</li>\n</ul>",
@@ -1524,7 +1524,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "UHTEP-MULTI-PURPOSE-SUMMER-GREASE",
+		"id": "1761e002-df77-44a8-8f3b-32b16c700f7a",
 		"name": "UHTEP Multi-Purpose Summer Grease",
 		"slug": "uhtep-multi-purpose-summer-grease",
 		"description": "<p><strong>TRU-BLU ‘UHTEP’ Multi-Purpose NLGI 2.9 Summer Grease</strong> is a high temperature extreme pressure grease which lubricates at temperatures of up to 170ºC. ‘UHTEP’ Multi-Purpose Summer Grease retains its consistency even at these temperatures to provide more cushioning and sealing protection, resulting in lower operating temperatures and less noise, friction and wear. See over for temperature tolerances.</p>\n<p>The formulation of <strong>‘UHTEP’ Multi-Purpose Summer Grease</strong> includes lithium complex and polymers that are blended in a unique manufacturing process to ensure that the finished product is drawn into moving components, reducing grease loss and minimizing usage.</p>\n<p><strong>‘UHTEP’ Multi-Purpose Summer Grease</strong> is thicker and tackier than the ‘UHTEP’ Winter Grease.</p>",
@@ -1533,7 +1533,7 @@
 		"packaging": "<p>180kg drum, 20kg pail, 2.5kg tub, 450g cartridge</p>"
 	},
 	{
-		"code": "UHTEP-MULTI-PURPOSE-WINTER-GREASE",
+		"id": "70925f2e-ba51-4d08-ac6d-2221e381083d",
 		"name": "UHTEP Multi-Purpose Winter Grease",
 		"slug": "uhtep-multi-purpose-winter-grease",
 		"description": "<p><strong>TRU-BLU ‘UHTEP’ Multi-Purpose NLGI 2.5 Winter Grease</strong> is a high temperature extreme pressure grease which lubricates at temperatures of up to 170ºC. <strong>‘UHTEP’ Multi-Purpose Winter Grease</strong> retains its consistency even at these temperatures to provide more cushioning and sealing protection, resulting in lower operating temperatures and less noise, friction and wear.</p>\n<p>The formulation of <strong>‘UHTEP’ Multi-Purpose Winter Grease</strong> includes lithium complex and polymers that are blended in a unique manufacturing process to ensure that the finished product is drawn into moving components, reducing grease loss and minimizing usage.</p>",
@@ -1542,7 +1542,7 @@
 		"packaging": "<p>180kg drum, 20kg pail, 2.5kg tub, 450g cartridge</p>"
 	},
 	{
-		"code": "08-038",
+		"id": "d09b5ef9-8416-4a24-8a8d-6025c2d225c9",
 		"name": "UNI-B 15w40 CC (Lister)",
 		"slug": "uni-b-15w40-cc-lister",
 		"description": "<p><strong>UNI B 15W/40 CC (Lister)</strong> engine oil is a CC rated multi-grade high performance diesel engine oil developed for earlier model turbo-charged and naturally aspirated diesel engines.</p>",
@@ -1551,7 +1551,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-013",
+		"id": "edb09130-9be9-465a-ae7c-6617a08f5084",
 		"name": "UNI-B CD Extra Series",
 		"slug": "uni-b-cd-extra-series",
 		"description": "<p><strong>UNI-B Extra Monograde</strong> oils are high performance, mixed fleet, low ash monograde automotive engine oils designed for a wide range of diesel and petrol engines operating under severe service conditions. They are available in SAE 30, 40 and 50 grades.</p>",
@@ -1560,7 +1560,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "CF2.SAE40.T",
+		"id": "922de773-1525-48c7-b09b-65047f318c54",
 		"name": "UNI-B CF-2 SAE 40",
 		"slug": "uni-b-cf-2-sae-40",
 		"description": "<p><strong>UNI-B CF-2 SAE 40 Oil</strong> is high performance, low ash, monograde automotive engine oil specifically designed for the latest Detroit two stroke engines requirements.</p>",
@@ -1570,7 +1570,7 @@
 		"packaging": "<p>205 or 200 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-027",
+		"id": "15ee0d65-bee8-4e76-83c7-6975cb96f6b6",
 		"name": "UNI-B CF-4/SL 15W40",
 		"slug": "uni-b-cf-4-sl-15w40",
 		"description": "<p><strong>UNI-B CF-4/SL</strong> energised protection oils are specially designed to protect against wear for long engine life and a high level of wear, sludge and acid formulation protection against deposits for efficient engine performance.</p>\n<p><strong>UNI-B CF-4/SL</strong> adapts to driving needs and contains an active detergent system to help clean your engine whilst it lubricates and protects.</p>",
@@ -1579,7 +1579,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre pack</p>"
 	},
 	{
-		"code": "08-031",
+		"id": "3df3e561-9333-4f5c-947e-bcfa08e4d463",
 		"name": "UNI-B CH-4/SL 15W40",
 		"slug": "uni-b-ch-4-sl-15w40",
 		"description": "<p><strong>UNI B 15W/40 CH-4/SL</strong> engine oil is is a multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and deliver very high temperature stability.</p>\n<p><strong>UNI B 15W/40 CH-4/SL</strong> meets or exceeds the requirements of an API CH-4/SL diesel engine oil. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness and extending the life of all moving parts subject to wear.</p>",
@@ -1588,7 +1588,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-032",
+		"id": "9c42844e-bd99-4c8a-bf77-87516989bd75",
 		"name": "UNI-B CI-4/SL 10W40 Semi-Synthetic",
 		"slug": "uni-b-ci-4-sl-10w40-semi-synthetic",
 		"applications": "<p><strong>UNI B CI-4/SL 10W40 SEMI SYN</strong> engine oil is particularly suited to the latest generation of heavy duty petrol and diesel trucks from European manufacturers meeting Euro IV and V emissions limits. It can also be used for mixed heavy duty diesel fleets, as it provides protection for American trucks requiring a CI-4 engine oil.</p>",
@@ -1596,7 +1596,7 @@
 		"packaging": "<p>Bulk, 1000L cube, 205 litre drum, 20 litre cube, 5 litre pack, 1 litre pack</p>"
 	},
 	{
-		"code": "CI4.1540",
+		"id": "a67b0489-6b87-4180-b6dd-203de4b4b58c",
 		"name": "UNI-B CI-4/SL 15W40",
 		"slug": "uni-b-ci-4-sl-15w40",
 		"description": "<p><strong>UNI-B 15W/40 CI-4/SL</strong> engine oil is a multi-grade high performance diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The low phosphorous level and low sulphated ash content will suit the needs of mixed fleet operators including those with petrol engines with catalytic converters.</p>\n<p><strong>UNI-B 15W/40 CI-4 SL</strong> meets or exceeds the requirements of CI-4/SL engine oil. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness, and extending the life of all moving parts subject to wear.</p>",
@@ -1605,7 +1605,7 @@
 		"packaging": "<p>Bulk, 1000L, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "08-037",
+		"id": "ada07b04-d5cf-4ce2-aba4-72ccdd643ffe",
 		"name": "UNI-B CI-4/SL 15W40 High Ash",
 		"slug": "uni-b-ci-4-sl-15w40-high-ash",
 		"description": "<p><strong>UNI-B 15W/40 CI-4/SL High Ash</strong> engine oil is the latest CI-4/SL rated multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The oil contains a higher Ash content with Mid to High SAPS.</p>\n<p><strong>UNI-B 15W/40 CI-4 SL High Ash</strong> meets or exceeds the requirements of API CI-4/SL diesel engine oil as well as European ACEA E7-08. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness and extending the life of all moving parts subject to wear.</p>",
@@ -1614,7 +1614,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC",
+		"id": "e1800faf-0c6c-4a43-b736-6b3d80548e14",
 		"name": "UNI-B CJ-4/SN 10W40 Semi Synthetic",
 		"slug": "uni-b-cj-4-sn-10w40-semi-synthetic",
 		"description": "<p><strong>UNI B 10W/40 CJ-4/SN Semi Synthetic</strong> engine oil is the latest CJ-4/SN rated multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The low SAPS levels will suit the needs of mixed fleet operators including those with petrol engines with catalytic converters.</p>\n<p>Formulated with high purity, hydro treated base oils, it provides a superior level of protection against wear, sludge formation, acid corrosion to maintain engine cleanliness and extend the life of all moving parts subject to wear. Highest TBN ensures protection in LSD + ULSD fuels + extended drain intervals.</p>",
@@ -1623,7 +1623,7 @@
 		"packaging": "<p>Bulk, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "CJ4.1540",
+		"id": "faf0e56b-5020-4234-b508-af58fc11e396",
 		"name": "UNI-B CJ-4/SN 15W40",
 		"slug": "uni-b-cj-4-sn-15w40",
 		"description": "<p><strong>UNI B 15W/40 CJ-4/SN</strong> engine oil is the latest CJ-4/SN rated multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The low SAPS levels will suit the needs of mixed fleet operators including those with petrol engines with catalytic converters.</p>\n<p>Formulated with high purity, hydro treated base oils, it provides a superior level of protection against wear, sludge formation, acid corrosion to maintain engine cleanliness and extend the life of all moving parts subject to wear. Highest TBN ensures protection in LSD + ULSD fuels + extended drain intervals</p>",
@@ -1632,7 +1632,7 @@
 		"packaging": "<p>Bulk, 205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "CK4.1540",
+		"id": "a9872199-8aee-4c07-9fc6-511e7fa3de13",
 		"name": "UNI-B CK-4 E11 SN 15W40",
 		"slug": "uni-b-ck-4-e11-sn-15w40",
 		"description": "<p>UNI B CK-4 E11 SN 15w-40 engine oil is the latest CK-4 E11 SN rated multi-grade high performance detergent-type diesel and petrol engine oil developed to meet the OEM new engines and the down speeding negative operating conditions experienced with the latest high performance diesel engines.</p>\n<p>Down speeding and new technologies in modern Diesel engines has led to lower emissions but also higher torque in the key elements of the engine, which in turn lead to higher combustion pressures and temperatures. This leads then to higher oxidation and oil thickening. Hence the necessity for a new Uni-B CK-4 oil technology.</p>\n<p>The oil is specifically engineered to provide significantly better wear protection, easy cranking in cold weather, lower emissions, and very high temperature stability. This formulation conforms to the requirements of PC-11 engine technology for use in diesel engines where API CK-4 or CJ-4 and below is recommended.</p>\n<p>Formulated with high purity, hydro treated base oils, it provides a superior level of protection against wear, sludge formation, acid corrosion to maintain engine cleanliness and extend oil life and the life of all moving parts subject to wear, even under severe operating conditions. Highest TBN ensures protection in LSD + ULSD fuels + extended drain intervals.</p>",
@@ -1642,7 +1642,7 @@
 		"packaging": "<p>Bulk, 205 litre drum, 20 litre pail.</p>"
 	},
 	{
-		"code": "CF.SAE40",
+		"id": "03eb76e7-b78d-4df6-b1dd-aeb50b8249c2",
 		"name": "UNI-B SAE 40 CF ENGINE OIL",
 		"slug": "uni-b-sae-40-cf-engine-oil",
 		"description": "<p><strong>UNI-B SAE 40 CF ENGINE OIL</strong> is a high performance, mixed fleet, high ash mineral monograde automotive diesel engine oils designed for a wide range of diesel and petrol engines operating under severe service conditions. They are available in SAE 30 and 40 grades.</p>\n<p><strong>UNI-B SAE 40 CF ENGINE OIL</strong> contains a robust additive package which includes high performance base oils, a balanced additive system of ashless dispersants, metallic detergents, and inhibitors to control oxidation, wear, corrosion, and rust and together with a high TBN value this technology combination ensures serviceability intervals are met in applications especially when using high sulphur diesel fuel or in high heat or highly stressed environments. This ensures that the negative effects of combustion such as acid and sludge formation, are effectively negated between service intervals.</p>\n<p><strong>UNI-B SAE 40 CF ENGINE OIL</strong> provides good overall engine cleanliness and has been proven to reduce wear of loaded components under all conditions. Provides excellent protection from upper ring band deposits under high temperatures.</p>",
@@ -1652,7 +1652,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail, 5 litre pack</p>"
 	},
 	{
-		"code": "08-085",
+		"id": "f23025af-b910-4c4d-8b35-0d005404e0d7",
 		"name": "Upper Cylinder Lube",
 		"slug": "upper-cylinder-lube",
 		"description": "<p><strong>UPPER CYLINDER LUBRCANT (UCL)</strong> is 100% petroleum based and can be added to any fuel,\nTru-Blu UCL when continually used applies a coating on the rings and valves to prevent loss of compression and combustion gases, effectively cleaning and sealing the combustion chamber to maximise power ,reduce wear and most importantly reduce fuel usage.</p>",
@@ -1661,7 +1661,7 @@
 		"packaging": "<p>205 litre drum, 20 litre cube, 5 litre, 1 litre pack</p>"
 	},
 	{
-		"code": "08-117-2",
+		"id": "bfd9a184-6178-4de7-9612-43ab17e2a05e",
 		"name": "Vacuum Pump Oil ISO 100",
 		"slug": "vacuum-pump-oil-iso-100",
 		"description": "<p><strong>VACUUM PUMP OIL ISO 100</strong> is blended from high quality solvent refined paraffinic base stocks. As Vacuum Pump oil does not contain additives it eliminates the possibility of vapour pressure increases that can be caused by additive introduced volatility.</p>",
@@ -1669,7 +1669,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-117-3",
+		"id": "c696ea08-6436-40a3-9ee4-cd826f1f9843",
 		"name": "Vacuum Pump Oil ISO 68",
 		"slug": "vacuum-pump-oil-iso-68",
 		"description": "<p><strong>VACUUM PUMP OIL ISO 68</strong> is blended from high quality solvent refined paraffinic base stocks. As Vacuum Pump oil does not contain additives it eliminates the possibility of vapour pressure increases that can be caused by additive introduced volatility.</p>",
@@ -1677,7 +1677,7 @@
 		"packaging": "<p>205 litre drum, 20 litre pail</p>"
 	},
 	{
-		"code": "08-098",
+		"id": "f17d7433-ae20-4e43-aeef-43fa51cec9e0",
 		"name": "XEP 222 Blue Multi-Purpose",
 		"slug": "xep-222-blue-multi-purpose",
 		"description": "<p><strong>BLUE MULTI 2 GREASE</strong> is an extra high performance multi-purpose grease intended for a large variety of applications. It is based on a blend of high viscosity index mineral oils, a lithium complex soap thickener, specially selected lead-free extreme pressure additives, rust and oxidation inhibitors plus a tackiness agent.</p>\n<p>Superior resistance to water wash-out assures correct lubrication even in the most severe water exposure conditions. It has excellent adhesion and cohesion properties in order to reduce leakages and extend re-lubrication intervals.</p>\n<p>In all operating conditions it has an excellent rust and corrosion resistance. The superior oxidation and thermal stability extends the grease life and enhance bearing protection in high temperature applications. It has good pumpability and low-high temperature performance.</p>",
@@ -1686,7 +1686,7 @@
 		"more": "<h2>Operating Temperature Range</h2>\n<p>The recommended temperature range is from -25°C to 175°C; however it may be used intermittently up to 200°C with the lubrication frequency to be increased accordingly.</p>"
 	},
 	{
-		"code": "XPM-GREASE",
+		"id": "d4610979-21f9-4185-b365-c6629c84f3b7",
 		"name": "XPM GREASE",
 		"slug": "xpm-grease",
 		"description": "<p><strong>XPM Grease</strong> is a superior lithium hydroxystearate extra heavy duty grease. It is an extreme pressure (EP) grease designed to meet the demands of the most severe industrial and automotive applications and conditions.</p>\n<p>The <strong>XPM Grease</strong> formulation includes additives that provide extreme pressure (EP) and anti-wear (AW) protection, tackiness and adhesiveness agents that allow the grease to stay-put under high water pressure conditions. In addition to its EP, AW and exceptional water resistance properties, XPM Grease also provides a high level of oxidation, rust and corrosion protection. The presence of Molybdenum Disulphide (Moly) in the formulation strengthens even further the wear protection properties, particularly for sliding and shock load conditions.</p>\n<p><strong>XPM Grease</strong> is a unique grease with advanced component technology that will provide outstanding service in the most demanding applications, particularly for expensive and key equipment. The state-of-the-art equipment and procedures employed to manufacture XPM Grease provide this grease with a high degree of mechanical and storage stability. It will not breakdown under high mechanical stress. In storage it will not alter consistency or release oil.</p>",
@@ -1695,7 +1695,7 @@
 		"more": "<h2>Health, Safety and Environmental</h2>\n<p>This product is classified as non-hazardous. No special precautions are required if employed and handled in accordance with normal practice for this type of product. Good personal hygiene is recommended when handling this product. After any spills or personal contact, the skin area should be washed with soap and water. Clothing should be laundered. Additional health, safety and environmental information are available in the MSDS which can be obtained by contacting Tru-Blu Oil Australia Pty. Ltd.</p>"
 	},
 	{
-		"code": "08-638",
+		"id": "a9f8d9f0-c254-4c81-8b42-6a38a862039e",
 		"name": "XPT2 Red Grease",
 		"slug": "xpt2-red-grease",
 		"description": "<p><strong>XPT2 Grease</strong> is a premium lithium soap thickened grease formulated with an advanced extreme pressure (EP) and anti-wear (AW) additive technology.</p>\n<p><strong>XPT2 Grease</strong> is a multi-service grease suitable for use in both automotive and industrial applications. In addition to its EP and anti-wear characteristics it also provides a high level of oxidation, rust and water washout protection. XPT2 Grease has demonstrated outstanding performance with regard corrosion protection, low temperature pumpability and high temperature service.</p>\n<p>The state-of-the-art equipment and procedures employed to manufacture XPT2 Grease provide it with a high degree of mechanical and storage stability. It will not breakdown under high mechanical stress. In storage it will not alter consistency or release oil.</p>",

@@ -140,7 +140,7 @@
       {#if place}<a href={placeHref(place)} class="flex items-center gap-1 text-sm font-semibold text-navy hover:gap-2">View all <Icon name="arrowRight" class="size-4" /></a>{/if}
     </div>
     <div class="mt-6 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
-      {#each related as r (r.code)}<ProductCard product={r} />{/each}
+      {#each related as r (r.id)}<ProductCard product={r} />{/each}
     </div>
   </section>
 {/if}

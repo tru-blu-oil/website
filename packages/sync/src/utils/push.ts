@@ -25,7 +25,7 @@ export const push = async () => {
       let uploaded = 0;
       await inBatches(rows, async (p) => {
         for (const slot of SLOTS) {
-          const name = names.find((n) => ownedBy(n, String(p.code), slot));
+          const name = names.find((n) => ownedBy(n, String(p.id), slot));
           if (name) {
             p[slot.field] = await upload(name, `${p.name} ${slot.label}`);
             uploaded++;

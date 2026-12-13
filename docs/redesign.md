@@ -99,8 +99,8 @@ white are navy.
 - The home page figures (28 blenders, 230,000 L, since 1979) and the About facts come from the
   Company Profile text. The 50,000 sq ft and ISO standards are also from the old site. They're
   worth confirming they're still current.
-- Product codes aren't shown anywhere on the site, and search matches product names only. Codes
-  are still used behind the scenes, to link products to their images and PDFs, and they appear
-  in the download file names.
+- Products no longer have codes. Each has a generated id (a UUID) that links it to its image and
+  PDFs, and search matches product names only. The product codes mentioned in
+  [old-site-differences.md](old-site-differences.md) are the old ones.
 - [old-site-differences.md](old-site-differences.md) describes the differences from the old
   look, which no longer applies. Its content gaps (missing SDSs, dead links) are still open.

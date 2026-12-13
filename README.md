@@ -24,17 +24,17 @@ Paths are under `packages/website/`.
 | What               | Where                                                                        |
 | ------------------ | ---------------------------------------------------------------------------- |
 | Product data       | `content/*.json` (one file per table, see Data model)                        |
-| Product image      | Uploaded in Directus, synced to `content/products/<code>.png`                |
-| Safety data sheet  | Uploaded in Directus, synced to `content/products/<code>.pdf`                |
-| Other product PDFs | `content/products/<code>--<label>.pdf` (e.g. `--flyer`)                      |
+| Product image      | Uploaded in Directus, synced to `content/products/<id>.png`                  |
+| Safety data sheet  | Uploaded in Directus, synced to `content/products/<id>.pdf`                  |
+| Other product PDFs | `content/products/<id>--<label>.pdf` (e.g. `--flyer`)                        |
 | Category banner    | `content/categories/<slug>.jpg` (used by all pages under it)                 |
 | Home hero          | `content/site/slide-01.jpg`, `slide-02.jpg` … (crossfade, in name order)     |
 | Site images        | `content/site/logo.png`, `favicon.png`, `titlebar.jpg`, `card-certified.jpg` |
 
 Product images and MSDSs are uploaded on the product in Directus. `pnpm cms:pull` saves them
-into `content/products/` named by product code, and removes files that were replaced or
+into `content/products/` named by product id, and removes files that were replaced or
 cleared. Don't add or rename those files by hand: the next pull will overwrite or delete them.
-Extra documents (`<code>--<label>.pdf`) aren't in Directus yet, so add them to the folder by hand.
+Extra documents (`<id>--<label>.pdf`) aren't in Directus yet, so add them to the folder by hand.
 
 ## Editing products in Directus
 
@@ -76,27 +76,25 @@ Four tables. All long text fields use Directus's WYSIWYG editor and are stored a
   `sort_order`, `intro`.
 - **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `slug`, `name`,
   `sort_order`, `intro`.
-- **products**: `code` (key, file names), `name`, `slug` (URL), `image` and `msds` (uploads),
+- **products**: `id` (key and file names; a UUID Directus generates when a product is created, hidden in the editor), `name`, `slug` (URL), `image` and `msds` (uploads),
   and the sections `description`,
   `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
   Series pages such as "SX MAX SN/CF Series" are products too.
 - **product_matrix**: where products are listed. Each row has a `category`, an optional
-  `sub_category`, a `product` and a `sort_order`. A product listed in three industries has three rows. Leave
-  `sub_category` empty to list a product directly under the category.
+  `sub_category` and a `product`, each picked from a searchable dropdown. A product listed in
+  three industries has three rows. Leave `sub_category` empty to list a product directly under
+  the category.
 
-Everything is listed by `sort_order`, lowest first (blanks go last, alphabetically):
+Listing order:
 
-- Categories and sub categories by their own `sort_order`. Sub categories are numbered in hundreds
-  (100, 200…) and keep the same relative order on every category page.
-- Products by the `sort_order` of their **product_matrix** row, so a product can sit at a different
-  position in each list. Inside a sub category the numbers just run 10, 20, 30…
-- On a category page, sub categories and products share one sequence: a product row with
-  `sort_order` 150 sits between the sub categories numbered 100 and 200.
+- Categories and sub categories by their own `sort_order`, lowest first (blanks go last,
+  alphabetically). Sub categories are numbered in hundreds (100, 200…) and keep the same relative
+  order on every category page.
+- Products alphabetically by name. On a category page, its sub categories come first, then any
+  products listed directly under it.
 
 Pages follow the matrix: `/products/<category>/<sub-category>`, and each product is at
 `/product/<slug>`. A product's breadcrumbs use its first matrix row. In Directus, a product's
 **Listed in** field shows and edits its matrix rows.
 
-The initial data was imported from the old WordPress site. Product codes were taken from the SDS
-file names where possible. Otherwise they were made from the product name, and these should be
-replaced with real codes.
+The initial data was imported from the old WordPress site.
