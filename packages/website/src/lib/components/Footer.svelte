@@ -42,7 +42,7 @@
 
     <div>
       <h2 class="font-display text-sm font-semibold tracking-wider text-white uppercase">Products</h2>
-      <ul class="mt-5 grid grid-cols-2 gap-x-12 gap-y-1.5 text-sm lg:whitespace-nowrap">
+      <ul class="mt-5 grid gap-x-12 gap-y-1.5 text-sm sm:grid-cols-2 lg:whitespace-nowrap">
         {#each categories as c (c.slug)}
           <li><a href={resolve('/products/[...path]', { path: c.slug })} class="hover:text-white">{c.name}</a></li>
         {/each}

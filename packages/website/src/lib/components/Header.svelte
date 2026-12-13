@@ -77,7 +77,7 @@
         {#each nav as item (item.href)}
           <a href={item.href} class="block py-4 font-display font-semibold text-ink">{item.label}</a>
         {/each}
-        <a href="tel:+61397204400" class="my-4 btn w-full btn-primary"><Icon name="phone" class="size-4" /> Call (03) 9720 4400</a>
+        <a href="tel:+61397204400" class="my-4 btn btn-primary"><Icon name="phone" class="size-4" /> Call (03) 9720 4400</a>
       </div>
     </nav>
   {/if}

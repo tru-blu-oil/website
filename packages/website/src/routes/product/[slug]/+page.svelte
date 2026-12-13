@@ -56,10 +56,7 @@
           {#if image}
             <img src={image} alt={p.name} class="max-h-full w-auto object-contain drop-shadow-xl" />
           {:else}
-            <div class="text-center text-slate-400">
-              <Icon name="flask" class="mx-auto size-16" />
-              <p class="mt-3 text-sm">Image coming soon</p>
-            </div>
+            <Icon name="flask" class="size-16 text-slate-400" />
           {/if}
         </div>
       </div>

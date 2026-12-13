@@ -22,7 +22,7 @@
 
 <svelte:head><title>Toll Blending – Tru Blu Oil</title></svelte:head>
 
-<PageHeader title="Toll blending and private label" eyebrow="Toll blending" crumbs={[{ label: 'Toll Blending' }]}>
+<PageHeader title="Toll blending" eyebrow="Services" crumbs={[{ label: 'Toll Blending' }]}>
   <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">
     Tailor-made lubricants, blended to your needs, with the largest blending capacity of any independent lubricant manufacturer in Australia.
   </p>

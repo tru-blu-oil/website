@@ -33,8 +33,9 @@
 @utility eyebrow {
   @apply font-display text-xs font-semibold tracking-[0.18em] text-navy uppercase;
 }
+/* Buttons fill the width on phones (easier to tap, and stack neatly), and size to fit from tablet up. */
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-semibold transition;
+  @apply inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-semibold transition sm:w-auto;
 }
 @utility btn-primary {
   @apply bg-accent text-white shadow-sm hover:bg-accent-dark hover:shadow-md;
