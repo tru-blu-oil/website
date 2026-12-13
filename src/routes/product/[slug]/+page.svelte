@@ -2,10 +2,10 @@
 	import { resolve } from '$app/paths';
 	import {
 		categoryBanner,
-		categoryPath,
-		md,
+		placePath,
 		productDocuments,
-		productImage
+		productImage,
+		productPlace
 	} from '#lib/content.ts';
 	import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
 	import PageHero from '#lib/components/PageHero.svelte';
@@ -13,21 +13,30 @@
 
 	let { data }: PageProps = $props();
 	const p = $derived(data.product);
-	const home = $derived(p.categories[0]);
+	const place = $derived(productPlace(p));
 	const crumbs = $derived([
 		{ href: resolve('/products'), label: 'Products' },
-		...categoryPath(home).map((x) => ({
-			href: resolve('/category/[slug]', { slug: x.slug }),
-			label: x.name
-		})),
+		...(place
+			? [
+					{ category: place.category },
+					place.sub && { category: place.category, sub: place.sub },
+					place.spec && place
+				]
+					.filter((x) => !!x)
+					.map((x) => ({
+						href: resolve('/products/[...path]', { path: placePath(x) }),
+						label: (x.spec ?? x.sub ?? x.category).name
+					}))
+			: []),
 		{ label: p.name }
 	]);
+	// Content comes from our own CMS (admin-only), so its HTML is rendered as-is.
 	const sections = $derived(
 		[
 			['Product Description', p.description],
 			['Applications', p.applications],
 			['Benefits', p.benefits],
-			['Specifications', p.specifications],
+			['Specifications', p.spec_details],
 			['Packaging', p.packaging]
 		].filter(([, body]) => body) as [string, string][]
 	);
@@ -37,16 +46,16 @@
 
 <svelte:head><title>{p.name} – Tru Blu Oil</title></svelte:head>
 
-<PageHero title={p.name} image={home ? categoryBanner(home) : undefined} />
+<PageHero title={p.name} image={categoryBanner(place?.category)} />
 <Breadcrumbs items={crumbs} />
 
 <article class="mx-auto grid max-w-7xl gap-10 px-4 py-6 sm:px-8 lg:grid-cols-[1fr_18rem]">
 	<div class="prose-tb">
 		{#each sections as [title, body] (title)}
 			<h2>{title}</h2>
-			{@html md(body)}
+			{@html body}
 		{/each}
-		{@html md(p.more)}
+		{#if p.more}{@html p.more}{/if}
 	</div>
 
 	<aside class="space-y-6 lg:pt-8">

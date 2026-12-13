@@ -5,9 +5,9 @@
 	import Tiles from '#lib/components/Tiles.svelte';
 
 	const items = topCategories().map((c) => ({
-		href: resolve('/category/[slug]', { slug: c.slug }),
+		href: resolve('/products/[...path]', { path: c.slug }),
 		label: c.name,
-		image: categoryBanner(c.slug)
+		image: categoryBanner(c)
 	}));
 </script>
 

@@ -9,14 +9,14 @@ npm run dev
 
 ## Where things live
 
-| What                      | Where                                                    |
-| ------------------------- | -------------------------------------------------------- |
-| Product and category data | `content/products.json`, `content/categories.json`       |
-| Product image             | `content/products/<code>.png` (or `.jpg`, `.webp`)       |
-| Safety data sheet         | `content/products/<code>.pdf`                            |
-| Other product PDFs        | `content/products/<code>--<label>.pdf` (e.g. `--flyer`)  |
-| Category banner           | `content/categories/<slug>.jpg` (inherits from parent)   |
-| Site images               | `content/site/logo.png`, `hero.jpg`, `card-products.jpg` |
+| What               | Where                                                        |
+| ------------------ | ------------------------------------------------------------ |
+| Product data       | `content/*.json` (one file per table, see Data model)        |
+| Product image      | `content/products/<code>.png` (or `.jpg`, `.webp`)           |
+| Safety data sheet  | `content/products/<code>.pdf`                                |
+| Other product PDFs | `content/products/<code>--<label>.pdf` (e.g. `--flyer`)      |
+| Category banner    | `content/categories/<slug>.jpg` (used by all pages under it) |
+| Site images        | `content/site/logo.png`, `hero.jpg`, `card-products.jpg`     |
 
 Files are picked up automatically by name: add `ABC-123.pdf` and product `ABC-123` gets a
 download link on its next build. No CMS change is needed.
@@ -51,10 +51,25 @@ Then add the new field to `scripts/cms.js` and `src/lib/content.ts`.
 
 ### Data model
 
-- **categories**: `slug` (key, URL), `name`, `parent` (nests categories), `sort`, `intro` (markdown).
-- **products**: `code` (key, file names), `name`, `slug` (URL), markdown sections `description`,
-  `applications`, `benefits`, `specifications`, `packaging`, plus `more` for any other
-  `## Heading` sections. A product can be listed in many categories.
+Five tables. All long text fields use Directus's WYSIWYG editor and are stored as HTML.
+
+- **categories**: top level on the Products page (Automotive, Marine...). `slug` (key, URL), `name`,
+  `sort`, `intro`.
+- **sub_categories**: the next level down (Petrol Engine Oil, Diesel Engine Oil...). `slug`, `name`,
+  `sort`, `intro`.
+- **specifications**: a product series or range (SX MAX SN/CF Series...). `slug`, `name`, `sort`,
+  `description`. No image or SDS.
+- **products**: `code` (key, file names), `name`, `slug` (URL), and the sections `description`,
+  `applications`, `benefits`, `spec_details` (shown as "Specifications"), `packaging`, `more`.
+- **product_matrix**: where things are listed. Each row has a `category` and optionally a
+  `sub_category`, `specification` and `product`. A product listed in three industries has three
+  rows. A row without a product just makes a sub category or specification appear (e.g. one with
+  no products yet). Products and specifications can also sit directly under a category.
+
+Pages follow the matrix: `/products/<category>/<sub-category>/<specification>`, and each
+product is at `/product/<slug>`. A product's breadcrumbs use its first matrix row.
+
+In Directus, a product's **Listed in** field shows and edits its matrix rows.
 
 The initial data was imported from the old WordPress site. Product codes were taken from the SDS
 file names where possible. Otherwise they were made from the product name, and these should be

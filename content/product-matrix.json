@@ -1,0 +1,1273 @@
+[
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "08-088"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "08-088"
+	},
+	{
+		"category": "garden-care",
+		"product": "08-088"
+	},
+	{
+		"category": "speciality",
+		"product": "08-088"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "4-stroke-mower-oil",
+		"product": "08-156"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "transmission-fluid",
+		"product": "08-573"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "transmission-fluid",
+		"product": "08-572"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "transmission-fluid",
+		"product": "08-064"
+	},
+	{
+		"category": "transport-sector",
+		"product": "08-570-2"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-190"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-190"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-190"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "agritrans-utto",
+		"product": "AGRITRANS-GL-4-UTTO-10W30"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "agritrans-utto",
+		"product": "08-050"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "08-093"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "08-093"
+	},
+	{
+		"category": "grease",
+		"product": "BENTONITE"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "degreasers",
+		"product": "08-629"
+	},
+	{
+		"category": "timber",
+		"sub_category": "log-end-sealer",
+		"product": "BIODEGRADABLE-LOG-END-SEALER"
+	},
+	{
+		"category": "timber",
+		"sub_category": "saw-blade-oil",
+		"product": "BIODEGRADABLE-SAW-BLADE-OIL"
+	},
+	{
+		"category": "marine",
+		"sub_category": "stern-tube-oil",
+		"product": "BIODEGRADABLE-STERN-TUBE-220"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "transmission-fluid",
+		"product": "05-058"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-100"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "chain-and-bar-oil",
+		"product": "08-099"
+	},
+	{
+		"category": "timber",
+		"sub_category": "chain-and-bar-oil",
+		"product": "08-099"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-HEAVY-DUTY-ISO-320"
+	},
+	{
+		"category": "timber",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-HEAVY-DUTY-ISO-320"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-HEAVY-ISO-150"
+	},
+	{
+		"category": "timber",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-HEAVY-ISO-150"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-OIL-220"
+	},
+	{
+		"category": "timber",
+		"sub_category": "chain-and-bar-oil",
+		"product": "CHAIN-AND-BAR-OIL-220"
+	},
+	{
+		"category": "speciality",
+		"product": "08-123"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"product": "COMPROIL"
+	},
+	{
+		"category": "grease",
+		"product": "COPPER-ANTI-SEIZE"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-000-2"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "DEL150.T"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-000-3"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-000-4"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-000-5"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-000"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "DELTA-INDUSTRIAL-GEAR-OIL-ISO-680"
+	},
+	{
+		"category": "speciality",
+		"product": "08-146"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "industrial-gear-oil",
+		"product": "08-178"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "DIESEL-FUEL-CONDITIONER"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "DIESEL-FUEL-CONDITIONER"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "DIESEL-FUEL-CONDITIONER"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "DIESEL-FUEL-CONDITIONER"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "final-drive-and-axle-oils",
+		"product": "08-177"
+	},
+	{
+		"category": "mining-and-construction",
+		"product": "08-177"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-100-TO-320"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-100-TO-320"
+	},
+	{
+		"category": "timber",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-100-TO-320"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-32-TO-68"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-32-TO-68"
+	},
+	{
+		"category": "timber",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-32-TO-68"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-5-TO-22"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-5-TO-22"
+	},
+	{
+		"category": "timber",
+		"sub_category": "hydraulic-oil",
+		"product": "DURO-5-TO-22"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-el-hydraulic-oil",
+		"product": "DURO-EL-HYDRAULIC-OIL-ISO-32"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-el-hydraulic-oil",
+		"product": "DUROEL46.T"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-el-hydraulic-oil",
+		"product": "DUROEL68.T"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-hvi-hi-temp-hydraulic-oil",
+		"product": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-100"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-hvi-hi-temp-hydraulic-oil",
+		"product": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-32"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-hvi-hi-temp-hydraulic-oil",
+		"product": "DURO-HVI-HI-TEMP-HYDRAULIC-OIL-ISO-46"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-hvi-hi-temp-hydraulic-oil",
+		"product": "DUROHVI68.T"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "08-304"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "DURO-ULTRA-HYDRAULIC-OIL-ISO-150"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "08-301"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "DURO-ULTRA-HYDRAULIC-OIL-ISO-320"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "08-302"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-ultra-hydraulic-oil",
+		"product": "08-068"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "duro-zinc-free-hydraulic-oil",
+		"product": "DURO-ZF-HYDRAULIC-OIL"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "08-024"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "08-024"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "biodegradable-hydraulic-oil",
+		"product": "ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-46"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "biodegradable-hydraulic-oil",
+		"product": "ENVIROL-DURO-BIO-DEGRADABLE-HYDRAULIC-OIL-HVI-ISO-68"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "coolant",
+		"product": "08-090"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "coolant",
+		"product": "COOL50.RED"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "farmall-stou",
+		"specification": "farmall-stou-series",
+		"product": "08-052"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "farmall-stou",
+		"specification": "farmall-stou-series",
+		"product": "08-052-2"
+	},
+	{
+		"category": "garden-care",
+		"product": "FILTER-OIL"
+	},
+	{
+		"category": "grease",
+		"product": "08-563"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "food-grade-hydraulic-oil",
+		"product": "08-547"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "08-022"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "08-022"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "BF.T"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "BF.T"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-505"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-505"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "08-505"
+	},
+	{
+		"category": "hydraulic-oil",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "GLYCOSAFE-HYDRAULIC-FLUID"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "GLYCOSAFE-HYDRAULIC-FLUID"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "fire-resistant-hydraulic-fluid",
+		"product": "GLYCOSAFE-HYDRAULIC-FLUID"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hammer-oil",
+		"product": "HAMMER-OIL-320-WITH-MOLY"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hammer-oil",
+		"product": "HAMMER-OIL-320-WITHOUT-MOLY"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "hammer-oil",
+		"product": "HAMMER-OIL-460-WITHOUT-MOLY"
+	},
+	{
+		"category": "speciality",
+		"product": "08-116"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "diesel-generators",
+		"product": "HEAVY-HAUL-204009-5"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "locomotive-engine-oil",
+		"product": "HEAVY-HAUL-204009-5"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "diesel-generators",
+		"product": "HEAVY-HAUL-204013"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "locomotive-engine-oil",
+		"product": "HEAVY-HAUL-204013"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "locomotive-engine-oil",
+		"product": "HEAVY-HAUL-4009-1"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "diesel-generators",
+		"product": "HEAVY-HAUL-4013"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "locomotive-engine-oil",
+		"product": "HEAVY-HAUL-4013"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "diesel-generators",
+		"product": "HEAVY-HAUL-4013-6"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "locomotive-engine-oil",
+		"product": "HEAVY-HAUL-4013-6"
+	},
+	{
+		"category": "grease",
+		"product": "HI-MELT-2"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-100"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-150"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-22"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "08-114"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-32"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-320"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-46"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "machine-oil",
+		"product": "INDO-MACHINE-OIL-ISO-68"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"product": "KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-32"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"product": "KELCOMP-N-REFRIGERATION-COMPRESSOR-OIL-ISO-68"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "metal-working-lube",
+		"specification": "soluble-cutting-oil",
+		"product": "KOOLKUT-EP-II"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "metal-working-lube",
+		"specification": "soluble-cutting-oil",
+		"product": "08-136"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "metal-working-lube",
+		"specification": "neat-cutting-oil",
+		"product": "08-029"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "metal-working-lube",
+		"specification": "neat-cutting-oil",
+		"product": "KWIKKUT-33-ISO-46"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "metal-working-lube",
+		"specification": "neat-cutting-oil",
+		"product": "KWIKKUT-III-ISO-22"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "gas-generators",
+		"product": "08-035A"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "gas-generators",
+		"product": "LA-GAS-CF-15W40"
+	},
+	{
+		"category": "timber",
+		"sub_category": "log-end-sealer",
+		"product": "08-196"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "4-stroke-mower-oil",
+		"product": "08-550"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "4-stroke-mower-oil",
+		"product": "MOWER-OIL-SAE-30-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "transmission-fluid",
+		"product": "08-570"
+	},
+	{
+		"category": "marine",
+		"sub_category": "ob40",
+		"product": "08-555"
+	},
+	{
+		"category": "marine",
+		"sub_category": "ob40",
+		"product": "08-049"
+	},
+	{
+		"category": "marine",
+		"sub_category": "ob40",
+		"product": "OB40-STROKER"
+	},
+	{
+		"category": "marine",
+		"sub_category": "gear-oil",
+		"product": "08-069"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "OIL-STABILISER-T-O-S"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "OIL-STABILISER-T-O-S"
+	},
+	{
+		"category": "marine",
+		"product": "08-078"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-GEAR-OIL-GL4-75W80"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "08-070"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "08-072"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-GEAR-OIL-GL5-75W90"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "08-569"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "gear-oil",
+		"product": "08-569"
+	},
+	{
+		"category": "agriculture",
+		"product": "08-569"
+	},
+	{
+		"category": "mining-and-construction",
+		"product": "08-569"
+	},
+	{
+		"category": "timber",
+		"product": "08-569"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-GEAR-OIL-GL5-80W90"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-GEAR-OIL-GL5-85W140"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "gear-oil",
+		"product": "RX-GEAR-OIL-GL5-85W140"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-LIMITED-SLIP-GL5-LS140"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "gear-and-diff-oil",
+		"product": "RX-LIMITED-SLIP-GL5-LS90"
+	},
+	{
+		"category": "marine",
+		"sub_category": "gear-oil",
+		"product": "08-076"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "vacuum-pump-oil",
+		"product": "08-117"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"product": "08-186"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"product": "ROCK-DRILL-OIL-ISO-150"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"product": "ROCK-DRILL-OIL-ISO-320"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"product": "ROCK-DRILL-OIL-ISO-320-WITH-MOLY"
+	},
+	{
+		"category": "marine",
+		"sub_category": "trunk-piston-engine-oil",
+		"specification": "stroker-tpe-15-series"
+	},
+	{
+		"category": "marine",
+		"sub_category": "trunk-piston-engine-oil",
+		"specification": "stroker-tpe-30-series"
+	},
+	{
+		"category": "marine",
+		"sub_category": "trunk-piston-engine-oil",
+		"product": "STROKER-TPE-4012F"
+	},
+	{
+		"category": "marine",
+		"sub_category": "trunk-piston-engine-oil",
+		"product": "STROKER-TPE-4030F"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"product": "SN.530.C3.SYN-2"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"product": "SN.530.C3.SYN"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sl-cf-series"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sm-cf-series"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "SN.020.SYN"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "08-552"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "SX-MAX-SN-CF-10W30"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "08-564-2"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "08-630"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "08-564-3"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "petrol-engine-oil",
+		"specification": "sx-max-sn-cf-series",
+		"product": "08-565"
+	},
+	{
+		"category": "grease",
+		"product": "SEMI-FLUID-GREASE"
+	},
+	{
+		"category": "speciality",
+		"product": "STEAM-CYLINDER-OIL"
+	},
+	{
+		"category": "marine",
+		"sub_category": "stern-tube-oil",
+		"product": "STROKER-MARINE-STERN-TUBE-OIL"
+	},
+	{
+		"category": "garden-care",
+		"product": "SL.550.SYN"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "final-drive-and-axle-oils",
+		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "powershift-transmission-fluid-t-o-4",
+		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+	},
+	{
+		"category": "timber",
+		"sub_category": "transmission-fluid-t-0-4",
+		"specification": "t-o-4-trans-shift-cat-full-synthetic-series"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "powershift-transmission-fluid-t-o-4",
+		"product": "T-O-4-TRANS-SHIFT-10-30-50-60"
+	},
+	{
+		"category": "timber",
+		"sub_category": "transmission-fluid-t-0-4",
+		"product": "T-O-4-TRANS-SHIFT-10-30-50-60"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "final-drive-and-axle-oils",
+		"product": "AG10WTO4.T"
+	},
+	{
+		"category": "speciality",
+		"sub_category": "degreasers",
+		"product": "08-142"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "2-stroke-oil",
+		"product": "08-628"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "2-stroke-oil",
+		"product": "08-732"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "2-stroke-oil",
+		"product": "TS40-FD-PROSYN-2-STROKE"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "2-stroke-oil",
+		"product": "08-157"
+	},
+	{
+		"category": "garden-care",
+		"sub_category": "2-stroke-oil",
+		"product": "08-731"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"product": "T100.T"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "way-lubricants",
+		"product": "08-122"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "THERMINOL-55"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "THERMINOL-59"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "08-197"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "THERMINOL-VP-1"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "heat-transfer-fluid",
+		"product": "THERMINOL-XP"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "powershift-transmission-fluid-t-o-4",
+		"product": "TRANS-DRIVE-T-O-4-80W110"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"specification": "biodegradable-rock-drill-oil",
+		"product": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-150"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "rock-drill-oil",
+		"specification": "biodegradable-rock-drill-oil",
+		"product": "TRU-BLU-ENVIROL-BIODEGRADABLE-ROCK-DRILL-OIL-ISO-320"
+	},
+	{
+		"category": "grease",
+		"product": "08-151"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "gear-oil",
+		"product": "08-615"
+	},
+	{
+		"category": "timber",
+		"sub_category": "saw-blade-oil",
+		"product": "08-057"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "compressor-oil",
+		"product": "08-109"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "08-354"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "08-108"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "08-355"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "08-351"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "TURCOM-COMPRESSOR-OIL-ISO-46"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"specification": "turcom-compressor-oil",
+		"product": "08-353"
+	},
+	{
+		"category": "manufacturing-industrial",
+		"sub_category": "compressor-oil",
+		"product": "08-189"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "compressor-oil",
+		"product": "08-189"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "turbine-fluid",
+		"product": "08-557"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "turbine-fluid",
+		"product": "08-187"
+	},
+	{
+		"category": "refining-and-power-generation",
+		"sub_category": "turbine-fluid",
+		"product": "08-188"
+	},
+	{
+		"category": "speciality",
+		"specification": "turcom-turbine-oil-series"
+	},
+	{
+		"category": "grease",
+		"product": "UHTEP-MULTI-PURPOSE-SUMMER-GREASE"
+	},
+	{
+		"category": "grease",
+		"product": "UHTEP-MULTI-PURPOSE-WINTER-GREASE"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-038"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-038"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"specification": "uni-b-cd-extra-series"
+	},
+	{
+		"category": "marine",
+		"sub_category": "4-stroke-mono-grade-oil",
+		"specification": "uni-b-cd-extra-series"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"specification": "uni-b-cd-extra-series"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "diesel-engine-oil",
+		"product": "CF2.SAE40.T"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-027"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-027"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-027"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-031"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-031"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-031"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-031"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-032"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-032"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-032"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "CI4.1540"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "CI4.1540"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "CI4.1540"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "CI4.1540"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "08-037"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "diesel-engine-oil",
+		"product": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "diesel-engine-oil",
+		"product": "CJ4.1540"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "CJ4.1540"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "diesel-engine-oil",
+		"product": "CJ4.1540"
+	},
+	{
+		"category": "mining-and-construction",
+		"sub_category": "diesel-engine-oil",
+		"product": "CJ4.1540"
+	},
+	{
+		"category": "timber",
+		"sub_category": "diesel-engine-oil",
+		"product": "CJ4.1540"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "diesel-engine-oil",
+		"product": "CK4.1540"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "diesel-engine-oil",
+		"product": "CK4.1540"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "diesel-engine-oil",
+		"product": "CF.SAE40"
+	},
+	{
+		"category": "automotive",
+		"sub_category": "other-automotive",
+		"product": "08-085"
+	},
+	{
+		"category": "transport-sector",
+		"sub_category": "other-automotive",
+		"product": "08-085"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "vacuum-pump-oil",
+		"product": "08-117-2"
+	},
+	{
+		"category": "agriculture",
+		"sub_category": "vacuum-pump-oil",
+		"product": "08-117-3"
+	},
+	{
+		"category": "grease",
+		"product": "08-098"
+	},
+	{
+		"category": "grease",
+		"product": "XPM-GREASE"
+	},
+	{
+		"category": "grease",
+		"product": "08-638"
+	}
+]

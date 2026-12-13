@@ -1,0 +1,223 @@
+[
+	{
+		"slug": "petrol-engine-oil",
+		"name": "Petrol Engine Oil",
+		"sort": 1
+	},
+	{
+		"slug": "diesel-engine-oil",
+		"name": "Diesel Engine Oil",
+		"sort": 2
+	},
+	{
+		"slug": "transmission-fluid",
+		"name": "Transmission Fluid",
+		"sort": 3
+	},
+	{
+		"slug": "gear-and-diff-oil",
+		"name": "Gear & Diff Oil",
+		"sort": 4
+	},
+	{
+		"slug": "coolant",
+		"name": "Coolant",
+		"sort": 5
+	},
+	{
+		"slug": "other-automotive",
+		"name": "Other Automotive",
+		"sort": 6
+	},
+	{
+		"slug": "gear-oil",
+		"name": "Gear Oil",
+		"sort": 7
+	},
+	{
+		"slug": "final-drive-and-axle-oils",
+		"name": "Final Drive and Axle Oils",
+		"sort": 8
+	},
+	{
+		"slug": "duro-el-hydraulic-oil",
+		"name": "Duro EL Hydraulic Oil",
+		"sort": 9
+	},
+	{
+		"slug": "duro-ultra-hydraulic-oil",
+		"name": "Duro Ultra Hydraulic Oil",
+		"sort": 10
+	},
+	{
+		"slug": "duro-hvi-hi-temp-hydraulic-oil",
+		"name": "Duro HVI Hi-Temp Hydraulic Oil",
+		"sort": 11
+	},
+	{
+		"slug": "duro-zinc-free-hydraulic-oil",
+		"name": "Duro Zinc Free Hydraulic Oil",
+		"sort": 12
+	},
+	{
+		"slug": "biodegradable-hydraulic-oil",
+		"name": "Biodegradable Hydraulic Oil",
+		"sort": 13
+	},
+	{
+		"slug": "fire-resistant-hydraulic-fluid",
+		"name": "Fire Resistant Hydraulic Fluid",
+		"sort": 14
+	},
+	{
+		"slug": "food-grade-hydraulic-oil",
+		"name": "Food Grade Hydraulic Oil",
+		"sort": 15
+	},
+	{
+		"slug": "compressor-oil",
+		"name": "Compressor Oil",
+		"sort": 16
+	},
+	{
+		"slug": "industrial-gear-oil",
+		"name": "Industrial Gear Oil",
+		"sort": 17
+	},
+	{
+		"slug": "machine-oil",
+		"name": "Machine Oil",
+		"sort": 18
+	},
+	{
+		"slug": "metal-working-lube",
+		"name": "Metal Working Lube",
+		"sort": 19
+	},
+	{
+		"slug": "way-lubricants",
+		"name": "Way Lubricants",
+		"sort": 20
+	},
+	{
+		"slug": "agritrans-utto",
+		"name": "Agritrans UTTO",
+		"sort": 21
+	},
+	{
+		"slug": "hydraulic-oil",
+		"name": "Hydraulic Oil",
+		"sort": 22
+	},
+	{
+		"slug": "vacuum-pump-oil",
+		"name": "Vacuum Pump Oil",
+		"sort": 23
+	},
+	{
+		"slug": "farmall-stou",
+		"name": "Farmall STOU",
+		"sort": 24
+	},
+	{
+		"slug": "ob40",
+		"name": "OB40",
+		"sort": 25
+	},
+	{
+		"slug": "4-stroke-mono-grade-oil",
+		"name": "4 Stroke Mono Grade Oil",
+		"sort": 26
+	},
+	{
+		"slug": "trunk-piston-engine-oil",
+		"name": "Trunk Piston Engine Oil",
+		"sort": 27
+	},
+	{
+		"slug": "stern-tube-oil",
+		"name": "Stern Tube Oil",
+		"sort": 28
+	},
+	{
+		"slug": "chain-and-bar-oil",
+		"name": "Chain & Bar Oil",
+		"sort": 29
+	},
+	{
+		"slug": "2-stroke-oil",
+		"name": "2 Stroke Oil",
+		"sort": 30
+	},
+	{
+		"slug": "4-stroke-mower-oil",
+		"name": "4 Stroke Mower Oil",
+		"sort": 31
+	},
+	{
+		"slug": "diesel-generators",
+		"name": "Diesel Generators",
+		"sort": 32
+	},
+	{
+		"slug": "turbine-fluid",
+		"name": "Turbine Fluid",
+		"sort": 33
+	},
+	{
+		"slug": "gas-generators",
+		"name": "Gas Generators",
+		"sort": 34
+	},
+	{
+		"slug": "heat-transfer-fluid",
+		"name": "Heat Transfer Fluid",
+		"sort": 35
+	},
+	{
+		"slug": "fyrquel-gt",
+		"name": "Fyrquel GT",
+		"sort": 36,
+		"intro": "<p><strong>Fyrquel ® GT</strong> is a premium ISO 32 viscosity grade fire resistant synthetic phosphate ester turbine lubricant used in:</p>\n<ul>\n<li>Large frame industrial gas turbine bearing lubrication;</li>\n<li>Centrifugal compressor bearing lubrication;</li>\n<li>Steam isolation valves; and</li>\n<li>Plant hydraulics</li>\n</ul>\n<p><strong>Fyrquel ® GT</strong> is formulated with synthetic butylated triphenyl phosphates to provide:</p>\n<ul>\n<li>Self Extinguishing fire resistant properties;</li>\n<li>Superior oxidation and thermal stability;</li>\n<li>Good hydrolytic stability;</li>\n<li>Excellent lubrication properties; and</li>\n<li>Biodegradable fluid</li>\n</ul>\n<p><strong>Fyrquel ®</strong> fluids are self extinguishing, non-aqueous hydrualic fluids that do not support their own combustion. This self extinguishing property exceeds the limits established for “Less Hazardous Hydraulic Fluids” and incorporates phosphate esters’ unique true self extinguishing property easily proven by simple flame and wick tests. Fyrquel fire resistant fluids reduce the risk of catatrophic fires.</p>\n<p>For more information on this product or any other products in the Fyrquel ® range please contact our sales team on +61 3 9720 4400.</p>"
+	},
+	{
+		"slug": "powershift-transmission-fluid-t-o-4",
+		"name": "Powershift Transmission Fluid T.O.4",
+		"sort": 37
+	},
+	{
+		"slug": "rock-drill-oil",
+		"name": "Rock Drill Oil",
+		"sort": 38
+	},
+	{
+		"slug": "hammer-oil",
+		"name": "Hammer Oil",
+		"sort": 39
+	},
+	{
+		"slug": "saw-blade-oil",
+		"name": "Saw Blade Oil",
+		"sort": 40
+	},
+	{
+		"slug": "log-end-sealer",
+		"name": "Log End Sealer",
+		"sort": 41
+	},
+	{
+		"slug": "transmission-fluid-t-0-4",
+		"name": "Transmission Fluid T.0.4",
+		"sort": 42
+	},
+	{
+		"slug": "degreasers",
+		"name": "Degreasers",
+		"sort": 43
+	},
+	{
+		"slug": "locomotive-engine-oil",
+		"name": "Locomotive Engine Oil",
+		"sort": 44
+	}
+]

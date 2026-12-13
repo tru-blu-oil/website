@@ -5,426 +5,58 @@
 		"sort": 1
 	},
 	{
-		"slug": "petrol-engine-oil",
-		"name": "Petrol Engine Oil",
-		"parent": "automotive",
-		"sort": 2
-	},
-	{
-		"slug": "diesel-engine-oil",
-		"name": "Diesel Engine Oil",
-		"parent": "automotive",
-		"sort": 3
-	},
-	{
-		"slug": "transmission-fluid",
-		"name": "Transmission Fluid",
-		"parent": "automotive",
-		"sort": 4
-	},
-	{
-		"slug": "gear-diff-oil",
-		"name": "Gear & Diff Oil",
-		"parent": "automotive",
-		"sort": 5
-	},
-	{
-		"slug": "coolant",
-		"name": "Coolant",
-		"parent": "automotive",
-		"sort": 6
-	},
-	{
-		"slug": "other-automotive",
-		"name": "Other Automotive",
-		"parent": "automotive",
-		"sort": 7
-	},
-	{
 		"slug": "transport-sector",
 		"name": "Transport Sector",
-		"sort": 8
-	},
-	{
-		"slug": "transport-diesel-engine-oil",
-		"name": "Transport Diesel Engine Oil",
-		"parent": "transport-sector",
-		"sort": 9
-	},
-	{
-		"slug": "transport-gear-oil",
-		"name": "Transport Gear Oil",
-		"parent": "transport-sector",
-		"sort": 10
-	},
-	{
-		"slug": "final-drive-and-axle-oils",
-		"name": "Final Drive and Axle Oils",
-		"parent": "transport-sector",
-		"sort": 11
-	},
-	{
-		"slug": "transport-other-automotive",
-		"name": "Transport Other Automotive",
-		"parent": "transport-sector",
-		"sort": 12
+		"sort": 2
 	},
 	{
 		"slug": "hydraulic-oil",
 		"name": "Hydraulic Oil",
-		"sort": 13
-	},
-	{
-		"slug": "duro-el-hydraulic-oil",
-		"name": "Duro EL Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 14
-	},
-	{
-		"slug": "duro-ultra-hydraulic-oil-2",
-		"name": "Duro Ultra Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 15
-	},
-	{
-		"slug": "duro-hvi-hi-temp-hydraulic-oil",
-		"name": "Duro HVI Hi-Temp Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 16
-	},
-	{
-		"slug": "duro-zinc-free-hydraulic-oil",
-		"name": "Duro Zinc Free Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 17
-	},
-	{
-		"slug": "biodegradable-hydraulic-oil",
-		"name": "Biodegradable Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 18
-	},
-	{
-		"slug": "fire-resistant-hydraulic-fluid",
-		"name": "Fire Resistant Hydraulic Fluid",
-		"parent": "hydraulic-oil",
-		"sort": 19
-	},
-	{
-		"slug": "food-grade-hydraulic-oil",
-		"name": "Food Grade Hydraulic Oil",
-		"parent": "hydraulic-oil",
-		"sort": 20
+		"sort": 3
 	},
 	{
 		"slug": "manufacturing-industrial",
 		"name": "Manufacturing & Industrial Oil",
-		"sort": 21
-	},
-	{
-		"slug": "compressor-oil",
-		"name": "Manufacturing & Industrial Compressor Oil",
-		"parent": "manufacturing-industrial",
-		"sort": 22
-	},
-	{
-		"slug": "turcom-compressor-oil",
-		"name": "Turcom Compressor Oil",
-		"parent": "compressor-oil",
-		"sort": 23
-	},
-	{
-		"slug": "industrial-gear-oil",
-		"name": "Industrial Gear Oil",
-		"parent": "manufacturing-industrial",
-		"sort": 24
-	},
-	{
-		"slug": "machine-oil",
-		"name": "Machine Oil",
-		"parent": "manufacturing-industrial",
-		"sort": 25
-	},
-	{
-		"slug": "metal-working-lube",
-		"name": "Metal Working Lube",
-		"parent": "manufacturing-industrial",
-		"sort": 26
-	},
-	{
-		"slug": "neat-cutting-oil",
-		"name": "Neat Cutting Oil",
-		"parent": "metal-working-lube",
-		"sort": 27
-	},
-	{
-		"slug": "soluble-cutting-oil",
-		"name": "Soluble Cutting Oil",
-		"parent": "metal-working-lube",
-		"sort": 28
-	},
-	{
-		"slug": "manufacturing-way-lubricants",
-		"name": "Way Lubricants",
-		"parent": "manufacturing-industrial",
-		"sort": 29
+		"sort": 4
 	},
 	{
 		"slug": "agriculture",
 		"name": "Agriculture",
-		"sort": 30
-	},
-	{
-		"slug": "agriculture-diesel-engine-oil",
-		"name": "Agriculture Diesel Engine Oil",
-		"parent": "agriculture",
-		"sort": 31
-	},
-	{
-		"slug": "agritrans-utto",
-		"name": "Agritrans UTTO",
-		"parent": "agriculture",
-		"sort": 32
-	},
-	{
-		"slug": "agriculture-hydraulic-oil",
-		"name": "Agriculture Hydraulic Oil",
-		"parent": "agriculture",
-		"sort": 33
-	},
-	{
-		"slug": "vacuum-pump-oil",
-		"name": "Vacuum Pump Oil",
-		"parent": "agriculture",
-		"sort": 34
-	},
-	{
-		"slug": "farmall-stou",
-		"name": "Farmall STOU",
-		"parent": "agriculture",
-		"sort": 35
+		"sort": 5
 	},
 	{
 		"slug": "marine",
 		"name": "Marine",
-		"sort": 36
-	},
-	{
-		"slug": "ob40",
-		"name": "OB40",
-		"parent": "marine",
-		"sort": 37
-	},
-	{
-		"slug": "4-stroke-mono-grade-oil",
-		"name": "4 Stroke Mono Grade Oil",
-		"parent": "marine",
-		"sort": 38
-	},
-	{
-		"slug": "trunk-piston-engine-oil",
-		"name": "Trunk Piston Engine Oil",
-		"parent": "marine",
-		"sort": 39
-	},
-	{
-		"slug": "marine-gear-oil",
-		"name": "Marine Gear Oil",
-		"parent": "marine",
-		"sort": 40
-	},
-	{
-		"slug": "stern-tube-oil",
-		"name": "Stern Tube Oil",
-		"parent": "marine",
-		"sort": 41
+		"sort": 6
 	},
 	{
 		"slug": "garden-care",
 		"name": "Garden Care",
-		"sort": 42
-	},
-	{
-		"slug": "garden-chain-and-bar-oil",
-		"name": "Garden Care Chain & Bar Oil",
-		"parent": "garden-care",
-		"sort": 43
-	},
-	{
-		"slug": "2-stroke-oil",
-		"name": "2 Stroke Oil",
-		"parent": "garden-care",
-		"sort": 44
-	},
-	{
-		"slug": "4-stroke-mower-oil",
-		"name": "4 Stroke Mower Oil",
-		"parent": "garden-care",
-		"sort": 45
+		"sort": 7
 	},
 	{
 		"slug": "refining-and-power-generation",
 		"name": "Refining and Power Generation",
-		"sort": 46
-	},
-	{
-		"slug": "diesel-generators",
-		"name": "Diesel Generators",
-		"parent": "refining-and-power-generation",
-		"sort": 47
-	},
-	{
-		"slug": "turbine-fluid",
-		"name": "Turbine Fluid",
-		"parent": "refining-and-power-generation",
-		"sort": 48
-	},
-	{
-		"slug": "gas-generators",
-		"name": "Gas Generators",
-		"parent": "refining-and-power-generation",
-		"sort": 49
-	},
-	{
-		"slug": "heat-transfer-fluid",
-		"name": "Heat Transfer Fluid",
-		"parent": "refining-and-power-generation",
-		"sort": 50
-	},
-	{
-		"slug": "therminol-range",
-		"name": "Therminol Range",
-		"parent": "heat-transfer-fluid",
-		"sort": 51,
-		"intro": "### Therminol\n\n**Therminol 55** is a synthetic heat transfer fluid used in moderate temperature applications. Therminol 55 fluid is designed for use in non-pressurized /low-pressure, indirect heating systems. It delivers efficient, dependable, uniform process heat with no need for high pressures.\n\n**Therminol 59** is a synthetic heat transfer fluid with excellent low temperature pumping characteristics and thermal stability.\n\n**Therminol 66** is the world’s most popular high temperature, liquid phase heat transfer fluid. Therminol 66 is pumpable at low temperatures, and offers high temperature thermal stability.\n\n**Therminol VP-1** heat transfer fluid is an ultra-high temperature synthetic heat transfer fluid designed to meet the demanding requirements of vapor phase systems or liquid phase systems.\n\n**Therminol XP** heat transfer fluid is an extremely pure white mineral oil which provides reliable heat transfer.\n\nTru-Blu Oil supplies the THERMINOL®* range of synthetic heat transfer fluids, manufactured by Eastman Chemical Company through-out Australia.\n\nTherminol heat transfer fluids can meet the operating needs of virtually any heat-using system. Available in various types and operating temperature ranges, all provide superior benefits – economy, efficient operation, minimum maintenance and precise temperature control. In properly designed systems, these heat transfer fluids will perform within their respective temperature ranges for extended periods without breakdown or corrosion.\n\nTo help you choose the right Therminol product for your application please contact our technical sales staff."
-	},
-	{
-		"slug": "fyrquel-gt",
-		"name": "Fyrquel GT",
-		"parent": "refining-and-power-generation",
-		"sort": 52,
-		"intro": "**Fyrquel ® GT** is a premium ISO 32 viscosity grade fire resistant synthetic phosphate ester turbine lubricant used in:\n\n- Large frame industrial gas turbine bearing lubrication;\n- Centrifugal compressor bearing lubrication;\n- Steam isolation valves; and\n- Plant hydraulics\n\n**Fyrquel ® GT** is formulated with synthetic butylated triphenyl phosphates to provide:\n\n- Self Extinguishing fire resistant properties;\n- Superior oxidation and thermal stability;\n- Good hydrolytic stability;\n- Excellent lubrication properties; and\n- Biodegradable fluid\n\n**Fyrquel ®** fluids are self extinguishing, non-aqueous hydrualic fluids that do not support their own combustion. This self extinguishing property exceeds the limits established for “Less Hazardous Hydraulic Fluids” and incorporates phosphate esters’ unique true self extinguishing property easily proven by simple flame and wick tests. Fyrquel fire resistant fluids reduce the risk of catatrophic fires.\n\nFor more information on this product or any other products in the Fyrquel ® range please contact our sales team on +61 3 9720 4400."
-	},
-	{
-		"slug": "refining-fire-resistant-hydraulic-fluid",
-		"name": "Fire Resistant Hydraulic Fluid",
-		"parent": "refining-and-power-generation",
-		"sort": 53
+		"sort": 8
 	},
 	{
 		"slug": "mining-and-construction",
 		"name": "Mining & Construction",
-		"sort": 54
-	},
-	{
-		"slug": "mining-construction-diesel-engine-oil",
-		"name": "Mining & Construction Diesel Engine Oil",
-		"parent": "mining-and-construction",
-		"sort": 55
-	},
-	{
-		"slug": "powershift-transmission-fluid-to4",
-		"name": "Powershift Transmission Fluid T.O.4",
-		"parent": "mining-and-construction",
-		"sort": 56
-	},
-	{
-		"slug": "mining-construction-hydraulic-oil",
-		"name": "Mining & Construction Hydraulic Oil",
-		"parent": "mining-and-construction",
-		"sort": 57
-	},
-	{
-		"slug": "rock-drill-oil",
-		"name": "Rock Drill Oil",
-		"parent": "mining-and-construction",
-		"sort": 58
-	},
-	{
-		"slug": "bio-rock-drill-oil",
-		"name": "Biodegradable Rock Drill Oil",
-		"parent": "rock-drill-oil",
-		"sort": 59
-	},
-	{
-		"slug": "hammer-oil",
-		"name": "Hammer Oil",
-		"parent": "mining-and-construction",
-		"sort": 60
-	},
-	{
-		"slug": "mining-construction-compressor-oil",
-		"name": "Mining & Construction Compressor Oil",
-		"parent": "mining-and-construction",
-		"sort": 61
+		"sort": 9
 	},
 	{
 		"slug": "timber",
 		"name": "Timber",
-		"sort": 62
-	},
-	{
-		"slug": "timber-chain-bar-oil",
-		"name": "Timber Chain & Bar Oil",
-		"parent": "timber",
-		"sort": 63
-	},
-	{
-		"slug": "saw-blade-oil",
-		"name": "Saw Blade Oil",
-		"parent": "timber",
-		"sort": 64
-	},
-	{
-		"slug": "log-end-sealer",
-		"name": "Log End Sealer",
-		"parent": "timber",
-		"sort": 65
-	},
-	{
-		"slug": "timber-diesel-engine-oil",
-		"name": "Timber – Diesel Engine Oil",
-		"parent": "timber",
-		"sort": 66
-	},
-	{
-		"slug": "transmission-fluid-t04",
-		"name": "Transmission Fluid T.0.4",
-		"parent": "timber",
-		"sort": 67
-	},
-	{
-		"slug": "timber-hydraulic-oil",
-		"name": "Timber Hydraulic Oil",
-		"parent": "timber",
-		"sort": 68
+		"sort": 10
 	},
 	{
 		"slug": "speciality",
 		"name": "Speciality",
-		"sort": 69
-	},
-	{
-		"slug": "degreasers",
-		"name": "Degreasers",
-		"parent": "speciality",
-		"sort": 70
-	},
-	{
-		"slug": "speciality-fire-resistant-hydraulic-fluid",
-		"name": "Fire Resistant Hydraulic Fluid",
-		"parent": "speciality",
-		"sort": 71
-	},
-	{
-		"slug": "speciality-locomotive",
-		"name": "Locomotive Engine Oil",
-		"parent": "speciality",
-		"sort": 72
+		"sort": 11
 	},
 	{
 		"slug": "grease",
 		"name": "Grease",
-		"sort": 73
+		"sort": 12
 	}
 ]
