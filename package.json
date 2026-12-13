@@ -7,15 +7,15 @@
 		"dev": "pnpm --filter website dev",
 		"build": "pnpm --filter website build",
 		"preview": "pnpm --filter website preview",
-		"check": "pnpm --filter website check",
+		"check": "pnpm -r check",
 		"lint": "prettier --check .",
 		"format": "prettier --write .",
 		"cms": "pnpm --filter cms run up",
 		"cms:stop": "pnpm --filter cms run stop",
 		"cms:schema": "pnpm --filter cms run schema",
 		"cms:snapshot": "pnpm --filter cms run snapshot",
-		"cms:pull": "pnpm --filter cms run pull",
-		"cms:push": "pnpm --filter cms run push"
+		"cms:pull": "pnpm --filter cms-sync run pull",
+		"cms:push": "pnpm --filter cms-sync run push"
 	},
 	"devDependencies": {
 		"prettier": "^3.10.1",

@@ -6,8 +6,6 @@
 		"up": "docker compose up -d",
 		"stop": "docker compose down",
 		"schema": "docker compose exec -T directus node cli.js schema apply --yes /directus/snapshot.yaml",
-		"snapshot": "docker compose exec -T directus node cli.js schema snapshot --format yaml | sed \"/^version: 1/,\\$!d\" > snapshot.yaml",
-		"pull": "node scripts/sync.js pull",
-		"push": "node scripts/sync.js push"
+		"snapshot": "docker compose exec -T directus node cli.js schema snapshot --format yaml | sed \"/^version: 1/,\\$!d\" > snapshot.yaml"
 	}
 }

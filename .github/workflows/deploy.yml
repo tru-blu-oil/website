@@ -26,6 +26,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm check
       - run: pnpm build
         env:
           BASE_PATH: /${{ github.event.repository.name }}

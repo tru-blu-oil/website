@@ -1,0 +1,14 @@
+{
+	"name": "cms-sync",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"pull": "node src/sync.ts pull",
+		"push": "node src/sync.ts push",
+		"check": "tsc"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.5",
+		"typescript": "^6.0.3"
+	}
+}
