@@ -5,13 +5,6 @@
   "scripts": {
     "build": "pnpm --filter website build",
     "check": "pnpm -r check",
-    "cms": "pnpm --filter cms run up",
-    "cms:pull": "pnpm --filter sync run pull",
-    "cms:push": "pnpm --filter sync run push",
-    "cms:schema": "pnpm --filter cms run schema",
-    "cms:setup": "pnpm --filter cms run setup",
-    "cms:snapshot": "pnpm --filter cms run snapshot",
-    "cms:stop": "pnpm --filter cms run stop",
     "dev": "pnpm --filter website dev",
     "format": "prettier --write .",
     "lint": "prettier --check .",

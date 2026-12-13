@@ -42,7 +42,7 @@
 <!-- The tab keeps the full name ("Other Grease", not "Other") so it makes sense on its own. -->
 <svelte:window onscroll={spy} />
 
-<svelte:head><title>{place.sub?.fullName ?? place.category.fullName} – Tru Blu Oil</title></svelte:head>
+<svelte:head><title>{place.sub ? `${place.sub.name} – ${place.category.name}` : place.category.name} – Tru Blu Oil</title></svelte:head>
 
 <PageHeader {title} eyebrow={place.sub ? place.category.name : 'Industry'} image={categoryBanner(place.category)} {crumbs} />
 
@@ -87,7 +87,7 @@
           <div class="mb-5 flex items-end justify-between gap-4 border-b border-slate-200 pb-3">
             <h2 class="font-display text-xl font-bold">{g.sub.name}</h2>
             <a href={subHref(g.sub.slug)} class="flex shrink-0 items-center gap-1 text-sm font-semibold text-navy hover:gap-2">
-              View <span class="sr-only">{g.sub.fullName}</span>
+              View <span class="sr-only">{g.sub.name}</span>
               <Icon name="arrowRight" class="size-4" />
             </a>
           </div>

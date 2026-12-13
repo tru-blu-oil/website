@@ -1,0 +1,17 @@
+name: Hydraulic Oil
+slug: hydraulic-oil
+subCategories:
+  - name: Duro EL Hydraulic Oil
+    slug: duro-el-hydraulic-oil
+  - name: Duro Ultra Hydraulic Oil
+    slug: duro-ultra-hydraulic-oil
+  - name: Duro HVI Hi-Temp Hydraulic Oil
+    slug: duro-hvi-hi-temp-hydraulic-oil
+  - name: Duro Zinc Free Hydraulic Oil
+    slug: duro-zinc-free-hydraulic-oil
+  - name: Biodegradable Hydraulic Oil
+    slug: biodegradable-hydraulic-oil
+  - name: Fire Resistant Hydraulic Fluid
+    slug: fire-resistant-hydraulic-fluid
+  - name: Food Grade Hydraulic Oil
+    slug: food-grade-hydraulic-oil

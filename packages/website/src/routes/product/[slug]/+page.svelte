@@ -23,7 +23,7 @@
         ['description', 'Description', p.description],
         ['applications', 'Applications', p.applications],
         ['benefits', 'Benefits', p.benefits],
-        ['specifications', 'Specifications', p.spec_details],
+        ['specifications', 'Specifications', p.specDetails],
         ['packaging', 'Packaging', p.packaging],
       ] as const
     ).filter(([, , body]) => body)

@@ -24,8 +24,8 @@ products if they're still sold.
 
 ### Broken downloads on the old site
 
-These product pages link to Safety Data Sheets that return "Page not found" on the old site. Upload
-the PDF on the product in Directus (the MSDS field).
+These product pages link to Safety Data Sheets that return "Page not found" on the old site.
+Add it as `msds.pdf` in the product's folder, `cms/products/<slug>/`.
 
 | Product                           | Code              | Old file                               |
 | --------------------------------- | ----------------- | -------------------------------------- |
