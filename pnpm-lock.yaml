@@ -197,7 +197,7 @@ importers:
 
   packages/cms: {}
 
-  packages/cms-sync:
+  packages/sync:
     devDependencies:
       '@types/node':
         specifier: ^24.19.5

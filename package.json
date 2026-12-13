@@ -14,8 +14,8 @@
 		"cms:stop": "pnpm --filter cms run stop",
 		"cms:schema": "pnpm --filter cms run schema",
 		"cms:snapshot": "pnpm --filter cms run snapshot",
-		"cms:pull": "pnpm --filter cms-sync run pull",
-		"cms:push": "pnpm --filter cms-sync run push"
+		"cms:pull": "pnpm --filter sync run pull",
+		"cms:push": "pnpm --filter sync run push"
 	},
 	"devDependencies": {
 		"prettier": "^3.10.1",

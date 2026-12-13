@@ -1,5 +1,5 @@
 {
-	"name": "cms-sync",
+	"name": "sync",
 	"private": true,
 	"type": "module",
 	"scripts": {

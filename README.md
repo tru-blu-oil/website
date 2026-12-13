@@ -8,11 +8,11 @@ pnpm install
 pnpm dev
 ```
 
-| Folder               | What                                                                                                  |
-| -------------------- | ----------------------------------------------------------------------------------------------------- |
-| `packages/website/`  | The SvelteKit site, and the `content/` it builds from                                                 |
-| `packages/cms/`      | Directus (Docker): schema snapshot, local database and uploads                                        |
-| `packages/cms-sync/` | TypeScript script that syncs Directus with `packages/website/content/` (`pnpm cms:pull` / `cms:push`) |
+| Folder              | What                                                                                                  |
+| ------------------- | ----------------------------------------------------------------------------------------------------- |
+| `packages/website/` | The SvelteKit site, and the `content/` it builds from                                                 |
+| `packages/cms/`     | Directus (Docker): schema snapshot, local database and uploads                                        |
+| `packages/sync/`    | TypeScript script that syncs Directus with `packages/website/content/` (`pnpm cms:pull` / `cms:push`) |
 
 Root scripts: `pnpm dev`, `build`, `preview`, `check` (type-checks every package),
 `pnpm lint` / `format` (Prettier, whole repo), and the `pnpm cms:*` scripts below.
@@ -62,7 +62,7 @@ pnpm cms:stop
 Use it after pulling someone else's changes from git.
 
 If you change fields in Directus, run `pnpm cms:snapshot` and commit `packages/cms/snapshot.yaml`.
-Then add the new field to `packages/cms-sync/src/sync.ts` and `packages/website/src/lib/content.ts`.
+Then add the new field to `packages/sync/src/sync.ts` and `packages/website/src/lib/content.ts`.
 
 ### Data model
 
