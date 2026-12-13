@@ -6,7 +6,7 @@
 //   content/products/<code>.pdf                  safety data sheet
 //   content/products/<code>--<label>.pdf         any other document, e.g. <code>--flyer.pdf
 //   content/categories/<slug>.jpg|png|webp       category banner, also used by everything under it
-//   content/site/<name>.png|jpg|webp             site images: logo, hero, favicon, card-*
+//   content/site/<name>.png|jpg|webp             site images: logo, favicon, titlebar, card-certified, slide-NN
 import categoriesJson from '../../content/categories.json';
 import matrixJson from '../../content/product-matrix.json';
 import productsJson from '../../content/products.json';
@@ -101,7 +101,6 @@ const imageFor = (dir: string, key: string) => filesIn(dir).find((f) => IMAGE.te
 export const siteImage = (name: string) => imageFor('site', name);
 export const productImage = (p: Product) => imageFor('products', p.code);
 export const categoryBanner = (c?: Category) => (c ? imageFor('categories', c.slug) : undefined);
-export const categoryTile = (c: Category) => imageFor('categories', `${c.slug}-tile`);
 /** Home page slider images: content/site/slide-01.jpg, slide-02.jpg … in name order. */
 export const slides = () =>
   filesIn('site')
@@ -118,4 +117,27 @@ export function productDocuments(p: Product) {
       url: f.url,
       label: f.name === sds ? `Material Safety Data Sheet – ${p.name}` : f.name.slice(p.code.length + 2, -4).replace(/[-_]+/g, ' '),
     }));
+}
+
+/** Every place a product is listed, in matrix order. */
+export const productPlaces = (p: Product): Place[] =>
+  matrix
+    .filter((r) => r.product === p.code)
+    .map((r) => resolvePlace([r.category, r.sub_category].filter((s) => s != null)))
+    .filter((x): x is Place => !!x);
+
+/** Products listed directly in a place (a sub category, or a category with no sub category). */
+export const productsIn = (p: Place) => listing(p).flatMap((i) => (i.product ? [i.product] : []));
+
+/** How many distinct products are listed anywhere under a category. */
+export const productCount = (c: Category) => new Set(matrix.filter((r) => r.category === c.slug && r.product).map((r) => r.product)).size;
+
+/** Other products from the product's first place, for "related products". */
+export function relatedProducts(p: Product, limit = 4) {
+  const place = productPlace(p);
+  return place
+    ? productsIn(place)
+        .filter((x) => x.code !== p.code)
+        .slice(0, limit)
+    : [];
 }

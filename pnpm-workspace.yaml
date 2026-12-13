@@ -1,2 +1,4 @@
 packages:
   - packages/*
+  # Backup of the site before the redesign; not part of the workspace.
+  - '!packages/website.bak'

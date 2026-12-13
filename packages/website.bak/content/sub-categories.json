@@ -1,0 +1,222 @@
+[
+	{
+		"slug": "petrol-engine-oil",
+		"name": "Petrol Engine Oil",
+		"sort_order": 100
+	},
+	{
+		"slug": "duro-el-hydraulic-oil",
+		"name": "Duro EL Hydraulic Oil",
+		"sort_order": 200
+	},
+	{
+		"slug": "duro-ultra-hydraulic-oil",
+		"name": "Duro Ultra Hydraulic Oil",
+		"sort_order": 300
+	},
+	{
+		"slug": "duro-hvi-hi-temp-hydraulic-oil",
+		"name": "Duro HVI Hi-Temp Hydraulic Oil",
+		"sort_order": 400
+	},
+	{
+		"slug": "duro-zinc-free-hydraulic-oil",
+		"name": "Duro Zinc Free Hydraulic Oil",
+		"sort_order": 500
+	},
+	{
+		"slug": "biodegradable-hydraulic-oil",
+		"name": "Biodegradable Hydraulic Oil",
+		"sort_order": 600
+	},
+	{
+		"slug": "ob40",
+		"name": "OB40",
+		"sort_order": 700
+	},
+	{
+		"slug": "4-stroke-mono-grade-oil",
+		"name": "4 Stroke Mono Grade Oil",
+		"sort_order": 800
+	},
+	{
+		"slug": "trunk-piston-engine-oil",
+		"name": "Trunk Piston Engine Oil",
+		"sort_order": 900
+	},
+	{
+		"slug": "chain-and-bar-oil",
+		"name": "Chain & Bar Oil",
+		"sort_order": 1000
+	},
+	{
+		"slug": "2-stroke-oil",
+		"name": "2 Stroke Oil",
+		"sort_order": 1100
+	},
+	{
+		"slug": "4-stroke-mower-oil",
+		"name": "4 Stroke Mower Oil",
+		"sort_order": 1200
+	},
+	{
+		"slug": "diesel-generators",
+		"name": "Diesel Generators",
+		"sort_order": 1300
+	},
+	{
+		"slug": "turbine-fluid",
+		"name": "Turbine Fluid",
+		"sort_order": 1400
+	},
+	{
+		"slug": "gas-generators",
+		"name": "Gas Generators",
+		"sort_order": 1500
+	},
+	{
+		"slug": "heat-transfer-fluid",
+		"name": "Heat Transfer Fluid",
+		"sort_order": 1600
+	},
+	{
+		"slug": "saw-blade-oil",
+		"name": "Saw Blade Oil",
+		"sort_order": 1700
+	},
+	{
+		"slug": "log-end-sealer",
+		"name": "Log End Sealer",
+		"sort_order": 1800
+	},
+	{
+		"slug": "diesel-engine-oil",
+		"name": "Diesel Engine Oil",
+		"sort_order": 1900
+	},
+	{
+		"slug": "transmission-fluid",
+		"name": "Transmission Fluid",
+		"sort_order": 2000
+	},
+	{
+		"slug": "gear-and-diff-oil",
+		"name": "Gear & Diff Oil",
+		"sort_order": 2100
+	},
+	{
+		"slug": "coolant",
+		"name": "Coolant",
+		"sort_order": 2200
+	},
+	{
+		"slug": "gear-oil",
+		"name": "Gear Oil",
+		"sort_order": 2300
+	},
+	{
+		"slug": "final-drive-and-axle-oils",
+		"name": "Final Drive and Axle Oils",
+		"sort_order": 2400
+	},
+	{
+		"slug": "other-automotive",
+		"name": "Other Automotive",
+		"sort_order": 2500
+	},
+	{
+		"slug": "agritrans-utto",
+		"name": "Agritrans UTTO",
+		"sort_order": 2600
+	},
+	{
+		"slug": "powershift-transmission-fluid-t-o-4",
+		"name": "Powershift Transmission Fluid T.O.4",
+		"sort_order": 2700
+	},
+	{
+		"slug": "transmission-fluid-t-0-4",
+		"name": "Transmission Fluid T.0.4",
+		"sort_order": 2800
+	},
+	{
+		"slug": "hydraulic-oil",
+		"name": "Hydraulic Oil",
+		"sort_order": 2900
+	},
+	{
+		"slug": "vacuum-pump-oil",
+		"name": "Vacuum Pump Oil",
+		"sort_order": 3000
+	},
+	{
+		"slug": "farmall-stou",
+		"name": "Farmall STOU",
+		"sort_order": 3100
+	},
+	{
+		"slug": "rock-drill-oil",
+		"name": "Rock Drill Oil",
+		"sort_order": 3200
+	},
+	{
+		"slug": "hammer-oil",
+		"name": "Hammer Oil",
+		"sort_order": 3300
+	},
+	{
+		"slug": "compressor-oil",
+		"name": "Compressor Oil",
+		"sort_order": 3400
+	},
+	{
+		"slug": "industrial-gear-oil",
+		"name": "Industrial Gear Oil",
+		"sort_order": 3500
+	},
+	{
+		"slug": "machine-oil",
+		"name": "Machine Oil",
+		"sort_order": 3600
+	},
+	{
+		"slug": "metal-working-lube",
+		"name": "Metal Working Lube",
+		"sort_order": 3700
+	},
+	{
+		"slug": "way-lubricants",
+		"name": "Way Lubricants",
+		"sort_order": 3800
+	},
+	{
+		"slug": "degreasers",
+		"name": "Degreasers",
+		"sort_order": 3900
+	},
+	{
+		"slug": "fire-resistant-hydraulic-fluid",
+		"name": "Fire Resistant Hydraulic Fluid",
+		"sort_order": 4000
+	},
+	{
+		"slug": "food-grade-hydraulic-oil",
+		"name": "Food Grade Hydraulic Oil",
+		"sort_order": 4100
+	},
+	{
+		"slug": "locomotive-engine-oil",
+		"name": "Locomotive Engine Oil",
+		"sort_order": 4200
+	},
+	{
+		"slug": "marine-gear-oil",
+		"name": "Marine Gear Oil",
+		"sort_order": 4300
+	},
+	{
+		"slug": "stern-tube-oil",
+		"name": "Stern Tube Oil",
+		"sort_order": 4400
+	}
+]

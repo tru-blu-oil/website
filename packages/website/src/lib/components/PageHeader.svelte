@@ -1,0 +1,32 @@
+<script lang="ts">
+  import { resolve } from '$app/paths';
+  import { siteImage } from '#lib/content.ts';
+  import type { Snippet } from 'svelte';
+  import Icon from './Icon.svelte';
+
+  type Crumb = { href?: string; label: string };
+  let { title, image, crumbs = [], eyebrow, children }: { title: string; image?: string; crumbs?: Crumb[]; eyebrow?: string; children?: Snippet } = $props();
+  const bg = $derived(image ?? siteImage('titlebar'));
+  const trail = $derived([{ href: resolve('/'), label: 'Home' }, ...crumbs]);
+</script>
+
+<section class="relative isolate z-20 bg-navy-deep pt-20">
+  {#if bg}<img src={bg} alt="" class="absolute inset-0 -z-10 size-full object-cover opacity-60" />{/if}
+  <div class="absolute inset-0 -z-10 bg-linear-to-r from-navy-deep via-navy/85 to-navy/30"></div>
+  <div class="container-x py-14 sm:py-20">
+    <nav aria-label="Breadcrumb">
+      <ol class="flex flex-wrap items-center gap-1.5 text-sm text-white/70">
+        {#each trail as c, i (i)}
+          {#if i > 0}<li aria-hidden="true"><Icon name="chevronRight" class="size-3.5 opacity-60" /></li>{/if}
+          <li>
+            {#if c.href && i < trail.length - 1}<a href={c.href} class="hover:text-white">{c.label}</a>{:else}<span class="text-white" aria-current="page">{c.label}</span>{/if}
+          </li>
+        {/each}
+      </ol>
+    </nav>
+    {#if eyebrow}<p class="mt-6 eyebrow !text-accent">{eyebrow}</p>{/if}
+    <h1 class="mt-3 max-w-3xl font-display text-3xl leading-tight font-bold text-white sm:text-5xl">{title}</h1>
+    <span class="mt-5 block h-1 w-16 rounded-full bg-gold"></span>
+    {@render children?.()}
+  </div>
+</section>

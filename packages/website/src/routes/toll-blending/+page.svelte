@@ -1,26 +1,72 @@
 <script lang="ts">
-  import PageHero from '#lib/components/PageHero.svelte';
+  import { resolve } from '$app/paths';
+  import Icon, { type IconName } from '#lib/components/Icon.svelte';
+  import PageHeader from '#lib/components/PageHeader.svelte';
+
+  const points: { icon: IconName; title: string; text: string }[] = [
+    { icon: 'flask', title: 'Quality ingredients', text: 'Only high quality base oils and additives, sourced from the top local and global suppliers.' },
+    { icon: 'factory', title: 'Experienced team', text: 'Our chemists and blenders make sure every batch is a quality product.' },
+    {
+      icon: 'shield',
+      title: 'Tested every batch',
+      text: 'Every oil is tested after blending against API, SAE and ASTM standards, as well as our own strict quality standards.',
+    },
+  ];
+  const steps = [
+    { title: 'Talk to us', text: 'Tell us about the product, volumes and packaging you need.' },
+    { title: 'Formulate', text: 'Our chemists match or develop the specification with you.' },
+    { title: 'Blend and test', text: 'We blend in our Bayswater plant and test every batch.' },
+    { title: 'Pack and brand', text: 'Filled and labelled under your own private label.' },
+  ];
 </script>
 
 <svelte:head><title>Toll Blending – Tru Blu Oil</title></svelte:head>
 
-<PageHero title="Toll Blending" variant="page" />
-<div class="prose-tb mx-auto max-w-[1200px] px-[15px] pt-[11px]">
-  <p class="!mb-0 leading-[22.4px] text-navy">Toll Blending</p>
-  <p>
-    We have the knowledge, experience, specialist technical skills and the largest blending capacity of any independent lubricant manufacturer in Australia to be able to blend
-    tailor made lubricants to your needs. Along with this we also provide a full private label branding and packaging solution for you.
+<PageHeader title="Toll blending and private label" eyebrow="Toll blending" crumbs={[{ label: 'Toll Blending' }]}>
+  <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">
+    Tailor-made lubricants, blended to your needs, with the largest blending capacity of any independent lubricant manufacturer in Australia.
   </p>
-  <ul>
-    <li>We use only high quality base oils and additives sourced from the top local and global suppliers.</li>
-    <li>Team of experienced chemists and blenders to ensure a quality product.</li>
-    <li>
-      All of our oils are tested after they are batched to ensure that they meet the standards and performance criteria of the API, SAE, ASTM along with our own strict quality
-      standards.
-    </li>
-  </ul>
-  <p>
-    For more information about how we can provide you with a custom solution to meet your needs,
-    <a href="tel:+61397204400">contact us</a> and speak with our friendly sales and technical staff.
-  </p>
-</div>
+</PageHeader>
+
+<section class="container-x py-14 sm:py-20">
+  <div class="grid gap-6 md:grid-cols-3">
+    {#each points as pt (pt.title)}
+      <div class="card p-8">
+        <span class="grid size-12 place-items-center rounded-xl bg-navy text-accent"><Icon name={pt.icon} class="size-6" /></span>
+        <h2 class="mt-6 font-display text-lg font-bold">{pt.title}</h2>
+        <p class="mt-2 leading-7 text-slate-600">{pt.text}</p>
+      </div>
+    {/each}
+  </div>
+</section>
+
+<section class="bg-white py-14 sm:py-20">
+  <div class="container-x">
+    <p class="eyebrow">How it works</p>
+    <h2 class="mt-2 font-display text-3xl font-bold">From enquiry to your branded product</h2>
+    <ol class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {#each steps as s, i (s.title)}
+        <li class="relative rounded-2xl bg-slate-50 p-7 ring-1 ring-slate-200/70">
+          <span class="font-display text-4xl font-extrabold text-accent">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="mt-3 font-display text-lg font-bold">{s.title}</h3>
+          <p class="mt-2 text-sm leading-6 text-slate-600">{s.text}</p>
+        </li>
+      {/each}
+    </ol>
+  </div>
+</section>
+
+<section class="container-x py-14 sm:py-20">
+  <div class="rounded-3xl bg-navy px-8 py-12 sm:px-14">
+    <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+      <div class="max-w-xl">
+        <h2 class="font-display text-3xl font-bold text-white">Let’s talk about your product</h2>
+        <p class="mt-3 text-white/75">Speak with our sales and technical staff about a custom solution.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
+        <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,6 +1,7 @@
 <script lang="ts">
-  import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
-  import PageHero from '#lib/components/PageHero.svelte';
+  import { resolve } from '$app/paths';
+  import { aboutPages } from '#lib/about.ts';
+  import PageHeader from '#lib/components/PageHeader.svelte';
   import type { PageProps } from './$types';
 
   let { data }: PageProps = $props();
@@ -8,7 +9,26 @@
 
 <svelte:head><title>{data.page.title} – Tru Blu Oil</title></svelte:head>
 
-<PageHero title={data.page.title} />
-<Breadcrumbs items={[{ label: data.page.title }]} />
-<!-- Our own copy of the old site's text, so it is rendered as-is. -->
-<div class="prose-tb mx-auto max-w-[1200px] px-[15px]">{@html data.page.html}</div>
+<PageHeader title={data.page.title} eyebrow="About Tru-Blu" crumbs={[{ href: resolve('/about'), label: 'About' }, { label: data.page.title }]} />
+
+<div class="container-x grid gap-10 py-12 lg:grid-cols-[15rem_1fr] lg:py-16">
+  <nav class="order-last lg:order-first" aria-label="About pages">
+    <ul class="space-y-0.5 border-l border-slate-200 lg:sticky lg:top-28">
+      {#each aboutPages as p (p.slug)}
+        <li>
+          <a
+            href={resolve('/about/[page]', { page: p.slug })}
+            aria-current={p.slug === data.page.slug ? 'page' : undefined}
+            class="-ml-px block border-l-2 py-1.5 pl-4 text-sm transition {p.slug === data.page.slug
+              ? 'border-accent font-semibold text-navy'
+              : 'border-transparent text-slate-600 hover:border-slate-300 hover:text-ink'}"
+          >
+            {p.title}
+          </a>
+        </li>
+      {/each}
+    </ul>
+  </nav>
+  <!-- Our own copy of the old site's text, so it is rendered as-is. -->
+  <article class="prose-tb max-w-3xl card p-6 sm:p-10">{@html data.page.html}</article>
+</div>

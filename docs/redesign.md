@@ -1,0 +1,91 @@
+# Site redesign
+
+The site was rebuilt from a copy of the old trubluoil.com.au into a modern design. It keeps
+the same brand colours (navy `#262262`, green `#83ca13`, gold `#ffd200`), fonts (Montserrat
+and Open Sans), product data and content. The old-look version is kept in
+`packages/website.bak/`. It isn't part of the pnpm workspace and isn't built or deployed.
+
+## Navigation
+
+The old site's navigation had several odd paths. This is what changed:
+
+| Old                                                                                   | New                                                                                                                                          |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Category pages showed grey buttons for each sub category, and only then the products. | A category page shows every sub category as a section with its products, so products are one click from the category.                        |
+| No way to move between sibling sub categories or industries without going back.       | Category and sub category pages have a side menu of the sub categories and the other industries. About pages have a side menu of each other. |
+| Product pages had a breadcrumb but no way to see other places the product is listed.  | Product pages list every industry and sub category the product appears in, and show related products.                                        |
+| The keyword search box was only on the Products page and showed results as buttons.   | Search is in the hero on the home page and Products page, and the header search icon jumps to it. Results appear as you type, with images.   |
+| **Sales** and **Contact** were two menu items with nearly the same content.           | They're merged into **Contact**. `/sales` redirects there, so old links still work.                                                          |
+| The About page was a bare list of six links.                                          | About is an overview with key facts and a card for each sub-page.                                                                            |
+| The footer repeated the five menu links.                                              | The footer lists every industry and company page, with phone, email and address.                                                             |
+| The phone number was only on the Contact and Sales pages.                             | A "(03) 9720 4400" call button is in the header on every page, and in the mobile menu.                                                       |
+
+Page addresses are unchanged, apart from `/sales` now redirecting to `/contact`.
+
+The main menu is four plain links (Products, Toll Blending, About, Contact), each going straight
+to its page, with no drop-downs. The industries and About pages are reached from those pages and
+from the footer.
+
+## Look and feel
+
+- **Header:** see-through over the home page hero, turning frosted white when you scroll. It's
+  frosted white on every other page.
+- **Home page:**
+  - **Hero:** a large hero over the old slider photos, with a short pitch, the search box and two
+    buttons.
+  - **Key facts:** a strip with 1979, 28 blenders, 230,000 L capacity and the product count.
+  - **Industries:** cards with the industry's photo and product count.
+  - **"Why Tru-Blu":** three cards for products, certification and toll blending.
+  - **Testimonial:** a short excerpt in the customer's own words.
+  - **Call to action:** a closing call-to-action panel.
+- **Page headers:** each page opens with its banner photo under a navy fade, then breadcrumbs, a
+  label, the title and the gold underline from the old site.
+- **Product cards:** used everywhere products are listed. Each shows the product image on a light
+  background, the name and the code. Products without an image show a neutral flask icon
+  instead of an empty space.
+- **Product page:** two columns, with the image on the left and the details on the right. It has:
+  - jump links to each section
+  - a "Safety data sheet" button and a call-to-order button
+  - downloads shown as cards
+  - "Also listed under" and "Related products"
+- **Toll Blending:** the three selling points as cards, a four-step "how it works", and a
+  call-to-action panel.
+- **Contact:** cards for phone, email (orders and sales) and address, with a Google Maps link.
+- **About sub-pages:** the old text in a readable card, with the repeated page heading removed.
+- **Page not found:** a styled page with the search box.
+
+## Mobile and accessibility
+
+- On phones the menu becomes a full-width panel listing the same four pages and a call button.
+  Industry and product cards show two per row.
+- There's a "Skip to content" link, visible keyboard focus outlines, `aria-current` on the
+  current page, and labelled icon buttons.
+- The hero slideshow doesn't change pictures for visitors who've asked their device to reduce
+  motion.
+
+## Code
+
+- **New components:** in `packages/website/src/lib/components/`: `PageHeader`, `ProductCard`,
+  `CategoryCard`, `SearchBox`, `Footer` and `Icon` (a few inline line icons, so no icon
+  library). `PageHero`, `Breadcrumbs` and `Tiles` were removed.
+- **Data helpers:** `content.ts` has new helpers: `productPlaces`, `productsIn`, `productCount`
+  and `relatedProducts`.
+- **About pages:** each one in `about.ts` now has a one-line `summary` for its card on the About
+  page.
+- **Styles:** `layout.css` defines the theme colours and a few shared styles (`container-x`, `btn`,
+  `card`, `eyebrow`), and restyles CMS text (`prose-tb`) with green bullet points.
+- **Images no longer used:** the category tile GIFs, `statement.png`, `card-products.jpg` and
+  `card-toll-blending.jpg` were removed. They're still in `packages/website.bak/`.
+
+## Not checked or still to do
+
+- I checked the pages in a browser at desktop and phone widths, but not at tablet widths or in
+  Safari or Firefox.
+- The home page figures (28 blenders, 230,000 L, since 1979) and the About facts come from the
+  Company Profile text. The 50,000 sq ft and ISO standards are also from the old site. They're
+  worth confirming they're still current.
+- Some product codes were made up from product names during the import (for example
+  `UNI-B-CJ-4-SN-10W40-SEMI-SYNTHETIC`). They now show on product cards, which makes the
+  placeholder codes more visible.
+- [old-site-differences.md](old-site-differences.md) describes the differences from the old
+  look, which no longer applies. Its content gaps (missing SDSs, dead links) are still open.

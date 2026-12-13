@@ -1,45 +1,24 @@
 <script lang="ts">
-  import { resolve } from '$app/paths';
-  import { categoryTile, products, topCategories } from '#lib/content.ts';
-  import PageHero from '#lib/components/PageHero.svelte';
-  import Tiles from '#lib/components/Tiles.svelte';
+  import CategoryCard from '#lib/components/CategoryCard.svelte';
+  import PageHeader from '#lib/components/PageHeader.svelte';
+  import SearchBox from '#lib/components/SearchBox.svelte';
+  import { products, topCategories } from '#lib/content.ts';
 
-  const categories = topCategories().map((c) => ({ href: resolve('/products/[...path]', { path: c.slug }), label: c.name, image: categoryTile(c) }));
-  let query = $state('');
-  const matches = $derived.by(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return [];
-    return products
-      .filter((p) => `${p.name} ${p.code}`.toLowerCase().includes(q))
-      .sort((a, b) => a.name.localeCompare(b.name))
-      .map((p) => ({ href: resolve('/product/[slug]', { slug: p.slug }), label: p.name }));
-  });
+  const categories = topCategories();
 </script>
 
-<svelte:head><title>Products – Tru Blu Oil</title></svelte:head>
+<svelte:head>
+  <title>Products – Tru Blu Oil</title>
+  <meta name="description" content="Browse Tru-Blu Oil's {products.length} lubricants by industry, or search by product name or code." />
+</svelte:head>
 
-<PageHero title="Products" />
-<div class="mx-auto max-w-[1200px] pt-[41px]">
-  <input
-    type="search"
-    bind:value={query}
-    placeholder="Product Search by Keyword"
-    aria-label="Product search by keyword"
-    class="relative left-[10px] h-[46px] w-full border border-navy/70 p-[8px] text-[14px] text-ink placeholder:text-ink"
-  />
-</div>
-<div class="mt-[50px]">
-  {#if query.trim()}
-    {#if matches.length}<Tiles items={matches} />{:else}<p class="text-center text-[#787878]">No products match “{query.trim()}”.</p>{/if}
-  {:else}
-    <ul class="mx-auto grid max-w-[1200px] gap-y-[15px] md:grid-cols-3">
-      {#each categories as c (c.href)}
-        <li class="text-center">
-          <a href={c.href} class="mx-auto block w-[300px]">
-            {#if c.image}<img src={c.image} alt={c.label} class="block h-[80px] w-[300px]" />{:else}{c.label}{/if}
-          </a>
-        </li>
-      {/each}
-    </ul>
-  {/if}
-</div>
+<PageHeader title="Our products" eyebrow="{products.length}+ lubricants, made in Australia" crumbs={[{ label: 'Products' }]}>
+  <div class="mt-8 max-w-xl"><SearchBox /></div>
+</PageHeader>
+
+<section class="container-x py-14 sm:py-20">
+  <h2 class="font-display text-2xl font-bold">Browse by industry</h2>
+  <div class="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+    {#each categories as c (c.slug)}<CategoryCard category={c} />{/each}
+  </div>
+</section>

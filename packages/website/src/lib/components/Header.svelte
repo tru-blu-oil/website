@@ -1,45 +1,83 @@
 <script lang="ts">
+  import { afterNavigate } from '$app/navigation';
   import { resolve } from '$app/paths';
+  import { page } from '$app/state';
   import { siteImage } from '#lib/content.ts';
+  import Icon from './Icon.svelte';
+
+  // On the home page the header floats over the hero until you scroll.
+  let { overlay = false }: { overlay?: boolean } = $props();
 
   const logo = siteImage('logo');
   const nav = [
-    { href: '/products', label: 'Products' },
-    { href: '/toll-blending', label: 'Toll Blending' },
-    { href: '/about', label: 'About Us' },
-    { href: '/sales', label: 'Sales' },
-    { href: '/contact', label: 'Contact Us' },
-  ] as const;
+    { href: resolve('/products'), label: 'Products' },
+    { href: resolve('/toll-blending'), label: 'Toll Blending' },
+    { href: resolve('/about'), label: 'About' },
+    { href: resolve('/contact'), label: 'Contact' },
+  ];
+
   let open = $state(false);
   let scrollY = $state(0);
-  // Like the old site: over the banner at the top, then a fixed translucent white bar.
-  const stuck = $derived(scrollY > 120);
+  const solid = $derived(!overlay || scrollY > 40 || open);
+  const active = (href: string) =>
+    page.url.pathname === href || page.url.pathname.startsWith(href + '/') || (href.endsWith('/products') && page.url.pathname.includes('/product/'));
+
+  afterNavigate(() => (open = false));
 </script>
 
 <svelte:window bind:scrollY />
 
-<header class="inset-x-0 top-0 z-20 {stuck ? 'fixed h-[87px] border-b border-[#eaeaea] bg-white/80' : 'absolute'}">
-  <div class="relative mx-auto flex max-w-[1200px] items-start justify-between px-[15px]">
-    <a href={resolve('/')} aria-label="Tru Blu Oil home" class="mt-[17px] ml-[10px] shrink-0">
-      {#if logo}<img src={logo} alt="Tru-Blu Lubrication Synergy" class="h-[70px] w-auto md:h-[110px]" />{/if}
+<header class="fixed inset-x-0 top-0 z-40 transition-colors duration-300 {solid ? 'bg-white/90 shadow-sm ring-1 ring-slate-200/70 backdrop-blur-md' : 'bg-transparent'}">
+  <div class="container-x flex h-20 items-center gap-6">
+    <a href={resolve('/')} class="shrink-0" aria-label="Tru Blu Oil home">
+      {#if logo}<img src={logo} alt="Tru-Blu Lubrication Synergy" class="h-14 w-auto drop-shadow-sm" />{/if}
     </a>
 
-    <button class="mt-6 md:hidden {stuck ? 'text-[#333]' : 'text-white'}" aria-label="Menu" aria-expanded={open} onclick={() => (open = !open)}>
-      <svg class="size-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-    </button>
-
-    <nav class="{open ? 'flex' : 'hidden'} absolute inset-x-0 top-full flex-col bg-navy/95 md:static md:-mr-[10px] md:flex md:flex-row md:bg-transparent">
+    <nav class="ml-auto hidden items-center gap-1 lg:flex" aria-label="Main">
       {#each nav as item (item.href)}
         <a
-          href={resolve(item.href)}
-          onclick={() => (open = false)}
-          class="px-[25px] py-[19px] font-display text-[18px] leading-[45px] font-semibold uppercase md:py-[19px] {stuck
-            ? 'text-white md:text-[#333]'
-            : 'text-white [text-shadow:1px_0_0_#000,0_-1px_0_#000,0_1px_0_#000,-1px_0_0_#000]'}"
+          href={item.href}
+          class="relative flex items-center gap-1 rounded-full px-4 py-2 font-display text-sm font-semibold transition {solid
+            ? 'text-ink hover:bg-slate-100'
+            : 'text-white hover:bg-white/15'} {active(item.href) ? (solid ? 'text-navy' : '') : ''}"
+          aria-current={active(item.href) ? 'page' : undefined}
         >
           {item.label}
+          {#if active(item.href)}<span class="absolute inset-x-4 -bottom-0.5 h-0.5 rounded-full bg-accent"></span>{/if}
         </a>
       {/each}
     </nav>
+
+    <div class="ml-auto flex items-center gap-2 lg:ml-2">
+      <a
+        href={resolve('/products') + '#search'}
+        class="grid size-10 place-items-center rounded-full transition {solid ? 'text-ink hover:bg-slate-100' : 'text-white hover:bg-white/15'}"
+        aria-label="Search products"
+      >
+        <Icon name="search" />
+      </a>
+      <a href="tel:+61397204400" class="btn hidden btn-primary !px-5 !py-2.5 sm:inline-flex">
+        <Icon name="phone" class="size-4" /> (03) 9720 4400
+      </a>
+      <button
+        class="grid size-10 place-items-center rounded-full lg:hidden {solid ? 'text-ink' : 'text-white'}"
+        aria-label={open ? 'Close menu' : 'Open menu'}
+        aria-expanded={open}
+        onclick={() => (open = !open)}
+      >
+        <Icon name={open ? 'close' : 'menu'} class="size-6" />
+      </button>
+    </div>
   </div>
+
+  {#if open}
+    <nav class="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-slate-200 bg-white lg:hidden" aria-label="Mobile">
+      <div class="container-x divide-y divide-slate-100 py-2">
+        {#each nav as item (item.href)}
+          <a href={item.href} class="block py-4 font-display font-semibold text-ink">{item.label}</a>
+        {/each}
+        <a href="tel:+61397204400" class="my-4 btn w-full btn-primary"><Icon name="phone" class="size-4" /> Call (03) 9720 4400</a>
+      </div>
+    </nav>
+  {/if}
 </header>

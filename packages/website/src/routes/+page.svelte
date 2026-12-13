@@ -1,62 +1,171 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { siteImage, slides } from '#lib/content.ts';
+  import CategoryCard from '#lib/components/CategoryCard.svelte';
+  import Icon, { type IconName } from '#lib/components/Icon.svelte';
+  import SearchBox from '#lib/components/SearchBox.svelte';
+  import { products, siteImage, slides, topCategories } from '#lib/content.ts';
 
   const images = slides();
-  const statement = siteImage('statement');
-  // The old site's slider: a new picture every 9 seconds.
+  const certified = siteImage('card-certified');
+  const categories = topCategories();
+
+  // A new picture every 7 seconds; respects reduced-motion settings.
   let current = $state(0);
   $effect(() => {
-    const id = setInterval(() => (current = (current + 1) % images.length), 9000);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const id = setInterval(() => (current = (current + 1) % images.length), 7000);
     return () => clearInterval(id);
   });
-  const cards = [
+
+  const stats = [
+    { value: '1979', label: 'Blending in Australia since' },
+    { value: '28', label: 'Blenders, 500 L to 40,000 L' },
+    { value: '230,000+ L', label: 'Blending capacity at any one time' },
+    { value: `${products.length}+`, label: 'Products in the range' },
+  ];
+  const features: { icon: IconName; title: string; text: string; href: string; cta: string }[] = [
     {
-      title: 'Tru-Blu Products',
-      image: siteImage('card-products'),
-      label: 'Products',
+      icon: 'flask',
+      title: 'Tru-Blu products',
+      text: 'Lubricant oils for automotive, marine, industrial, garden and agricultural use. We also distribute Therminol and Fyrquel products.',
       href: resolve('/products'),
-      text: 'We produce a range of lubricant oils for a variety of uses including: Automotive, Marine, Industrial, Garden and Agricultural. We are also distributors for Therminol and Fyrquel products.',
+      cta: 'Browse the range',
     },
     {
-      title: 'Industry Certified',
-      image: siteImage('card-certified'),
-      label: 'Certified',
-      href: resolve('/about'),
-      text: 'Tru Blu Oil products meet and often exceed Industry Certifications such as SAE, API, ACEA, ISO guidelines. We are certified and comply with the requirements of ISO9001, ISO45001, and ISO14001.',
+      icon: 'shield',
+      title: 'Industry certified',
+      text: 'Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.',
+      href: resolve('/about/[page]', { page: 'quality-policy-certification' }),
+      cta: 'Our certifications',
     },
     {
-      title: 'Toll Blender',
-      image: siteImage('card-toll-blending'),
-      label: 'Toll Blending',
+      icon: 'factory',
+      title: 'Toll blending',
+      text: 'Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.',
       href: resolve('/toll-blending'),
-      text: 'Extend your product range with confidence by leveraging our Industry experience and Quality Assurance.',
+      cta: 'About toll blending',
     },
   ];
 </script>
 
-<svelte:head><title>Tru Blu Oil – Contact (03) 9720 4400</title></svelte:head>
+<svelte:head>
+  <title>Tru Blu Oil – Australian lubricant blender since 1979</title>
+  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call (03) 9720 4400." />
+</svelte:head>
 
-<section class="relative h-[232px] overflow-hidden bg-navy sm:h-[376px] md:h-[495px] lg:h-[600px]">
+<!-- Hero -->
+<!-- Layers: photos (z-0) < facts strip (z-20) < hero text and search (z-30), so the facts strip can
+     overlap the photo while search results still drop over the strip. -->
+<section class="relative flex min-h-[88svh] items-center bg-navy-deep">
   {#each images as src, i (src)}
-    <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000" class:opacity-0={i !== current} style:background-image="url({src})"></div>
+    <img {src} alt="" class="absolute inset-0 z-0 size-full object-cover transition-opacity duration-[1500ms] {i === current ? 'opacity-100' : 'opacity-0'}" />
   {/each}
-  {#if statement}
-    <img src={statement} alt="Blending Lubricants in Australia since 1979" class="absolute bottom-[8.33%] left-1/2 w-[95%] max-w-[1300px] -translate-x-1/2" />
-  {/if}
+  <div class="absolute inset-0 z-0 bg-linear-to-r from-navy-deep/95 via-navy/75 to-navy/20"></div>
+  <div class="absolute inset-x-0 bottom-0 z-0 h-40 bg-linear-to-t from-navy-deep/60 to-transparent"></div>
+
+  <div class="pointer-events-none relative z-30 container-x pt-28 pb-20">
+    <div class="pointer-events-auto max-w-2xl">
+      <p class="eyebrow !text-accent">Lubrication synergy</p>
+      <h1 class="mt-4 font-display text-4xl leading-[1.1] font-extrabold text-white sm:text-6xl">Blending lubricants in Australia since 1979</h1>
+      <p class="mt-6 max-w-xl text-lg leading-8 text-white/80">
+        Engine oils, hydraulic fluids, gear oils and greases, made in Melbourne by one of Australia’s largest independent blenders.
+      </p>
+      <div class="mt-8 max-w-xl"><SearchBox id="hero-search" /></div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={resolve('/products')} class="btn btn-primary">Browse products <Icon name="arrowRight" class="size-4" /></a>
+        <a href={resolve('/toll-blending')} class="btn btn-ghost">Toll blending</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute right-6 bottom-16 z-10 hidden gap-1.5 sm:flex" aria-hidden="true">
+    {#each images as src, i (src)}
+      <span class="h-1 rounded-full transition-all duration-500 {i === current ? 'w-8 bg-accent' : 'w-3 bg-white/40'}"></span>
+    {/each}
+  </div>
 </section>
 
-<section class="mx-auto grid max-w-[1230px] pb-[65px] md:grid-cols-3">
-  {#each cards as card (card.title)}
-    <a href={card.href} class="mt-[50px] block text-center">
-      {#if card.image}<img src={card.image} alt={card.label} class="mx-auto h-[80px] w-auto" />{/if}
-      <h4
-        class="mt-[30px] mb-[16px] px-[35px] font-display text-[19px] leading-[23.75px] font-semibold text-ink after:mx-auto after:mt-[20px] after:block after:h-[3px] after:w-[40px] after:bg-accent"
-      >
-        {card.title}
-      </h4>
-      <p class="mb-[20px] px-[35px] pt-[5px] pb-[20px] leading-[23.8px] text-[#787878]">{card.text}</p>
-    </a>
-  {/each}
+<!-- Stats -->
+<section class="relative z-20 -mt-12">
+  <div class="container-x">
+    <dl class="grid grid-cols-2 divide-slate-100 card lg:grid-cols-4 lg:divide-x">
+      {#each stats as s (s.label)}
+        <div class="p-6 sm:p-8">
+          <dt class="text-sm text-slate-500">{s.label}</dt>
+          <dd class="mt-1 font-display text-2xl font-extrabold whitespace-nowrap text-navy xl:text-3xl">{s.value}</dd>
+        </div>
+      {/each}
+    </dl>
+  </div>
 </section>
-<div class="h-[176px] bg-[#f8f9f9]"></div>
+
+<!-- Categories -->
+<section class="container-x py-20 sm:py-24">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <p class="eyebrow">Our range</p>
+      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">Find the right oil for the job</h2>
+    </div>
+    <a href={resolve('/products')} class="flex items-center gap-2 font-display text-sm font-semibold text-navy hover:gap-3">
+      All products <Icon name="arrowRight" class="size-4" />
+    </a>
+  </div>
+  <div class="mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+    {#each categories as c (c.slug)}<CategoryCard category={c} />{/each}
+  </div>
+</section>
+
+<!-- Why Tru-Blu -->
+<section class="bg-white py-20 sm:py-24">
+  <div class="container-x">
+    <div class="max-w-2xl">
+      <p class="eyebrow">Why Tru-Blu</p>
+      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">Australian made, independently blended</h2>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      {#each features as f (f.title)}
+        <a href={f.href} class="group flex flex-col rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-200/70 transition hover:bg-white hover:shadow-lg">
+          <span class="grid size-12 place-items-center rounded-xl bg-navy text-accent"><Icon name={f.icon} class="size-6" /></span>
+          <h3 class="mt-6 font-display text-xl font-bold">{f.title}</h3>
+          <p class="mt-3 flex-1 leading-7 text-slate-600">{f.text}</p>
+          {#if f.icon === 'shield' && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}
+          <span class="mt-6 flex items-center gap-2 font-display text-sm font-semibold text-navy group-hover:gap-3">{f.cta} <Icon name="arrowRight" class="size-4" /></span>
+        </a>
+      {/each}
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial -->
+<section class="container-x py-20 sm:py-24">
+  <figure class="mx-auto max-w-3xl text-center">
+    <Icon name="quote" class="mx-auto size-10 text-accent" />
+    <blockquote class="mt-6 font-display text-xl leading-relaxed font-semibold text-ink sm:text-2xl">
+      “The bushes on my truck are ten years old now and are just coming to the end of their life … the trucks owned by other drivers have used a variety of different greases from
+      other companies and their bushes have lasted 5 years or less.”
+    </blockquote>
+    <figcaption class="mt-6 text-sm text-slate-500">Richard Allsop, who runs four recycling trucks, on Tru-Blu UHT Grease</figcaption>
+  </figure>
+  <div class="text-center">
+    <a href={resolve('/about/[page]', { page: 'testimonials' })} class="mt-4 inline-flex items-center gap-2 font-display text-sm font-semibold text-navy hover:gap-3">
+      Read testimonials <Icon name="arrowRight" class="size-4" />
+    </a>
+  </div>
+</section>
+
+<!-- Call to action -->
+<section class="container-x pb-20 sm:pb-24">
+  <div class="relative isolate overflow-hidden rounded-3xl bg-navy px-8 py-14 sm:px-14">
+    <div class="absolute -top-24 -right-24 -z-10 size-72 rounded-full bg-accent/20 blur-3xl"></div>
+    <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+      <div class="max-w-xl">
+        <h2 class="font-display text-3xl font-bold text-white">Not sure which product you need?</h2>
+        <p class="mt-3 text-white/75">Have your equipment’s make, model and year handy and our team will find the right product for you.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
+        <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>

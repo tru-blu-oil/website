@@ -1,61 +1,107 @@
 @import 'tailwindcss';
 
+/* Tru Blu's colours, from the old site */
 @theme {
   --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
   --color-navy: #262262;
   --color-navy-dark: #2f2e5e;
+  --color-navy-deep: #1b1946;
   --color-brand-red: #d7262c;
   --color-accent: #83ca13;
-  --color-gold: #f0c419;
-  --color-ink: #222222;
+  --color-accent-dark: #6aa80c;
+  --color-gold: #ffd200;
+  --color-ink: #1f2133;
 }
 
-/* HTML from the CMS and the content pages, styled like the old site */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+/* Shared building blocks */
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+}
+@utility eyebrow {
+  @apply font-display text-xs font-semibold tracking-[0.18em] text-accent-dark uppercase;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-sm font-semibold transition;
+}
+@utility btn-primary {
+  @apply bg-accent text-navy-deep shadow-sm hover:bg-[#93d82a] hover:shadow-md;
+}
+@utility btn-navy {
+  @apply bg-navy text-white hover:bg-navy-dark;
+}
+@utility btn-ghost {
+  @apply bg-white/10 text-white ring-1 ring-white/40 backdrop-blur hover:bg-white/20;
+}
+@utility card {
+  @apply rounded-2xl bg-white shadow-sm ring-1 ring-slate-200/80;
+}
+
+/* HTML from the CMS and the content pages */
 .prose-tb {
-  @apply text-[14px] leading-[23.8px] text-[#787878];
+  @apply text-[15px] leading-7 text-slate-600;
 }
-.prose-tb p {
-  @apply mb-[12px];
-}
-.prose-tb ul {
-  @apply mb-[20px] ml-[15.4px] list-disc leading-[22.4px];
-}
-.prose-tb ol {
-  @apply mb-[20px] ml-[15.4px] list-decimal leading-[22.4px];
-}
-.prose-tb h2 {
-  @apply mt-[20px] mb-[7px] font-display text-[37px] leading-[46.25px] font-semibold text-ink;
+.prose-tb > * + * {
+  @apply mt-4;
 }
 .prose-tb h1 {
-  @apply mb-[7px] text-[44px] leading-[55px] text-ink;
+  @apply font-display text-3xl font-bold text-ink;
+}
+.prose-tb h2 {
+  @apply mt-10 font-display text-2xl font-bold text-ink first:mt-0;
 }
 .prose-tb h3 {
-  @apply mb-[7px] text-[28px] leading-[35px] text-ink;
+  @apply mt-8 font-display text-xl font-semibold text-ink;
 }
 .prose-tb h4 {
-  @apply mb-[7px] text-[23px] leading-[28.75px] text-ink;
+  @apply mt-6 font-display text-lg font-semibold text-ink;
 }
 .prose-tb h5 {
-  @apply mb-[7px] text-[18px] leading-[22.5px] text-ink;
+  @apply mt-4 text-base text-slate-700;
 }
-.prose-tb hr {
-  @apply mt-[20px] mb-[19px] border-[#ddd];
+.prose-tb ul {
+  @apply space-y-2 pl-1;
 }
-/* PDF links with the old site's icon */
-.prose-tb a.pdf {
-  @apply bg-[url(/content/site/pdf-icon.png)] bg-[length:50px] bg-no-repeat pt-[10px] pb-[30px] pl-[60px] leading-[56px];
+.prose-tb ul > li {
+  @apply relative pl-6 before:absolute before:top-[0.7em] before:left-1 before:size-1.5 before:rounded-full before:bg-accent;
+}
+.prose-tb ol {
+  @apply list-decimal space-y-2 pl-6;
 }
 .prose-tb a {
-  @apply text-navy;
+  @apply font-semibold text-navy underline decoration-accent decoration-2 underline-offset-4 hover:decoration-navy;
 }
 .prose-tb strong {
-  @apply font-bold;
+  @apply font-semibold text-ink;
+}
+.prose-tb hr {
+  @apply my-10 border-slate-200;
 }
 .prose-tb table {
-  @apply my-4 w-full border-collapse;
+  @apply w-full border-collapse overflow-hidden rounded-lg text-sm;
 }
 .prose-tb th,
 .prose-tb td {
-  @apply border border-[#ddd] px-3 py-1.5 text-left;
+  @apply border border-slate-200 px-3 py-2 text-left align-top;
+}
+.prose-tb th {
+  @apply bg-slate-50 font-semibold text-ink;
+}
+/* PDF links in the About pages */
+.prose-tb a.pdf {
+  @apply inline-flex items-center gap-3 rounded-xl px-4 py-3 no-underline ring-1 ring-slate-200 transition hover:bg-slate-50;
+}
+.prose-tb a.pdf::before {
+  content: '';
+  @apply size-8 shrink-0 bg-[url(/content/site/pdf-icon.png)] bg-contain bg-no-repeat;
 }

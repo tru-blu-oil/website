@@ -21,16 +21,15 @@ Root scripts: `pnpm dev`, `build`, `preview`, `check` (type-checks every package
 
 Paths are under `packages/website/`.
 
-| What               | Where                                                                         |
-| ------------------ | ----------------------------------------------------------------------------- |
-| Product data       | `content/*.json` (one file per table, see Data model)                         |
-| Product image      | Uploaded in Directus, synced to `content/products/<code>.png`                 |
-| Safety data sheet  | Uploaded in Directus, synced to `content/products/<code>.pdf`                 |
-| Other product PDFs | `content/products/<code>--<label>.pdf` (e.g. `--flyer`)                       |
-| Category banner    | `content/categories/<slug>.jpg` (used by all pages under it)                  |
-| Category tile      | `content/categories/<slug>-tile.gif` (on the Products page)                   |
-| Home slider        | `content/site/slide-01.jpg`, `slide-02.jpg` … (in name order)                 |
-| Site images        | `content/site/logo.png`, `statement.png`, `titlebar.jpg`, `card-products.jpg` |
+| What               | Where                                                                        |
+| ------------------ | ---------------------------------------------------------------------------- |
+| Product data       | `content/*.json` (one file per table, see Data model)                        |
+| Product image      | Uploaded in Directus, synced to `content/products/<code>.png`                |
+| Safety data sheet  | Uploaded in Directus, synced to `content/products/<code>.pdf`                |
+| Other product PDFs | `content/products/<code>--<label>.pdf` (e.g. `--flyer`)                      |
+| Category banner    | `content/categories/<slug>.jpg` (used by all pages under it)                 |
+| Home hero          | `content/site/slide-01.jpg`, `slide-02.jpg` … (crossfade, in name order)     |
+| Site images        | `content/site/logo.png`, `favicon.png`, `titlebar.jpg`, `card-certified.jpg` |
 
 Product images and MSDSs are uploaded on the product in Directus. `pnpm cms:pull` saves them
 into `content/products/` named by product code, and removes files that were replaced or

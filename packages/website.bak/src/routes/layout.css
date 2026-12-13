@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #262262;
+  --color-navy-dark: #2f2e5e;
+  --color-brand-red: #d7262c;
+  --color-accent: #83ca13;
+  --color-gold: #f0c419;
+  --color-ink: #222222;
+}
+
+/* HTML from the CMS and the content pages, styled like the old site */
+.prose-tb {
+  @apply text-[14px] leading-[23.8px] text-[#787878];
+}
+.prose-tb p {
+  @apply mb-[12px];
+}
+.prose-tb ul {
+  @apply mb-[20px] ml-[15.4px] list-disc leading-[22.4px];
+}
+.prose-tb ol {
+  @apply mb-[20px] ml-[15.4px] list-decimal leading-[22.4px];
+}
+.prose-tb h2 {
+  @apply mt-[20px] mb-[7px] font-display text-[37px] leading-[46.25px] font-semibold text-ink;
+}
+.prose-tb h1 {
+  @apply mb-[7px] text-[44px] leading-[55px] text-ink;
+}
+.prose-tb h3 {
+  @apply mb-[7px] text-[28px] leading-[35px] text-ink;
+}
+.prose-tb h4 {
+  @apply mb-[7px] text-[23px] leading-[28.75px] text-ink;
+}
+.prose-tb h5 {
+  @apply mb-[7px] text-[18px] leading-[22.5px] text-ink;
+}
+.prose-tb hr {
+  @apply mt-[20px] mb-[19px] border-[#ddd];
+}
+/* PDF links with the old site's icon */
+.prose-tb a.pdf {
+  @apply bg-[url(/content/site/pdf-icon.png)] bg-[length:50px] bg-no-repeat pt-[10px] pb-[30px] pl-[60px] leading-[56px];
+}
+.prose-tb a {
+  @apply text-navy;
+}
+.prose-tb strong {
+  @apply font-bold;
+}
+.prose-tb table {
+  @apply my-4 w-full border-collapse;
+}
+.prose-tb th,
+.prose-tb td {
+  @apply border border-[#ddd] px-3 py-1.5 text-left;
+}

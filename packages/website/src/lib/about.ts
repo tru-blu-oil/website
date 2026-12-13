@@ -1,14 +1,14 @@
 // The About Us sub-pages, copied from the old site's HTML.
 import certificate from '/content/site/tru-blu-oil-certificate-2023.pdf?url';
 
-export type AboutPage = { slug: string; title: string; html: string };
+export type AboutPage = { slug: string; title: string; summary: string; html: string };
 
 export const aboutPages: AboutPage[] = [
   {
     slug: 'company-profile',
     title: 'Company Profile',
-    html: `<h1>Company Profile</h1>
-<p>Tru-Blu Oil Australia Pty Ltd, a family owned Australian company with its origins dating back to 1979, was originally formed to manufacture viscosity index improver formulations for supply to the manufacturing sector of the oil blending industry. The company operates an extensive and unique purpose built blending facility capable of blending all types of lubricants and polymers. Part of this plant includes the world’s fastest polymer solubolization machinery capable of producing up to 20,000 litres per hour.</p>
+    summary: 'A family-owned Australian blender since 1979, with the largest independent blending capacity in the country.',
+    html: `<p>Tru-Blu Oil Australia Pty Ltd, a family owned Australian company with its origins dating back to 1979, was originally formed to manufacture viscosity index improver formulations for supply to the manufacturing sector of the oil blending industry. The company operates an extensive and unique purpose built blending facility capable of blending all types of lubricants and polymers. Part of this plant includes the world’s fastest polymer solubolization machinery capable of producing up to 20,000 litres per hour.</p>
 <p>Our blending capacity is the largest in Australia of any of the Independent blenders, allowing us greater flexibility in manufacturing. It encompasses some 28 blenders ranging in size from 500 litres to 40,000 litres providing over 230,000 litres of blending capacity at any one time. This flexibility has greatly contributed to our reputation being enhanced as a reliable on-time supplier to our customers.</p>
 <p>TRU-BLU is an International industry recognised toll blender of a complete range of Automotive, Agricultural, Marine, Trucking, Mining Earth-moving and Industrial Lubricants which are supplied to a number of OEM’s, other affiliated oil companies and wholesale distributors and are distributed nationally and internationally under customer private label brands. The company is the only in-house manufacturer of Viscosity Index Improvers, which it also distributes to other oil blending companies in conjunction with a comprehensive range of chemical additives (for oil blending) supported by the company’s established agents and distributers in other states and countries. Customers include Ford New Holland and Case Equipment, Yanmar Marine, Bridgestone Australia Ltd., Amoco, Briggs and Stratton, Echo, Lister and Sutton Tools and the company is the exclusive oils supplier to Melbourne’s world famous tourist attraction, &#8220;Puffing Billy&#8221; railway at Belgrave, Victoria. Tru-Blu oils are certainly worthy of the most discerning buyer’s consideration.</p>
 <p>Tru-Blu Oil is a synergistic lubricants manufacturer providing unique and world class synergistic lubrication solutions for its customers. The product range is diverse (over 300 categories) encompassing finished lubricants, chemical additives, base oils, various polymer blends, Viscosity Index improvers and greases in addition to such diverse products as materials for soil erosion, roads, helipads and other surfaces. The company also produces some unique and exclusive products that give customers increased savings and endure customers to the company long term. This eclipses the product range of all other Independent blenders.</p>
@@ -22,8 +22,8 @@ export const aboutPages: AboutPage[] = [
   {
     slug: 'quality-policy-certification',
     title: 'Quality Policy & Certification',
-    html: `<h1>Quality Policy &amp; Certification</h1>
-<p><strong>Tru–Blu Oil Australia Pty. Ltd.</strong> is committed to achieving high Quality standards in developing, manufacturing and selling specialist products and services to our chosen markets.</p>
+    summary: 'Our commitment to getting it right first time, certified to ISO 9001.',
+    html: `<p><strong>Tru–Blu Oil Australia Pty. Ltd.</strong> is committed to achieving high Quality standards in developing, manufacturing and selling specialist products and services to our chosen markets.</p>
 <p>We will actively set out to:</p>
 <ul>
 <li>Manufacture all of our products (or to provide services) Right First Time, to deliver them On Time in Full and to achieve complete Customer Satisfaction.</li>
@@ -41,8 +41,8 @@ export const aboutPages: AboutPage[] = [
   {
     slug: 'ohs-policy',
     title: 'OHS Policy & Certification',
-    html: `<h1>OHS Policy &amp; Certification</h1>
-<h2>Obligations</h2>
+    summary: 'How we keep our people, contractors and visitors safe, certified to ISO 45001.',
+    html: `<h2>Obligations</h2>
 <p><strong>Tru-Blu Oil Australia P/L.</strong> recognizes its moral and legal responsibility to provide a safe and healthy work environment for employees, contractors, customers and visitors. This commitment extends to ensuring that the organizations operations do not place the community at risk of injury, illness or property damage.</p>
 <h2>Objectives</h2>
 <p><strong>Tru-Blu Oil Australia P/L.</strong> will:</p>
@@ -80,8 +80,8 @@ export const aboutPages: AboutPage[] = [
   {
     slug: 'environmental-policy-certification',
     title: 'Environmental Policy & Certification',
-    html: `<h1>Environmental Policy &amp; Certification</h1>
-<p>At <strong>Tru-Blu Oil Australia P/L</strong> we are committed to maintaining a high standard of environmental care in conducting our business in its approach to environmental management seeks continuous improvement in performance by taking account of evolving scientific knowledge and community expectations.</p>
+    summary: 'Reducing our environmental impact, certified to ISO 14001.',
+    html: `<p>At <strong>Tru-Blu Oil Australia P/L</strong> we are committed to maintaining a high standard of environmental care in conducting our business in its approach to environmental management seeks continuous improvement in performance by taking account of evolving scientific knowledge and community expectations.</p>
 <p>Specifically, at <strong>Tru-Blu Oil Australia P/L</strong> we are committed to:</p>
 <ul>
 <li>Conduct operations in a manner that preserves the environment.</li>
@@ -97,6 +97,7 @@ export const aboutPages: AboutPage[] = [
   {
     slug: 'testimonials',
     title: 'Testimonials',
+    summary: 'What customers say about Tru-Blu Fuel Saver, Oil Stabiliser and UHT Grease.',
     html: `<h2>Fuel Saver and Oil Stabiliser</h2>
 <h4><i>&#8220;I am a home mechanic who services and repairs 6 family vehicles. I came across <strong>Fuel Saver</strong> and <strong>Oil Stabiliser</strong> over 20 years ago. </i></h4>
 <h5><i>I used the Oil Stabiliser on a Toyota Corona with over 250,000km that had engine and manual transmission leaks. Initially I added I litre of Oil Stabiliser (about 20%) to an oil change and within weeks I noticed significantly less oil drips on the ground where the car was parked. When I replaced the manual transmission oil, together with just under a litre of Oil Stabiliser (25%), the oil drips from the transmission almost ceased over a couple of weeks.</i></h5>
@@ -115,6 +116,7 @@ export const aboutPages: AboutPage[] = [
   {
     slug: 'goods-return-policy',
     title: 'Goods Return Policy',
+    summary: 'How to return goods, and when credits and restocking fees apply.',
     html: `<p>Tru-Blu Oil Australia Pty Ltd (Tru-Blu Oil) is committed to complying with all applicable Australian Consumer Law, including the Australian Consumer Law<br /> under the Competition and Consumer Act 2010 and relevant provisions of Victorian legislation. This Goods Return Policy outlines the procedure for customers<br /> to request a return, refund, repair or replacement of products purchased from Tru-Blu Oil.</p>
 <h3>1. Eligibility for Returns</h3>
 <p>To be eligible for a return, the following conditions must be met:</p>
