@@ -27,8 +27,24 @@
 .prose-tb h2 {
   @apply mt-[20px] mb-[7px] font-display text-[37px] leading-[46.25px] font-semibold text-ink;
 }
+.prose-tb h1 {
+  @apply mb-[7px] text-[44px] leading-[55px] text-ink;
+}
 .prose-tb h3 {
-  @apply mt-[20px] mb-[7px] font-display text-[24px] leading-[30px] font-semibold text-ink;
+  @apply mb-[7px] text-[28px] leading-[35px] text-ink;
+}
+.prose-tb h4 {
+  @apply mb-[7px] text-[23px] leading-[28.75px] text-ink;
+}
+.prose-tb h5 {
+  @apply mb-[7px] text-[18px] leading-[22.5px] text-ink;
+}
+.prose-tb hr {
+  @apply mt-[20px] mb-[19px] border-[#ddd];
+}
+/* PDF links with the old site's icon */
+.prose-tb a.pdf {
+  @apply bg-[url(/content/site/pdf-icon.png)] bg-[length:50px] bg-no-repeat pt-[10px] pb-[30px] pl-[60px] leading-[56px];
 }
 .prose-tb a {
   @apply text-navy;

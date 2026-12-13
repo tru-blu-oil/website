@@ -32,7 +32,7 @@
         <a href={resolve(l.href)} class="border-r border-white/40 px-[31.5px] text-white/90 last:border-0">{l.label}</a>
       {/each}
     </nav>
-    <p class="mt-[28px] leading-[23.8px] text-white/80">
+    <p class="mt-[28px] leading-[23.8px] text-white/40">
       © {new Date().getFullYear()} Tru Blu Oil :: 6 Dunlop Court, Bayswater, Victoria, AUSTRALIA 3153 :: +61 3 9720 4400
     </p>
   </footer>

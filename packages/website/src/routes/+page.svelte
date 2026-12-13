@@ -49,7 +49,7 @@
 <section class="mx-auto grid max-w-[1230px] pb-[65px] md:grid-cols-3">
   {#each cards as card (card.title)}
     <a href={card.href} class="mt-[50px] block text-center">
-      {#if card.image}<img src={card.image} alt={card.label} class="mx-auto h-[80px] w-[300px]" />{/if}
+      {#if card.image}<img src={card.image} alt={card.label} class="mx-auto h-[80px] w-auto" />{/if}
       <h4
         class="mt-[30px] mb-[16px] px-[35px] font-display text-[19px] leading-[23.75px] font-semibold text-ink after:mx-auto after:mt-[20px] after:block after:h-[3px] after:w-[40px] after:bg-accent"
       >

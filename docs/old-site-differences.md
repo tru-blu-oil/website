@@ -101,13 +101,12 @@ sub category, in the grouping's position and order.
 
 The pages were restyled to match the old site's fonts, colours, sizes and spacing, measured in Chrome at 1920px wide. These differences remain:
 
-| Where               | Old site                                                                                                                                                                                | New site                                                                                 |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| About Us            | A list of links to six sub-pages (Company Profile, Quality Policy & Certification, OHS Policy & Certification, Environmental Policy & Certification, Testimonials, Goods Return Policy) | The Company Profile and Certification text on one page; the sub-pages weren't recreated  |
-| Products search box | Site-wide keyword search                                                                                                                                                                | Filters product names and codes as you type                                              |
-| Home slider         | Slider Revolution with its own transitions                                                                                                                                              | A one-second crossfade every 9 seconds, same pictures and order                          |
-| Footer links        | About 3px wider gaps                                                                                                                                                                    | Spacing from the old site's padding, without its stray inline spaces                     |
-| Phones and tablets  | WordPress theme's mobile layout                                                                                                                                                         | Same desktop styles, collapsing to one column with a menu button; not compared in detail |
+| Where               | Old site                                   | New site                                                                                 |
+| ------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| Products search box | Site-wide keyword search                   | Filters product names and codes as you type                                              |
+| Home slider         | Slider Revolution with its own transitions | A one-second crossfade every 9 seconds, same pictures and order                          |
+| Footer links        | About 3px wider gaps                       | Spacing from the old site's padding, without its stray inline spaces                     |
+| Phones and tablets  | WordPress theme's mobile layout            | Same desktop styles, collapsing to one column with a menu button; not compared in detail |
 
 ## Fixed in the comparison
 
