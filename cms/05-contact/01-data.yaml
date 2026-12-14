@@ -1,0 +1,22 @@
+label: Contact and sales
+title: Get in touch
+intro: Call or email our friendly team to place an order or get technical advice.
+tiles:
+  - kind: phone
+    icon: phone
+    title: Phone
+    note: International
+  - kind: email
+    icon: mail
+    title: Email
+    notes:
+      orders: Orders
+      sales: Sales and technical enquiries
+  - kind: visit
+    icon: pin
+    title: Visit us
+    link: Open in Google Maps
+tip:
+  icon: check
+  title: Not sure which product you need?
+  text: Your equipment’s owner’s manual will tell you. If you don’t have it, tell us the make, model and year of your equipment and we’ll find the right product.

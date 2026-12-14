@@ -1,0 +1,12 @@
+label: Industry
+name: Speciality
+slug: speciality
+subCategories:
+  - name: Degreasers
+    slug: degreasers
+  - name: Fire Resistant Hydraulic Fluid
+    slug: fire-resistant-hydraulic-fluid
+  - name: Locomotive Engine Oil
+    slug: locomotive-engine-oil
+  - name: Other
+    slug: other

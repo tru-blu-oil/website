@@ -58,7 +58,7 @@
 
       <!-- Summary -->
       <div>
-        {#if place}<p class="eyebrow">{(place.sub ?? place.category).name}</p>{/if}
+        {#if place}<p class="label">{(place.sub ?? place.category).name}</p>{/if}
         <h1 class="mt-2 font-display text-3xl leading-tight font-bold sm:text-4xl">{p.name}</h1>
 
         {#if sections.length > 1}
@@ -76,7 +76,7 @@
           {#if docs[0]}
             <a href={docs[0].url} target="_blank" rel="noopener" class="btn btn-navy"><Icon name="download" class="size-4" /> Safety data sheet</a>
           {/if}
-          <a href={site.phoneHref} class="btn bg-white text-navy ring-1 ring-slate-300 hover:bg-slate-50"><Icon name="phone" class="size-4" /> Order: {site.phone}</a>
+          <a href={site.phoneHref} class="btn bg-white text-navy ring-1 ring-slate-300 hover:bg-slate-50"><Icon name="phone" class="size-4" /> Order: {site.phone.local}</a>
         </div>
 
         <div class="mt-10 space-y-10">

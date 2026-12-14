@@ -34,7 +34,7 @@
 
 <svelte:head><title>{sub ? `${sub.name} – ${category.name}` : category.name} – Tru Blu Oil</title></svelte:head>
 
-<PageHeader {title} eyebrow={sub ? category.name : 'Industry'} image={fileUrl(category.banner)} {crumbs} />
+<PageHeader {title} label={sub ? category.name : category.label} image={fileUrl(category.banner)} {crumbs} />
 
 <div class="container-x grid gap-10 py-12 lg:grid-cols-[15rem_1fr] lg:py-16">
   <!-- Side navigation: the sub categories here, then the other industries -->

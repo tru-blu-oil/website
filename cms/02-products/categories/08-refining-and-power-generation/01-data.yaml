@@ -1,0 +1,16 @@
+label: Industry
+name: Refining and Power Generation
+slug: refining-and-power-generation
+subCategories:
+  - name: Diesel Generators
+    slug: diesel-generators
+  - name: Turbine Fluid
+    slug: turbine-fluid
+  - name: Gas Generators
+    slug: gas-generators
+  - name: Heat Transfer Fluid
+    slug: heat-transfer-fluid
+  - name: Fire Resistant Hydraulic Fluid
+    slug: fire-resistant-hydraulic-fluid
+  - name: Other
+    slug: other

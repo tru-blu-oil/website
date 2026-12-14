@@ -1,0 +1,16 @@
+label: Industry
+name: Marine
+slug: marine
+subCategories:
+  - name: OB40
+    slug: ob40
+  - name: 4 Stroke Mono Grade Oil
+    slug: 4-stroke-mono-grade-oil
+  - name: Trunk Piston Engine Oil
+    slug: trunk-piston-engine-oil
+  - name: Marine Gear Oil
+    slug: marine-gear-oil
+  - name: Stern Tube Oil
+    slug: stern-tube-oil
+  - name: Other
+    slug: other

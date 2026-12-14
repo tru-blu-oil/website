@@ -30,7 +30,7 @@
 @utility container-x {
   @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
 }
-@utility eyebrow {
+@utility label {
   @apply font-display text-xs font-semibold tracking-[0.18em] text-navy uppercase;
 }
 /* Buttons fill the width on phones (easier to tap, and stack neatly), and size to fit from tablet up. */

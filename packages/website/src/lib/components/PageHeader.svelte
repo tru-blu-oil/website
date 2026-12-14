@@ -6,7 +6,7 @@
   import Icon from './Icon.svelte';
 
   type Crumb = { href?: string; label: string };
-  let { title, image, crumbs = [], eyebrow, children }: { title: string; image?: string; crumbs?: Crumb[]; eyebrow?: string; children?: Snippet } = $props();
+  let { title, image, crumbs = [], label, children }: { title: string; image?: string; crumbs?: Crumb[]; label?: string; children?: Snippet } = $props();
   const bg = $derived(image ?? fileUrl(site.banner));
   const trail = $derived([{ href: resolve('/'), label: 'Home' }, ...crumbs]);
 </script>
@@ -29,7 +29,7 @@
         {/each}
       </ol>
     </nav>
-    {#if eyebrow}<p class="mt-6 eyebrow !text-sky">{eyebrow}</p>{/if}
+    {#if label}<p class="mt-6 label !text-sky">{label}</p>{/if}
     <h1 class="mt-3 max-w-3xl font-display text-3xl leading-tight font-bold text-white sm:text-5xl">{title}</h1>
     <span class="mt-5 block h-1 w-16 rounded-full bg-accent"></span>
     {@render children?.()}

@@ -43,19 +43,21 @@ There is no CMS app: edit the files in `cms/` and commit. They're converted when
 ```text
 cms/
   00-site/                business details and site images (see below)
-  01-products/
+  01-home/                the home page text and slideshow (see below)
+  02-products/
+    01-data.yaml          the Products page text
     categories/           the industries and their sub categories
     skus/                 one folder per product
-  02-toll-blending/       the Toll Blending page text (see below)
-  03-about/
-  04-contact/             empty for now (the page uses 00-site's details)
+  03-toll-blending/       the Toll Blending page text (see below)
+  04-about/
+  05-contact/             the Contact page text (the details themselves are in 00-site)
 ```
 
 ```text
-cms/01-products/
+cms/02-products/
   categories/
     01-automotive/
-      01-data.yaml          name, slug and its sub categories
+      01-data.yaml          label (above the name on its page), name, slug and its sub categories
       02-banner.jpg         banner, used by every page under the category
       03-tile.jpg           optional 4:3 crop (800×600) for the category's tile; else the banner
   skus/
@@ -127,31 +129,93 @@ its slug, or `listedUnder` names a sub category that doesn't exist.
 
 ```text
 cms/00-site/
-  01-data.yaml       phone, international phone, orders and sales emails, address
+  01-data.yaml       phone (local, international), email (orders, sales) and address
+                     (line, lines, and mapSearch: what the Google Maps link searches for)
   02-logo.png
   03-favicon.png
   04-banner.jpg      default page banner (pages without their own)
   05-certified.jpg   ISO certification marks
-  slides/            home page slideshow (01-offshore-platform.jpg …); starts on a random one,
-                     then plays in file name order;
-                     1920×1080 JPEGs, ideally under 400 KB
 ```
 
 A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
 
+## Home page
+
+`cms/01-home/01-data.yaml` holds the home page text: the hero, the facts strip (`{count}` in a
+value becomes the number of products), the "Our range" heading, the "Why Tru-Blu" cards, the
+quote and the box at the bottom. Each card and the quote name a site `page` such as
+`/toll-blending` or `/about/testimonials`; `pnpm cms` stops if the page doesn't exist.
+
+```text
+cms/01-home/
+  01-data.yaml
+  slides/            the slideshow (01-offshore-platform.jpg …); starts on a random one,
+                     then plays in file name order; 1920×1080 JPEGs, ideally under 400 KB
+```
+
+## Data file layout
+
+Fields that belong together are grouped, with the group's name once and its fields indented
+under it:
+
+```yaml
+range:
+  label: Our range
+  title: Find the right oil for the job
+  link: All products
+```
+
+A group's list of entries is called `items` (or `cards`, `tiles`), e.g. `links.items` on the
+About page and `steps.items` on Toll Blending.
+
 ## Toll Blending page
 
-`cms/02-toll-blending/01-data.yaml` holds all of the page's text: the title and intro, the three
-cards (each with an icon from the list in the file), the numbered steps (numbers come from the
+`cms/03-toll-blending/01-data.yaml` holds all of the page's text: the label above the title, the title and intro, the three
+cards (each with an `icon`), the numbered steps (numbers come from the
 order) and the box at the bottom. Add or remove cards and steps by adding or removing entries.
+
+## Icons
+
+`icon` fields (Toll Blending cards, Contact page tiles and tip) take one of:
+`flask`, `factory`, `shield`, `check`, `quote`, `phone`, `mail`, `pin`. `pnpm cms` stops on any
+other name.
+
+## Contact page
+
+`cms/05-contact/01-data.yaml` holds the page's text. The phone numbers, emails and address
+themselves come from `cms/00-site/01-data.yaml`.
+
+```yaml
+tiles: # in order; reorder or remove freely
+  - kind: phone # phone, email or visit: what the tile shows
+    icon: phone
+    title: Phone
+    note: International # before the international number
+  - kind: email
+    icon: mail
+    title: Email
+    notes:
+      orders: Orders
+      sales: Sales and technical enquiries
+  - kind: visit
+    icon: pin
+    title: Visit us
+    link: Open in Google Maps
+tip: # the box under the tiles
+  icon: check
+  title: Not sure which product you need?
+  text: …
+```
 
 ## About pages
 
-Each About page is a folder in `cms/03-about/`; the folder number sets the menu order.
+`cms/04-about/01-data.yaml` holds the About page's own text: title, intro, facts, and the link cards (`links.items`: which page
+each opens, with its title and text).
+Each About sub page is a folder in `cms/04-about/`; the folder number sets the menu order.
 
 ```text
-cms/03-about/02-quality-policy-certification/
-  01-data.yaml       title, slug, summary (shown on the About page), documents
+cms/04-about/02-quality-policy-certification/
+  01-data.yaml       label, title, slug, documents
   02-content.md      the page text, in Markdown
   90-certificate.pdf
 ```

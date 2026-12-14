@@ -27,15 +27,15 @@
       </p>
       <ul class="mt-6 space-y-3 text-sm">
         <li>
-          <a href={site.phoneHref} class="flex items-center gap-3 hover:text-white"><Icon name="phone" class="size-4 text-sky" /> {site.phone}</a>
+          <a href={site.phoneHref} class="flex items-center gap-3 hover:text-white"><Icon name="phone" class="size-4 text-sky" /> {site.phone.local}</a>
         </li>
         <li>
-          <a href="mailto:{site.ordersEmail}" class="flex items-center gap-3 hover:text-white"><Icon name="mail" class="size-4 text-sky" /> {site.ordersEmail}</a>
+          <a href="mailto:{site.email.orders}" class="flex items-center gap-3 hover:text-white"><Icon name="mail" class="size-4 text-sky" /> {site.email.orders}</a>
         </li>
         <li>
           <a href={site.mapUrl} target="_blank" rel="noopener" class="flex items-start gap-3 hover:text-white">
             <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-sky" />
-            {site.address}
+            {site.address.line}
           </a>
         </li>
       </ul>

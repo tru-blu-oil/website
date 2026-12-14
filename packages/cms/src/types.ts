@@ -7,6 +7,8 @@ export type SubCategory = { name: string; slug: string; products: ProductCard[] 
 
 /** categories.json: every category in display order, with its sub categories and their products. */
 export type Category = {
+  /** The small line above the name on the industry's own page. */
+  label: string;
   name: string;
   slug: string;
   banner?: string;
@@ -38,17 +40,13 @@ export type ProductIndex = ProductCard[];
 
 /** site.json: business details and site images. */
 export type Site = {
-  phone: string;
-  phoneInternational: string;
-  /** tel: link made from phoneInternational. */
+  phone: { local: string; international: string };
+  /** tel: link made from phone.international. */
   phoneHref: string;
-  ordersEmail: string;
-  salesEmail: string;
-  /** One line, e.g. for the footer. */
-  address: string;
-  /** The address over several lines, for the contact page. */
-  addressLines: string[];
-  /** Google Maps search for the address. */
+  email: { orders: string; sales: string };
+  /** line: one line, e.g. for the footer; lines: for the contact page; mapSearch: what the Google Maps link searches for. */
+  address: { line: string; lines: string[]; mapSearch: string };
+  /** Google Maps search for address.mapSearch. */
   mapUrl: string;
   logo: string;
   favicon: string;
@@ -56,23 +54,82 @@ export type Site = {
   banner: string;
   /** Certification marks image. */
   certified: string;
-  /** Home page slideshow, in order. */
-  slides: string[];
 };
 
-/** about.json: the About pages, in menu order. */
-export type AboutPage = { title: string; slug: string; summary: string; html: string; documents: { label: string; url: string }[] };
+/** about.json: the About page text, and every About sub page in menu order. */
+export type About = {
+  label: string;
+  title: string;
+  /** page: slug of the About page the intro button opens. */
+  intro: { label: string; title: string; text: string; button: string; page: string };
+  facts: { value: string; label: string }[];
+  /** The link cards: button is the text on each card; items are in order, each naming the About page it opens. */
+  links: { label: string; title: string; button: string; items: { page: string; title: string; text: string }[] };
+  pages: AboutPage[];
+};
 
-/** Icons a Toll Blending card can use (all exist in the website's Icon component). */
-export const TOLL_ICONS = ['flask', 'factory', 'shield', 'check', 'quote', 'phone', 'mail', 'pin'] as const;
+export type AboutPage = {
+  /** The small line above the title. */
+  label: string;
+  title: string;
+  slug: string;
+  html: string;
+  documents: { label: string; url: string }[];
+};
+
+/** Icons a page can name in cms/ (all exist in the website's Icon component). */
+export const ICONS = ['flask', 'factory', 'shield', 'check', 'quote', 'phone', 'mail', 'pin'] as const;
+export type CmsIcon = (typeof ICONS)[number];
 
 /** toll-blending.json: the Toll Blending page text. */
 export type TollBlending = {
+  /** The small label above the title. */
+  label: string;
   title: string;
   intro: string;
-  points: { icon: (typeof TOLL_ICONS)[number]; title: string; text: string }[];
-  stepsLabel: string;
-  stepsTitle: string;
-  steps: { title: string; text: string }[];
+  points: { icon: CmsIcon; title: string; text: string }[];
+  steps: { label: string; title: string; items: { title: string; text: string }[] };
   contact: { title: string; text: string };
+};
+
+/** products-page.json: the Products page text and the label on industry pages. */
+export type ProductsPage = {
+  /** The label above the title, with {count} already replaced by the number of products. */
+  label: string;
+  title: string;
+  browse: { title: string };
+};
+
+/** contact.json: the Contact page text (the details themselves are in site.json). */
+/** A Contact page tile; kind sets what it shows (the details come from site.json). */
+export type ContactTile =
+  | { kind: 'phone'; icon: CmsIcon; title: string; /** Before the international number. */ note: string }
+  | { kind: 'email'; icon: CmsIcon; title: string; notes: { orders: string; sales: string } }
+  | { kind: 'visit'; icon: CmsIcon; title: string; /** The map link's text. */ link: string };
+
+export type Contact = {
+  label: string;
+  title: string;
+  intro: string;
+  /** The tiles, in order. */
+  tiles: ContactTile[];
+  /** The box under the tiles. */
+  tip: { icon: CmsIcon; title: string; text: string };
+};
+
+/** home.json: the home page text and slideshow. */
+export type Home = {
+  label: string;
+  title: string;
+  intro: string;
+  buttons: { browse: string; toll: string };
+  /** The facts strip; {count} in a value is already replaced by the number of products. */
+  facts: { value: string; label: string }[];
+  range: { label: string; title: string; link: string };
+  /** A card's page is a site path, e.g. /toll-blending or /about/testimonials. */
+  why: { label: string; title: string; cards: { icon: CmsIcon; title: string; text: string; showCertified?: boolean; link: string; page: string }[] };
+  quote: { text: string; by: string; link: string; page: string };
+  contact: { title: string; text: string };
+  /** Slideshow images, in order. */
+  slides: string[];
 };

@@ -60,7 +60,7 @@
       </a>
       <a href={site.phoneHref} class="btn hidden btn-primary !px-5 !py-2.5 sm:inline-flex">
         <Icon name="phone" class="size-4" />
-        {site.phone}
+        {site.phone.local}
       </a>
       <button
         class="grid size-10 place-items-center rounded-full lg:hidden {solid ? 'text-ink' : 'text-white'}"
@@ -79,7 +79,7 @@
         {#each nav as item (item.href)}
           <a href={item.href} class="block py-4 font-display font-semibold text-ink">{item.label}</a>
         {/each}
-        <a href={site.phoneHref} class="my-4 btn btn-primary"><Icon name="phone" class="size-4" /> Call {site.phone}</a>
+        <a href={site.phoneHref} class="my-4 btn btn-primary"><Icon name="phone" class="size-4" /> Call {site.phone.local}</a>
       </div>
     </nav>
   {/if}

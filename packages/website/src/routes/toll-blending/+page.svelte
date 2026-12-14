@@ -7,7 +7,7 @@
 
 <svelte:head><title>Toll Blending – Tru Blu Oil</title></svelte:head>
 
-<PageHeader title={t.title} eyebrow="Services" crumbs={[{ label: 'Toll Blending' }]}>
+<PageHeader title={t.title} label={t.label} crumbs={[{ label: 'Toll Blending' }]}>
   <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">
     {t.intro}
   </p>
@@ -27,10 +27,10 @@
 
 <section class="bg-white py-14 sm:py-20">
   <div class="container-x">
-    <p class="eyebrow">{t.stepsLabel}</p>
-    <h2 class="mt-2 font-display text-3xl font-bold">{t.stepsTitle}</h2>
+    <p class="label">{t.steps.label}</p>
+    <h2 class="mt-2 font-display text-3xl font-bold">{t.steps.title}</h2>
     <ol class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {#each t.steps as s, i (s.title)}
+      {#each t.steps.items as s, i (s.title)}
         <li class="relative rounded-2xl bg-slate-50 p-7 ring-1 ring-slate-200/70">
           <span class="font-display text-4xl font-extrabold text-accent">{String(i + 1).padStart(2, '0')}</span>
           <h3 class="mt-3 font-display text-lg font-bold">{s.title}</h3>
@@ -50,7 +50,7 @@
       </div>
       <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
       <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
-        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone}</a>
+        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone.local}</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>
     </div>

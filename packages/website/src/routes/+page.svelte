@@ -1,12 +1,15 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import CategoryCard from '#lib/components/CategoryCard.svelte';
-  import Icon, { type IconName } from '#lib/components/Icon.svelte';
+  import type { Path } from '$app/types';
+  import Icon from '#lib/components/Icon.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
-  import { categories, fileUrl, products } from '#lib/catalog.ts';
-  import { site } from '#lib/site.ts';
+  import { categories, fileUrl } from '#lib/catalog.ts';
+  import { home as t, site } from '#lib/site.ts';
 
-  const images = site.slides.map((s) => fileUrl(s)!);
+  const images = t.slides.map((s) => fileUrl(s)!);
+  // The converter checks every page in cms/01-home is a real page on the site.
+  const link = (page: string) => resolve(page as Path);
   const certified = fileUrl(site.certified);
 
   // Starts on a random picture once the page is running in the browser (the prerendered page can't
@@ -18,41 +21,11 @@
     const id = setInterval(() => (current = (current + 1) % images.length), 7000);
     return () => clearInterval(id);
   });
-
-  const stats = [
-    { value: '1979', label: 'Blending in Australia since' },
-    { value: '28', label: 'Blenders, 500 L to 40,000 L' },
-    { value: '230,000+ L', label: 'Blending capacity at any one time' },
-    { value: `${products.length}+`, label: 'Products in the range' },
-  ];
-  const features: { icon: IconName; title: string; text: string; href: string; cta: string }[] = [
-    {
-      icon: 'flask',
-      title: 'Tru-Blu products',
-      text: 'Lubricant oils for automotive, marine, industrial, garden and agricultural use. We also distribute Therminol and Fyrquel products.',
-      href: resolve('/products'),
-      cta: 'Browse the range',
-    },
-    {
-      icon: 'factory',
-      title: 'Toll blending',
-      text: 'Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.',
-      href: resolve('/toll-blending'),
-      cta: 'About toll blending',
-    },
-    {
-      icon: 'shield',
-      title: 'Industry certified',
-      text: 'Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.',
-      href: resolve('/about/[page]', { page: 'quality-policy-certification' }),
-      cta: 'Our certifications',
-    },
-  ];
 </script>
 
 <svelte:head>
   <title>Tru Blu Oil – Australian lubricant blender since 1979</title>
-  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call {site.phone}." />
+  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call {site.phone.local}." />
 </svelte:head>
 
 <!-- Hero -->
@@ -76,15 +49,13 @@
 
   <div class="pointer-events-none relative z-30 container-x pt-[calc(5rem+56.25vw)] pb-20 sm:pt-36 lg:pt-40">
     <div class="pointer-events-auto max-w-2xl">
-      <p class="eyebrow !text-sky">Lubrication synergy</p>
-      <h1 class="mt-4 font-display text-4xl leading-[1.1] font-extrabold text-white sm:text-6xl">Blending lubricants in Australia since 1979</h1>
-      <p class="mt-6 max-w-xl text-lg leading-8 text-white/80">
-        Engine oils, hydraulic fluids, gear oils and greases, made in Melbourne by one of Australia’s largest independent blenders.
-      </p>
+      <p class="label !text-sky">{t.label}</p>
+      <h1 class="mt-4 font-display text-4xl leading-[1.1] font-extrabold text-white sm:text-6xl">{t.title}</h1>
+      <p class="mt-6 max-w-xl text-lg leading-8 text-white/80">{t.intro}</p>
       <div class="mt-8 max-w-xl"><SearchBox id="hero-search" /></div>
       <div class="mt-6 flex flex-wrap gap-3">
-        <a href={resolve('/products')} class="btn btn-primary">Browse products <Icon name="arrowRight" class="size-4" /></a>
-        <a href={resolve('/toll-blending')} class="btn btn-ghost">Toll blending</a>
+        <a href={resolve('/products')} class="btn btn-primary">{t.buttons.browse} <Icon name="arrowRight" class="size-4" /></a>
+        <a href={resolve('/toll-blending')} class="btn btn-ghost">{t.buttons.toll}</a>
       </div>
     </div>
   </div>
@@ -100,7 +71,7 @@
 <section class="relative z-20 -mt-12">
   <div class="container-x">
     <dl class="grid grid-cols-2 divide-slate-100 card lg:grid-cols-4 lg:divide-x">
-      {#each stats as s (s.label)}
+      {#each t.facts as s (s.label)}
         <div class="p-6 sm:p-8">
           <dt class="text-sm text-slate-500">{s.label}</dt>
           <dd class="mt-1 font-display text-2xl font-extrabold whitespace-nowrap text-navy xl:text-3xl">{s.value}</dd>
@@ -114,11 +85,12 @@
 <section class="container-x py-20 sm:py-24">
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
-      <p class="eyebrow">Our range</p>
-      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">Find the right oil for the job</h2>
+      <p class="label">{t.range.label}</p>
+      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">{t.range.title}</h2>
     </div>
     <a href={resolve('/products')} class="flex items-center gap-2 font-display text-sm font-semibold text-navy hover:gap-3">
-      All products <Icon name="arrowRight" class="size-4" />
+      {t.range.link}
+      <Icon name="arrowRight" class="size-4" />
     </a>
   </div>
   <div class="mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
@@ -130,17 +102,17 @@
 <section class="bg-white py-20 sm:py-24">
   <div class="container-x">
     <div class="max-w-2xl">
-      <p class="eyebrow">Why Tru-Blu</p>
-      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">Australian made, independently blended</h2>
+      <p class="label">{t.why.label}</p>
+      <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">{t.why.title}</h2>
     </div>
     <div class="mt-12 grid gap-6 md:grid-cols-3">
-      {#each features as f (f.title)}
-        <a href={f.href} class="group flex flex-col rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-200/70 transition hover:bg-white hover:shadow-lg">
+      {#each t.why.cards as f (f.title)}
+        <a href={link(f.page)} class="group flex flex-col rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-200/70 transition hover:bg-white hover:shadow-lg">
           <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><Icon name={f.icon} class="size-6" /></span>
           <h3 class="mt-6 font-display text-xl font-bold">{f.title}</h3>
           <p class="mt-3 flex-1 leading-7 text-slate-600">{f.text}</p>
-          {#if f.icon === 'shield' && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}
-          <span class="mt-6 flex items-center gap-2 font-display text-sm font-semibold text-navy group-hover:gap-3">{f.cta} <Icon name="arrowRight" class="size-4" /></span>
+          {#if f.showCertified && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}
+          <span class="mt-6 flex items-center gap-2 font-display text-sm font-semibold text-navy group-hover:gap-3">{f.link} <Icon name="arrowRight" class="size-4" /></span>
         </a>
       {/each}
     </div>
@@ -151,15 +123,13 @@
 <section class="container-x py-20 sm:py-24">
   <figure class="mx-auto max-w-3xl text-center">
     <Icon name="quote" class="mx-auto size-10 text-accent" />
-    <blockquote class="mt-6 font-display text-xl leading-relaxed font-semibold text-ink sm:text-2xl">
-      “The bushes on my truck are ten years old now and are just coming to the end of their life … the trucks owned by other drivers have used a variety of different greases from
-      other companies and their bushes have lasted 5 years or less.”
-    </blockquote>
-    <figcaption class="mt-6 text-sm text-slate-500">Richard Allsop, who runs four recycling trucks, on Tru-Blu UHT Grease</figcaption>
+    <blockquote class="mt-6 font-display text-xl leading-relaxed font-semibold text-ink sm:text-2xl">{t.quote.text}</blockquote>
+    <figcaption class="mt-6 text-sm text-slate-500">{t.quote.by}</figcaption>
   </figure>
   <div class="text-center">
-    <a href={resolve('/about/[page]', { page: 'testimonials' })} class="mt-4 inline-flex items-center gap-2 font-display text-sm font-semibold text-navy hover:gap-3">
-      Read testimonials <Icon name="arrowRight" class="size-4" />
+    <a href={link(t.quote.page)} class="mt-4 inline-flex items-center gap-2 font-display text-sm font-semibold text-navy hover:gap-3">
+      {t.quote.link}
+      <Icon name="arrowRight" class="size-4" />
     </a>
   </div>
 </section>
@@ -170,12 +140,12 @@
     <div class="absolute -top-24 -right-24 -z-10 size-72 rounded-full bg-accent/20 blur-3xl"></div>
     <div class="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
       <div class="max-w-xl">
-        <h2 class="font-display text-3xl font-bold text-white">Not sure which product you need?</h2>
-        <p class="mt-3 text-white/75">Have your equipment’s make, model and year handy and our team will find the right product for you.</p>
+        <h2 class="font-display text-3xl font-bold text-white">{t.contact.title}</h2>
+        <p class="mt-3 text-white/75">{t.contact.text}</p>
       </div>
       <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
       <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
-        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone}</a>
+        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone.local}</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>
     </div>

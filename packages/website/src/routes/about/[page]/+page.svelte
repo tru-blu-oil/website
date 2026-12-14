@@ -10,7 +10,7 @@
 
 <svelte:head><title>{data.page.title} – Tru Blu Oil</title></svelte:head>
 
-<PageHeader title={data.page.title} eyebrow="About Tru-Blu" crumbs={[{ href: resolve('/about'), label: 'About' }, { label: data.page.title }]} />
+<PageHeader title={data.page.title} label={data.page.label} crumbs={[{ href: resolve('/about'), label: 'About' }, { label: data.page.title }]} />
 
 <div class="container-x grid gap-10 py-12 lg:grid-cols-[15rem_1fr] lg:py-16">
   <nav class="order-last lg:order-first" aria-label="About pages">
