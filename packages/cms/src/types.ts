@@ -62,3 +62,17 @@ export type Site = {
 
 /** about.json: the About pages, in menu order. */
 export type AboutPage = { title: string; slug: string; summary: string; html: string; documents: { label: string; url: string }[] };
+
+/** Icons a Toll Blending card can use (all exist in the website's Icon component). */
+export const TOLL_ICONS = ['flask', 'factory', 'shield', 'check', 'quote', 'phone', 'mail', 'pin'] as const;
+
+/** toll-blending.json: the Toll Blending page text. */
+export type TollBlending = {
+  title: string;
+  intro: string;
+  points: { icon: (typeof TOLL_ICONS)[number]; title: string; text: string }[];
+  stepsLabel: string;
+  stepsTitle: string;
+  steps: { title: string; text: string }[];
+  contact: { title: string; text: string };
+};

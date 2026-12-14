@@ -1,0 +1,26 @@
+title: Toll blending
+intro: Tailor-made lubricants, blended to your needs, with the largest blending capacity of any independent lubricant manufacturer in Australia.
+points:
+  - icon: flask
+    title: Quality ingredients
+    text: Only high quality base oils and additives, sourced from the top local and global suppliers.
+  - icon: factory
+    title: Experienced team
+    text: Our chemists and blenders make sure every batch is a quality product.
+  - icon: shield
+    title: Tested every batch
+    text: Every oil is tested after blending against API, SAE and ASTM standards, as well as our own strict quality standards.
+stepsLabel: How it works
+stepsTitle: From enquiry to your branded product
+steps:
+  - title: Talk to us
+    text: Tell us about the product, volumes and packaging you need.
+  - title: Formulate
+    text: Our chemists match or develop the specification with you.
+  - title: Blend and test
+    text: We blend in our Bayswater plant and test every batch.
+  - title: Pack and brand
+    text: Filled and labelled under your own private label.
+contact:
+  title: Let’s talk about your product
+  text: Speak with our sales and technical staff about a custom solution.

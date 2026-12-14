@@ -4,6 +4,7 @@
 //   packages/website/src/lib/cms/products/<slug>.json one product page each
 //   packages/website/src/lib/cms/site.json            business details and site images
 //   packages/website/src/lib/cms/about.json           the About pages, in order
+//   packages/website/src/lib/cms/toll-blending.json   the Toll Blending page text
 //   packages/website/static/files/…                   every image and PDF those point to
 // Run with `pnpm cms` (or `pnpm dev`, which reruns it when cms/ changes). Stops with a list of
 // problems if the files disagree with each other, and writes nothing.
@@ -11,7 +12,7 @@ import { marked } from 'marked';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
-import type { AboutPage, Category, Place, Product, ProductCard, ProductIndex, Site } from './types.ts';
+import { TOLL_ICONS, type AboutPage, type Category, type Place, type Product, type ProductCard, type ProductIndex, type Site, type TollBlending } from './types.ts';
 
 const root = path.resolve(import.meta.dirname, '../../..');
 const src = path.join(root, 'cms');
@@ -53,7 +54,7 @@ const section = (name: string) =>
     if (!dir) throw new Error(`${path.relative(root, parent)} has no ${part} folder`);
     return path.join(parent, dir);
   }, src);
-const [siteDir, categoriesDir, productsDir, aboutDir] = ['site', 'products/categories', 'products/skus', 'about'].map(section);
+const [siteDir, categoriesDir, productsDir, tollDir, aboutDir] = ['site', 'products/categories', 'products/skus', 'toll-blending', 'about'].map(section);
 const rel = (dir: string) => path.relative(root, dir);
 const readYaml = (file?: string) => (file ? parse(fs.readFileSync(file, 'utf8')) : undefined);
 const findImage = (files: Map<string, string>, base: string) => [...files.entries()].find(([n]) => IMAGE.test(n) && n.replace(IMAGE, '') === base)?.[1];
@@ -160,6 +161,11 @@ const about = subfolders(path.join(aboutDir)).flatMap((dir): AboutPage[] => {
   ];
 });
 
+// Toll Blending page.
+const toll: TollBlending | undefined = readYaml(folder(tollDir).get('data.yaml'));
+if (!toll) problems.push(`${rel(tollDir)}: no data.yaml`);
+for (const p of toll?.points ?? []) if (!TOLL_ICONS.includes(p.icon)) problems.push(`${rel(tollDir)}: icon "${p.icon}" isn't one of ${TOLL_ICONS.join(', ')}`);
+
 const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
 for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categories use the slug "${x}"`);
 for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
@@ -223,6 +229,7 @@ write('site.json', {
   slides,
 } satisfies Site);
 write('about.json', about);
+write('toll-blending.json', toll);
 for (const [from, to] of copies) {
   fs.mkdirSync(path.dirname(path.join(filesOut, to)), { recursive: true });
   fs.copyFileSync(from, path.join(filesOut, to));

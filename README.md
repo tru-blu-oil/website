@@ -29,6 +29,7 @@ runs), `build`, `preview`, `check` (type-checks), `pnpm cms` (convert only), `pn
 | `packages/website/src/lib/cms/products/<slug>.json` | One product page each: sections, downloads, places    |
 | `packages/website/src/lib/cms/site.json`            | Phone, emails, address and site images                |
 | `packages/website/src/lib/cms/about.json`           | The About pages, in menu order                        |
+| `packages/website/src/lib/cms/toll-blending.json`   | The Toll Blending page text                           |
 | `packages/website/static/files/`                    | Every image and PDF, with a readable name             |
 
 The shapes are in `packages/cms/src/types.ts`. `pnpm build`, `dev` and `check` run it first.
@@ -45,7 +46,7 @@ cms/
   01-products/
     categories/           the industries and their sub categories
     skus/                 one folder per product
-  02-toll-blending/       empty for now (the page text is still in the website)
+  02-toll-blending/       the Toll Blending page text (see below)
   03-about/
   04-contact/             empty for now (the page uses 00-site's details)
 ```
@@ -137,6 +138,12 @@ cms/00-site/
 ```
 
 A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
+
+## Toll Blending page
+
+`cms/02-toll-blending/01-data.yaml` holds all of the page's text: the title and intro, the three
+cards (each with an icon from the list in the file), the numbered steps (numbers come from the
+order) and the box at the bottom. Add or remove cards and steps by adding or removing entries.
 
 ## About pages
 
