@@ -129,8 +129,10 @@ its slug, or `listedUnder` names a sub category that doesn't exist.
 
 ```text
 cms/00-site/
-  01-data.yaml       phone (local, international), email (orders, sales) and address
-                     (line, lines, and mapSearch: what the Google Maps link searches for)
+  01-data.yaml       name (used in page titles), url (the site's public address),
+                     phone (local, international), email (orders, sales) and address
+                     (line, lines, mapSearch: what the Google Maps link searches for,
+                     and street, suburb, state, postcode, country for search engines)
   02-logo.png
   03-favicon.png
   04-banner.jpg      default page banner (pages without their own)
@@ -138,6 +140,19 @@ cms/00-site/
 ```
 
 A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
+
+## Search engines
+
+Every page gets a title, a description, a canonical address, link-preview tags and breadcrumbs for
+search engines; the home page also describes the business (from `cms/00-site/01-data.yaml`).
+`pnpm cms` writes `sitemap.xml` and `robots.txt`, listing every page.
+
+- **Descriptions** (the text under a page's link in Google) are made automatically: products from the
+  start of their description, industries and sub categories from their names and products, other
+  pages from their intro. To write one yourself, add `description:` to the page's `data.yaml` (or to
+  a sub category's entry in its category's `data.yaml`). Keep it under about 160 characters.
+- **The site's address:** canonical links, the sitemap and link previews start with `url` in
+  `cms/00-site/01-data.yaml`. Change it when the site moves to its own domain.
 
 ## Banners
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import { fileUrl } from '#lib/catalog.ts';
   import { aboutPages } from '#lib/site.ts';
@@ -8,7 +9,7 @@
   let { data }: PageProps = $props();
 </script>
 
-<svelte:head><title>{data.page.title} – Tru Blu Oil</title></svelte:head>
+<Seo title={data.page.title} description={data.page.description} />
 
 <PageHeader title={data.page.title} label={data.page.label} crumbs={[{ href: resolve('/about'), label: 'About' }, { label: data.page.title }]} />
 

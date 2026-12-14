@@ -9,6 +9,7 @@
 //   packages/website/src/lib/cms/contact.json         the Contact page text
 //   packages/website/src/lib/cms/home.json            the home page text and slideshow
 //   packages/website/static/files/…                   every image and PDF those point to
+//   packages/website/static/sitemap.xml, robots.txt   every page, for search engines
 // Run with `pnpm cms` (or `pnpm dev`, which reruns it when cms/ changes). Stops with a list of
 // problems if the files disagree with each other, and writes nothing.
 import { marked } from 'marked';
@@ -85,6 +86,25 @@ const [siteDir, homeDir, productsPageDir, categoriesDir, productsDir, tollDir, a
 ].map(section);
 const rel = (dir: string) => path.relative(root, dir);
 const readYaml = (file?: string) => (file ? parse(fs.readFileSync(file, 'utf8')) : undefined);
+/** A page description from HTML or plain text: whole sentences up to about 160 characters. */
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ' };
+const plain = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, e: string) => ENTITIES[e])
+    .replace(/\s+/g, ' ')
+    .trim();
+const summary = (html: string) => {
+  // Headings are left out unless the text is nothing but headings.
+  const text = plain(html.replace(/<h[1-6][^>]*>.*?<\/h[1-6]>/gs, ' ')) || plain(html);
+  if (text.length <= 160) return text;
+  let out = '';
+  for (const s of text.match(/[^.!?]+[.!?]+(\s|$)/g) ?? []) {
+    if ((out + s).trim().length > 160) break;
+    out += s;
+  }
+  return out.trim().length >= 60 ? out.trim() : text.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+};
 const findImage = (files: Map<string, string>, base: string) => [...files.entries()].find(([n]) => IMAGE.test(n) && n.replace(IMAGE, '') === base)?.[1];
 
 /** Files to copy into the site: [source, path under static/files]. */
@@ -96,7 +116,7 @@ const publish = (from: string | undefined, to: string) => {
 };
 
 // Categories and their sub categories, in display order.
-type CategoryFile = { label: string; name: string; slug: string; subCategories?: { name: string; slug: string }[] };
+type CategoryFile = { label: string; name: string; slug: string; description?: string; subCategories?: { name: string; slug: string; description?: string }[] };
 const categories = subfolders(path.join(categoriesDir)).flatMap((dir) => {
   const files = folder(path.join(categoriesDir, dir));
   const data: CategoryFile | undefined = readYaml(files.get('data.yaml'));
@@ -116,7 +136,7 @@ const categories = subfolders(path.join(categoriesDir)).flatMap((dir) => {
 const subIds = categories.flatMap((c) => c.subCategories.map((s) => `${c.slug}/${s.slug}`));
 
 // Products.
-type ProductFile = { name: string; slug: string; isFlagship?: boolean; listedUnder?: string[] };
+type ProductFile = { name: string; slug: string; description?: string; isFlagship?: boolean; listedUnder?: string[] };
 const products = subfolders(path.join(productsDir)).flatMap((dir) => {
   const files = folder(path.join(productsDir, dir));
   const data: ProductFile | undefined = readYaml(files.get('data.yaml'));
@@ -132,15 +152,18 @@ const products = subfolders(path.join(productsDir)).flatMap((dir) => {
   const image = findImage(files, 'image');
   const pdfs = [...files.keys()].filter((n) => n.endsWith('.pdf')).sort((a, b) => Number(b === 'msds.pdf') - Number(a === 'msds.pdf') || a.localeCompare(b));
   const card: ProductCard = { name: data.name, slug: data.slug, image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`) };
+  const sections = SECTIONS.flatMap(([id, label]) => {
+    const html = markdown(id);
+    return html ? [{ id, label, html }] : [];
+  });
+  const intro = sections.find((s) => s.id === 'description')?.html;
   return [
     {
       card,
+      description: data.description ?? (intro ? summary(intro) : `${data.name} from Tru-Blu Oil.`),
       isFlagship: !!data.isFlagship,
       listedUnder,
-      sections: SECTIONS.flatMap(([id, label]) => {
-        const html = markdown(id);
-        return html ? [{ id, label, html }] : [];
-      }),
+      sections,
       more: markdown('more'),
       documents: pdfs.map((n) => ({
         label: n === 'msds.pdf' ? `Material Safety Data Sheet – ${data.name}` : n.slice(0, -4).replace(/[-_]+/g, ' '),
@@ -155,7 +178,11 @@ type SiteFile = Omit<Site, 'phoneHref' | 'mapUrl' | 'logo' | 'favicon' | 'banner
 const siteFiles = folder(path.join(siteDir));
 const siteData: SiteFile | undefined = readYaml(siteFiles.get('data.yaml'));
 if (!siteData) problems.push(`${rel(siteDir)}: no data.yaml`);
-else if (!siteData.address?.mapSearch) problems.push(`${rel(siteDir)}: no address mapSearch in data.yaml`);
+else {
+  if (!siteData.address?.mapSearch) problems.push(`${rel(siteDir)}: no address mapSearch in data.yaml`);
+  if (!siteData.name) problems.push(`${rel(siteDir)}: no name in data.yaml`);
+  if (!/^https:\/\/[^\s]+[^/]$/.test(siteData.url ?? '')) problems.push(`${rel(siteDir)}: url should be the site's https:// address, without a slash at the end`);
+}
 const siteImage = (name: string) => {
   const file = findImage(siteFiles, name);
   if (!file) problems.push(`${rel(siteDir)}: no ${name} image`);
@@ -169,7 +196,7 @@ const slideFiles = fs
   .sort();
 
 // About pages, in folder order. Their PDFs are listed (with a label) in data.yaml.
-type AboutFile = { label: string; title: string; slug: string; documents?: { file: string; label: string }[] };
+type AboutFile = { label: string; title: string; slug: string; description?: string; documents?: { file: string; label: string }[] };
 const about = subfolders(path.join(aboutDir)).flatMap((dir): AboutPage[] => {
   const files = folder(path.join(aboutDir, dir));
   const data: AboutFile | undefined = readYaml(files.get('data.yaml'));
@@ -178,19 +205,21 @@ const about = subfolders(path.join(aboutDir)).flatMap((dir): AboutPage[] => {
   for (const d of docs) if (!files.has(d.file)) problems.push(`${rel(aboutDir)}/${dir}: no file "${d.file}" (listed in data.yaml)`);
   for (const n of files.keys()) if (n.endsWith('.pdf') && !docs.some((d) => d.file === n)) problems.push(`${rel(aboutDir)}/${dir}: ${n} isn't listed under documents in data.yaml`);
   const text = files.has('content.md') ? fs.readFileSync(files.get('content.md')!, 'utf8').trim() : '';
+  const html = marked.parse(text, { async: false });
   return [
     {
       label: data.label,
       title: data.title,
       slug: data.slug,
-      html: marked.parse(text, { async: false }),
+      description: data.description ?? (summary(html) || data.title),
+      html,
       documents: docs.filter((d) => files.has(d.file)).map((d) => ({ label: d.label, url: publish(files.get(d.file), `about/${data.slug}-${d.file}`)! })),
     },
   ];
 });
 
 // Home page. Its links name site paths, checked against the pages the site has.
-type HomeFile = Omit<Home, 'slides' | 'facts'> & { facts: { value: string | number; label: string }[] };
+type HomeFile = Omit<Home, 'slides' | 'facts' | 'description'> & { description?: string; facts: { value: string | number; label: string }[] };
 const home: HomeFile | undefined = readYaml(folder(homeDir).get('data.yaml'));
 if (!home) problems.push(`${rel(homeDir)}: no data.yaml`);
 const sitePaths = () => [
@@ -208,7 +237,7 @@ for (const page of home ? [...home.why.cards.map((c) => c.page), home.quote.page
   if (!sitePaths().includes(page)) problems.push(`${rel(homeDir)}: page "${page}" isn't a page on the site`);
 
 // Contact page.
-const contact: Contact | undefined = readYaml(folder(contactDir).get('data.yaml'));
+const contact: (Omit<Contact, 'description'> & { description?: string }) | undefined = readYaml(folder(contactDir).get('data.yaml'));
 if (!contact) problems.push(`${rel(contactDir)}: no data.yaml`);
 const KINDS = ['phone', 'email', 'visit'];
 for (const t of contact?.tiles ?? []) if (!KINDS.includes(t.kind)) problems.push(`${rel(contactDir)}: tile kind "${t.kind}" isn't one of ${KINDS.join(', ')}`);
@@ -216,11 +245,11 @@ for (const icon of contact ? [...contact.tiles.map((t) => t.icon), contact.tip.i
   if (!ICONS.includes(icon)) problems.push(`${rel(contactDir)}: icon "${icon}" isn't one of ${ICONS.join(', ')}`);
 
 // Products page.
-const productsPage: ProductsPage | undefined = readYaml(folder(productsPageDir).get('data.yaml'));
+const productsPage: (Omit<ProductsPage, 'description'> & { description?: string }) | undefined = readYaml(folder(productsPageDir).get('data.yaml'));
 if (!productsPage) problems.push(`${rel(productsPageDir)}: no data.yaml`);
 
 // Toll Blending page.
-const toll: TollBlending | undefined = readYaml(folder(tollDir).get('data.yaml'));
+const toll: (Omit<TollBlending, 'description'> & { description?: string }) | undefined = readYaml(folder(tollDir).get('data.yaml'));
 if (!toll) problems.push(`${rel(tollDir)}: no data.yaml`);
 for (const p of toll?.points ?? []) if (!ICONS.includes(p.icon)) problems.push(`${rel(tollDir)}: icon "${p.icon}" isn't one of ${ICONS.join(', ')}`);
 
@@ -229,7 +258,7 @@ for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categor
 for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
 for (const x of dupes(products.map((p) => p.card.slug))) problems.push(`two products use the slug "${x}"`);
 for (const x of dupes(about.map((p) => p.slug))) problems.push(`two About pages use the slug "${x}"`);
-const aboutPage: Omit<About, 'pages'> | undefined = readYaml(folder(aboutDir).get('data.yaml'));
+const aboutPage: (Omit<About, 'pages' | 'description'> & { description?: string }) | undefined = readYaml(folder(aboutDir).get('data.yaml'));
 if (!aboutPage) problems.push(`${rel(aboutDir)}: no data.yaml`);
 else if (!about.some((p) => p.slug === aboutPage.intro.page)) problems.push(`${rel(aboutDir)}: intro page "${aboutPage.intro.page}" isn't an About page`);
 for (const l of aboutPage?.links.items ?? []) if (!about.some((p) => p.slug === l.page)) problems.push(`${rel(aboutDir)}: links page "${l.page}" isn't an About page`);
@@ -246,10 +275,20 @@ const categoriesJson: Category[] = categories.map((c) => ({
   label: c.label,
   name: c.name,
   slug: c.slug,
+  description: c.description ?? `${c.name} lubricants from Tru-Blu Oil: ${c.subCategories.map((s) => s.name).join(', ')}.`,
   banner: c.banner,
   tile: c.tile,
   productCount: products.filter((p) => p.listedUnder.some((x) => x.startsWith(`${c.slug}/`))).length,
-  subCategories: c.subCategories.map((s) => ({ name: s.name, slug: s.slug, products: productsIn(`${c.slug}/${s.slug}`).map((p) => p.card) })),
+  subCategories: c.subCategories.map((s) => {
+    const list = productsIn(`${c.slug}/${s.slug}`).map((p) => p.card);
+    const names = list.slice(0, 3).map((p) => p.name);
+    return {
+      name: s.name,
+      slug: s.slug,
+      description: s.description ?? `${s.name} – ${c.name} lubricants from Tru-Blu Oil${names.length ? `, including ${names.join(', ')}` : ''}.`,
+      products: list,
+    };
+  }),
 }));
 
 const order = (id: string) => subIds.indexOf(id);
@@ -263,6 +302,7 @@ const productJson = (p: (typeof products)[number]): Product => {
   const listed = [...p.listedUnder].sort((a, b) => order(a) - order(b));
   return {
     ...p.card,
+    description: p.description,
     sections: p.sections,
     more: p.more,
     documents: p.documents,
@@ -292,11 +332,12 @@ write('site.json', {
 } satisfies Site);
 write('about.json', {
   ...aboutPage!,
+  description: aboutPage!.description ?? summary(aboutPage!.intro.text),
   facts: aboutPage!.facts.map((f) => ({ ...f, value: String(f.value) })),
   pages: about,
 } satisfies About);
-write('toll-blending.json', toll);
-write('contact.json', contact);
+write('toll-blending.json', { ...toll!, description: toll!.description ?? summary(toll!.intro) } satisfies TollBlending);
+write('contact.json', { ...contact!, description: contact!.description ?? summary(contact!.intro) } satisfies Contact);
 // Slides: the full photo, 640 and 1280 px wide copies for smaller screens, and a 32 px wide preview inlined in home.json.
 const SLIDE_WIDTHS = [640, 1280];
 const slides: Slide[] = [];
@@ -318,12 +359,25 @@ for (const n of slideFiles) {
 
 write('home.json', {
   ...home!,
+  description: home!.description ?? summary(home!.intro),
   facts: home!.facts.map((f) => ({ ...f, value: String(f.value).replaceAll('{count}', String(products.length)) })),
   slides,
 } satisfies Home);
-write('products-page.json', { ...productsPage!, label: productsPage!.label.replaceAll('{count}', String(products.length)) } satisfies ProductsPage);
+write('products-page.json', {
+  ...productsPage!,
+  label: productsPage!.label.replaceAll('{count}', String(products.length)),
+  description: productsPage!.description ?? `Browse Tru-Blu Oil's ${products.length} lubricants by industry, or search by product name.`,
+} satisfies ProductsPage);
 for (const [from, to] of copies) {
   fs.mkdirSync(path.dirname(path.join(filesOut, to)), { recursive: true });
   fs.copyFileSync(from, path.join(filesOut, to));
 }
+// Sitemap and robots.txt, for search engines.
+const staticOut = path.dirname(filesOut);
+const pageUrls = [...new Set(sitePaths())].map((p) => siteData!.url + (p === '/' ? '/' : p));
+fs.writeFileSync(
+  path.join(staticOut, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pageUrls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`
+);
+fs.writeFileSync(path.join(staticOut, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${siteData!.url}/sitemap.xml\n`);
 console.log(`cms: ${categoriesJson.length} categories, ${products.length} products, ${about.length} About pages, ${new Set(copies.map((c) => c[1])).size} files`);

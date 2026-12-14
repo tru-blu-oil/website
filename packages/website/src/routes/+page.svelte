@@ -1,4 +1,6 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
+  import { business, jsonLd } from '#lib/seo.ts';
   import { resolve } from '$app/paths';
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import type { Path } from '$app/types';
@@ -37,10 +39,8 @@
   });
 </script>
 
-<svelte:head>
-  <title>Tru Blu Oil – Australian lubricant blender since 1979</title>
-  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call {site.phone.local}." />
-</svelte:head>
+<Seo title="{site.name} – Australian lubricant blender since 1979" description={t.description} fullTitle />
+<svelte:head>{@html jsonLd(business())}</svelte:head>
 
 <!-- Hero -->
 <!-- Layers: photos (z-0) < facts strip (z-20) < hero text and search (z-30), so the facts strip can

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
@@ -8,7 +9,7 @@
   const certified = fileUrl(site.certified);
 </script>
 
-<svelte:head><title>{t.title} – Tru Blu Oil</title></svelte:head>
+<Seo title={t.title} description={t.description} />
 
 <PageHeader title={t.title} label={t.label} crumbs={[{ label: 'About' }]} />
 

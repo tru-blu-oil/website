@@ -1,4 +1,6 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
+  import { breadcrumbs, jsonLd } from '#lib/seo.ts';
   import { site } from '#lib/site.ts';
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
@@ -28,10 +30,8 @@
   const related = $derived(p.related);
 </script>
 
-<svelte:head>
-  <title>{p.name} – Tru Blu Oil</title>
-  <meta name="description" content="{p.name} from Tru-Blu Oil{place ? `, ${(place.sub ?? place.category).name}` : ''}. Safety data sheet and specifications." />
-</svelte:head>
+<Seo title={p.name} description={p.description} image={p.image} />
+<svelte:head>{@html jsonLd(breadcrumbs([...crumbs, { label: p.name }]))}</svelte:head>
 
 <div class="bg-white pt-20">
   <div class="container-x py-8 sm:py-12">

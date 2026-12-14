@@ -31,7 +31,7 @@
 <header class="fixed inset-x-0 top-0 z-40 transition-colors duration-300 {solid ? 'bg-white/90 shadow-sm ring-1 ring-slate-200/70 backdrop-blur-md' : 'bg-transparent'}">
   <div class="container-x flex h-20 items-center gap-6">
     <!-- From lg up the logo is taller than the bar and hangs below it. -->
-    <a href={resolve('/')} class="shrink-0 self-start pt-2" aria-label="Tru Blu Oil home">
+    <a href={resolve('/')} class="shrink-0 self-start pt-2" aria-label="Tru-Blu Oil home">
       {#if logo}<img src={logo} alt="Tru-Blu Lubrication Synergy" class="h-16 w-auto drop-shadow-md lg:h-28" />{/if}
     </a>
 

@@ -26,3 +26,5 @@ vite.config.ts.timestamp-*
 # Generated from cms/ by `pnpm cms`
 packages/website/src/lib/cms/
 packages/website/static/files/
+packages/website/static/sitemap.xml
+packages/website/static/robots.txt

@@ -1,11 +1,12 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import { site, tollBlending as t } from '#lib/site.ts';
 </script>
 
-<svelte:head><title>Toll Blending – Tru Blu Oil</title></svelte:head>
+<Seo title="Toll Blending" description={t.description} />
 
 <PageHeader title={t.title} label={t.label} crumbs={[{ label: 'Toll Blending' }]}>
   <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">

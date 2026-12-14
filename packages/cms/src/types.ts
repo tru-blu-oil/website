@@ -3,7 +3,8 @@
 /** Enough of a product for a card or a search result. */
 export type ProductCard = { name: string; slug: string; image?: string };
 
-export type SubCategory = { name: string; slug: string; products: ProductCard[] };
+/** description: for search engines (from data.yaml, or made from the name and products). */
+export type SubCategory = { name: string; slug: string; description: string; products: ProductCard[] };
 
 /** categories.json: every category in display order, with its sub categories and their products. */
 export type Category = {
@@ -11,6 +12,8 @@ export type Category = {
   label: string;
   name: string;
   slug: string;
+  /** For search engines (from data.yaml, or made from the name and sub categories). */
+  description: string;
   banner?: string;
   tile?: string;
   /** Distinct products listed anywhere in the category. */
@@ -23,6 +26,8 @@ export type Place = { category: { name: string; slug: string }; sub: { name: str
 
 /** products/<slug>.json: everything one product page shows. */
 export type Product = ProductCard & {
+  /** For search engines (from data.yaml, or the start of the description). */
+  description: string;
   /** Titled sections in page order (description, applications, benefits, specifications, packaging), as HTML. */
   sections: { id: string; label: string; html: string }[];
   /** Untitled HTML shown after the sections. */
@@ -40,12 +45,16 @@ export type ProductIndex = ProductCard[];
 
 /** site.json: business details and site images. */
 export type Site = {
+  /** The business name, as used in page titles. */
+  name: string;
+  /** The site's public address, no trailing slash: canonical links, the sitemap and link previews start with it. */
+  url: string;
   phone: { local: string; international: string };
   /** tel: link made from phone.international. */
   phoneHref: string;
   email: { orders: string; sales: string };
   /** line: one line, e.g. for the footer; lines: for the contact page; mapSearch: what the Google Maps link searches for. */
-  address: { line: string; lines: string[]; mapSearch: string };
+  address: { line: string; lines: string[]; mapSearch: string; street: string; suburb: string; state: string; postcode: string; country: string };
   /** Google Maps search for address.mapSearch. */
   mapUrl: string;
   logo: string;
@@ -60,6 +69,7 @@ export type Site = {
 export type About = {
   label: string;
   title: string;
+  description: string;
   /** page: slug of the About page the intro button opens. */
   intro: { label: string; title: string; text: string; button: string; page: string };
   facts: { value: string; label: string }[];
@@ -73,6 +83,7 @@ export type AboutPage = {
   label: string;
   title: string;
   slug: string;
+  description: string;
   html: string;
   documents: { label: string; url: string }[];
 };
@@ -86,6 +97,7 @@ export type TollBlending = {
   /** The small label above the title. */
   label: string;
   title: string;
+  description: string;
   intro: string;
   points: { icon: CmsIcon; title: string; text: string }[];
   steps: { label: string; title: string; items: { title: string; text: string }[] };
@@ -97,6 +109,7 @@ export type ProductsPage = {
   /** The label above the title, with {count} already replaced by the number of products. */
   label: string;
   title: string;
+  description: string;
   browse: { title: string };
 };
 
@@ -110,6 +123,7 @@ export type ContactTile =
 export type Contact = {
   label: string;
   title: string;
+  description: string;
   intro: string;
   /** The tiles, in order. */
   tiles: ContactTile[];
@@ -123,6 +137,7 @@ export type Slide = { src: string; sizes: { src: string; width: number }[]; prev
 export type Home = {
   label: string;
   title: string;
+  description: string;
   intro: string;
   buttons: { browse: string; toll: string };
   /** The facts strip; {count} in a value is already replaced by the number of products. */

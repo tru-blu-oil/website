@@ -3,9 +3,10 @@
   import { page } from '$app/state';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
+  import { site } from '#lib/site.ts';
 </script>
 
-<svelte:head><title>Page not found – Tru Blu Oil</title></svelte:head>
+<svelte:head><title>Page not found – {site.name}</title></svelte:head>
 
 <PageHeader title={page.status === 404 ? 'We couldn’t find that page' : 'Something went wrong'} crumbs={[{ label: String(page.status) }]} />
 <section class="container-x max-w-2xl py-16 text-center">

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
@@ -32,7 +33,7 @@
 <!-- The tab keeps the full name ("Other Grease", not "Other") so it makes sense on its own. -->
 <svelte:window onscroll={spy} />
 
-<svelte:head><title>{sub ? `${sub.name} – ${category.name}` : category.name} – Tru Blu Oil</title></svelte:head>
+<Seo title={sub ? `${sub.name} – ${category.name}` : category.name} description={sub?.description ?? category.description} image={category.banner} />
 
 <PageHeader {title} label={sub ? category.name : category.label} image={fileUrl(category.banner)} {crumbs} />
 

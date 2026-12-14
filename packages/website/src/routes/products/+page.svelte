@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '#lib/components/Seo.svelte';
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
@@ -6,10 +7,7 @@
   import { productsPage as t } from '#lib/site.ts';
 </script>
 
-<svelte:head>
-  <title>Products – Tru Blu Oil</title>
-  <meta name="description" content="Browse Tru-Blu Oil's {products.length} lubricants by industry, or search by product name." />
-</svelte:head>
+<Seo title="Products" description={t.description} />
 
 <PageHeader title={t.title} label={t.label} crumbs={[{ label: 'Products' }]}>
   <div class="mt-8 max-w-xl"><SearchBox /></div>

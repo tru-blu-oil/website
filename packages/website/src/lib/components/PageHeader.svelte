@@ -4,12 +4,15 @@
   import { site } from '#lib/site.ts';
   import type { Snippet } from 'svelte';
   import Icon from './Icon.svelte';
+  import { breadcrumbs, jsonLd } from '#lib/seo.ts';
 
   type Crumb = { href?: string; label: string };
   let { title, image, crumbs = [], label, children }: { title: string; image?: string; crumbs?: Crumb[]; label?: string; children?: Snippet } = $props();
   const bg = $derived(image ?? fileUrl(site.banner));
   const trail = $derived([{ href: resolve('/'), label: 'Home' }, ...crumbs]);
 </script>
+
+<svelte:head>{@html jsonLd(breadcrumbs(trail))}</svelte:head>
 
 <!-- One height for every banner from tablet up (the tallest: a title plus an intro or the search box), so titles line up across pages. -->
 <section class="relative isolate z-20 bg-navy-deep pt-20 sm:min-h-121">
