@@ -9,9 +9,11 @@
   const images = site.slides.map((s) => fileUrl(s)!);
   const certified = fileUrl(site.certified);
 
-  // A new picture every 7 seconds; respects reduced-motion settings.
-  let current = $state(0);
+  // Starts on a random picture once the page is running in the browser (the prerendered page can't
+  // pick one, so the hero fades in from navy), then a new picture every 7 seconds unless reduced motion is on.
+  let current = $state(-1);
   $effect(() => {
+    current = Math.floor(Math.random() * images.length);
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const id = setInterval(() => (current = (current + 1) % images.length), 7000);
     return () => clearInterval(id);

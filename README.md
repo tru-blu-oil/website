@@ -131,7 +131,9 @@ cms/00-site/
   03-favicon.png
   04-banner.jpg      default page banner (pages without their own)
   05-certified.jpg   ISO certification marks
-  slides/            home page slideshow, in file name order (01.jpg, 02.jpg …)
+  slides/            home page slideshow (01-offshore-platform.jpg …); starts on a random one,
+                     then plays in file name order;
+                     1920×1080 JPEGs, ideally under 400 KB
 ```
 
 A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
