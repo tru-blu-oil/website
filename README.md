@@ -37,14 +37,27 @@ The shapes are in `packages/cms/src/types.ts`. `pnpm build`, `dev` and `check` r
 
 There is no CMS app: edit the files in `cms/` and commit. They're converted when the site builds.
 
+`cms/` is numbered in site order (the numbers are only for sorting; the converter ignores them):
+
 ```text
 cms/
-  product-categories/
+  00-site/                business details and site images (see below)
+  01-products/
+    categories/           the industries and their sub categories
+    skus/                 one folder per product
+  02-toll-blending/       empty for now (the page text is still in the website)
+  03-about/
+  04-contact/             empty for now (the page uses 00-site's details)
+```
+
+```text
+cms/01-products/
+  categories/
     01-automotive/
       01-data.yaml          name, slug and its sub categories
       02-banner.jpg         banner, used by every page under the category
       03-tile.jpg           optional 4:3 crop (800×600) for the category's tile; else the banner
-  products/
+  skus/
     303-spray-lube/
       01-data.yaml          name, slug, isFlagship and listedUnder
       02-description.md     text sections in Markdown, in page order (see below)
@@ -109,10 +122,10 @@ its slug, or `listedUnder` names a sub category that doesn't exist.
 
 ## Business details and site images
 
-`cms/site/` holds what appears across the whole site:
+`cms/00-site/` holds what appears across the whole site:
 
 ```text
-cms/site/
+cms/00-site/
   01-data.yaml       phone, international phone, orders and sales emails, address
   02-logo.png
   03-favicon.png
@@ -125,10 +138,10 @@ A new phone number or email is a one-line change in `01-data.yaml`; every page p
 
 ## About pages
 
-Each About page is a folder in `cms/about/`; the folder number sets the menu order.
+Each About page is a folder in `cms/03-about/`; the folder number sets the menu order.
 
 ```text
-cms/about/02-quality-policy-certification/
+cms/03-about/02-quality-policy-certification/
   01-data.yaml       title, slug, summary (shown on the About page), documents
   02-content.md      the page text, in Markdown
   90-certificate.pdf

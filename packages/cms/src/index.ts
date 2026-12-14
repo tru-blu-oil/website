@@ -46,6 +46,15 @@ const subfolders = (dir: string) =>
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
     .sort();
+/** A cms/ folder by path, each part with or without its number ("01-products/skus" for 'products/skus'). */
+const section = (name: string) =>
+  name.split('/').reduce((parent, part) => {
+    const dir = subfolders(parent).find((d) => d.replace(/^\d+-/, '') === part);
+    if (!dir) throw new Error(`${path.relative(root, parent)} has no ${part} folder`);
+    return path.join(parent, dir);
+  }, src);
+const [siteDir, categoriesDir, productsDir, aboutDir] = ['site', 'products/categories', 'products/skus', 'about'].map(section);
+const rel = (dir: string) => path.relative(root, dir);
 const readYaml = (file?: string) => (file ? parse(fs.readFileSync(file, 'utf8')) : undefined);
 const findImage = (files: Map<string, string>, base: string) => [...files.entries()].find(([n]) => IMAGE.test(n) && n.replace(IMAGE, '') === base)?.[1];
 
@@ -59,10 +68,10 @@ const publish = (from: string | undefined, to: string) => {
 
 // Categories and their sub categories, in display order.
 type CategoryFile = { name: string; slug: string; subCategories?: { name: string; slug: string }[] };
-const categories = subfolders(path.join(src, 'product-categories')).flatMap((dir) => {
-  const files = folder(path.join(src, 'product-categories', dir));
+const categories = subfolders(path.join(categoriesDir)).flatMap((dir) => {
+  const files = folder(path.join(categoriesDir, dir));
   const data: CategoryFile | undefined = readYaml(files.get('data.yaml'));
-  if (!data) return (problems.push(`cms/product-categories/${dir}: no data.yaml`), []);
+  if (!data) return (problems.push(`${rel(categoriesDir)}/${dir}: no data.yaml`), []);
   const ext = (f?: string) => (f ? path.extname(f).toLowerCase() : '');
   const banner = findImage(files, 'banner');
   const tile = findImage(files, 'tile');
@@ -79,13 +88,13 @@ const subIds = categories.flatMap((c) => c.subCategories.map((s) => `${c.slug}/$
 
 // Products.
 type ProductFile = { name: string; slug: string; isFlagship?: boolean; listedUnder?: string[] };
-const products = subfolders(path.join(src, 'products')).flatMap((dir) => {
-  const files = folder(path.join(src, 'products', dir));
+const products = subfolders(path.join(productsDir)).flatMap((dir) => {
+  const files = folder(path.join(productsDir, dir));
   const data: ProductFile | undefined = readYaml(files.get('data.yaml'));
-  if (!data) return (problems.push(`cms/products/${dir}: no data.yaml`), []);
-  if (data.slug !== dir) problems.push(`cms/products/${dir}: slug "${data.slug}" doesn't match the folder name`);
+  if (!data) return (problems.push(`${rel(productsDir)}/${dir}: no data.yaml`), []);
+  if (data.slug !== dir) problems.push(`${rel(productsDir)}/${dir}: slug "${data.slug}" doesn't match the folder name`);
   const listedUnder = data.listedUnder ?? [];
-  for (const x of listedUnder) if (!subIds.includes(x)) problems.push(`cms/products/${dir}: no sub category "${x}"`);
+  for (const x of listedUnder) if (!subIds.includes(x)) problems.push(`${rel(productsDir)}/${dir}: no sub category "${x}"`);
 
   const markdown = (name: string) => {
     const text = files.has(`${name}.md`) ? fs.readFileSync(files.get(`${name}.md`)!, 'utf8').trim() : '';
@@ -114,16 +123,16 @@ const products = subfolders(path.join(src, 'products')).flatMap((dir) => {
 
 // Site: business details and images.
 type SiteFile = Omit<Site, 'phoneHref' | 'mapUrl' | 'logo' | 'favicon' | 'banner' | 'certified' | 'slides'>;
-const siteFiles = folder(path.join(src, 'site'));
+const siteFiles = folder(path.join(siteDir));
 const siteData: SiteFile | undefined = readYaml(siteFiles.get('data.yaml'));
-if (!siteData) problems.push('cms/site: no data.yaml');
+if (!siteData) problems.push(`${rel(siteDir)}: no data.yaml`);
 const siteImage = (name: string) => {
   const file = findImage(siteFiles, name);
-  if (!file) problems.push(`cms/site: no ${name} image`);
+  if (!file) problems.push(`${rel(siteDir)}: no ${name} image`);
   return publish(file, `site/${name}${file ? path.extname(file).toLowerCase() : ''}`) ?? '';
 };
 const siteImages = { logo: siteImage('logo'), favicon: siteImage('favicon'), banner: siteImage('banner'), certified: siteImage('certified') };
-const slidesDir = path.join(src, 'site', 'slides');
+const slidesDir = path.join(siteDir, 'slides');
 const slides = fs
   .readdirSync(slidesDir)
   .filter((n) => IMAGE.test(n))
@@ -132,13 +141,13 @@ const slides = fs
 
 // About pages, in folder order. Their PDFs are listed (with a label) in data.yaml.
 type AboutFile = { title: string; slug: string; summary: string; documents?: { file: string; label: string }[] };
-const about = subfolders(path.join(src, 'about')).flatMap((dir): AboutPage[] => {
-  const files = folder(path.join(src, 'about', dir));
+const about = subfolders(path.join(aboutDir)).flatMap((dir): AboutPage[] => {
+  const files = folder(path.join(aboutDir, dir));
   const data: AboutFile | undefined = readYaml(files.get('data.yaml'));
-  if (!data) return (problems.push(`cms/about/${dir}: no data.yaml`), []);
+  if (!data) return (problems.push(`${rel(aboutDir)}/${dir}: no data.yaml`), []);
   const docs = (data.documents ?? []).map((d) => ({ ...d, file: d.file.replace(/^\d+-/, '') }));
-  for (const d of docs) if (!files.has(d.file)) problems.push(`cms/about/${dir}: no file "${d.file}" (listed in data.yaml)`);
-  for (const n of files.keys()) if (n.endsWith('.pdf') && !docs.some((d) => d.file === n)) problems.push(`cms/about/${dir}: ${n} isn't listed under documents in data.yaml`);
+  for (const d of docs) if (!files.has(d.file)) problems.push(`${rel(aboutDir)}/${dir}: no file "${d.file}" (listed in data.yaml)`);
+  for (const n of files.keys()) if (n.endsWith('.pdf') && !docs.some((d) => d.file === n)) problems.push(`${rel(aboutDir)}/${dir}: ${n} isn't listed under documents in data.yaml`);
   const text = files.has('content.md') ? fs.readFileSync(files.get('content.md')!, 'utf8').trim() : '';
   return [
     {
