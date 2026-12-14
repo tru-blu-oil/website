@@ -14,6 +14,7 @@
 import { marked } from 'marked';
 import fs from 'node:fs';
 import path from 'node:path';
+import sharp from 'sharp';
 import { parse } from 'yaml';
 import {
   ICONS,
@@ -28,6 +29,7 @@ import {
   type ProductIndex,
   type ProductsPage,
   type Site,
+  type Slide,
   type TollBlending,
 } from './types.ts';
 
@@ -161,11 +163,10 @@ const siteImage = (name: string) => {
 };
 const siteImages = { logo: siteImage('logo'), favicon: siteImage('favicon'), banner: siteImage('banner'), certified: siteImage('certified') };
 const slidesDir = path.join(homeDir, 'slides');
-const slides = fs
+const slideFiles = fs
   .readdirSync(slidesDir)
   .filter((n) => IMAGE.test(n))
-  .sort()
-  .map((n) => publish(path.join(slidesDir, n), `home/slides/${n.toLowerCase()}`)!);
+  .sort();
 
 // About pages, in folder order. Their PDFs are listed (with a label) in data.yaml.
 type AboutFile = { label: string; title: string; slug: string; documents?: { file: string; label: string }[] };
@@ -296,6 +297,25 @@ write('about.json', {
 } satisfies About);
 write('toll-blending.json', toll);
 write('contact.json', contact);
+// Slides: the full photo, 640 and 1280 px wide copies for smaller screens, and a 32 px wide preview inlined in home.json.
+const SLIDE_WIDTHS = [640, 1280];
+const slides: Slide[] = [];
+for (const n of slideFiles) {
+  const from = path.join(slidesDir, n);
+  const name = n.toLowerCase().replace(/\.[^.]+$/, '');
+  const src = publish(from, `home/slides/${n.toLowerCase()}`)!;
+  const sizes = [];
+  for (const width of SLIDE_WIDTHS) {
+    const to = `home/slides/${name}-${width}.jpg`;
+    fs.mkdirSync(path.join(filesOut, 'home/slides'), { recursive: true });
+    await sharp(from).resize({ width }).jpeg({ quality: 72, mozjpeg: true }).toFile(path.join(filesOut, to));
+    sizes.push({ src: `files/${to}`, width });
+  }
+  const { width = 1920 } = await sharp(from).metadata();
+  const preview = await sharp(from).resize({ width: 32 }).jpeg({ quality: 50 }).toBuffer();
+  slides.push({ src, sizes: [...sizes, { src, width }], preview: `data:image/jpeg;base64,${preview.toString('base64')}` });
+}
+
 write('home.json', {
   ...home!,
   facts: home!.facts.map((f) => ({ ...f, value: String(f.value).replaceAll('{count}', String(products.length)) })),

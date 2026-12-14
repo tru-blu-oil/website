@@ -117,6 +117,8 @@ export type Contact = {
   tip: { icon: CmsIcon; title: string; text: string };
 };
 
+export type Slide = { src: string; sizes: { src: string; width: number }[]; preview: string };
+
 /** home.json: the home page text and slideshow. */
 export type Home = {
   label: string;
@@ -130,6 +132,6 @@ export type Home = {
   why: { label: string; title: string; cards: { icon: CmsIcon; title: string; text: string; showCertified?: boolean; link: string; page: string }[] };
   quote: { text: string; by: string; link: string; page: string };
   contact: { title: string; text: string };
-  /** Slideshow images, in order. */
-  slides: string[];
+  /** Slideshow images, in order: the full photo, smaller copies for smaller screens, and a tiny blurred preview (a data: URL) to show while it loads. */
+  slides: Slide[];
 };

@@ -157,7 +157,9 @@ quote and the box at the bottom. Each card and the quote name a site `page` such
 cms/01-home/
   01-data.yaml
   slides/            the slideshow (01-offshore-platform.jpg …); starts on a random one,
-                     then plays in file name order; 1920×1080 JPEGs, ideally under 400 KB
+                     then plays in file name order; 1920×1080 JPEGs, ideally under 400 KB. `pnpm cms`
+                     makes 640 and 1280 px copies and a tiny blurred preview of each; the page loads
+                     only the slide on screen and the next one, at the size the screen needs
 ```
 
 ## Data file layout

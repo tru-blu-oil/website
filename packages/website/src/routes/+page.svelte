@@ -7,7 +7,11 @@
   import { categories, fileUrl } from '#lib/catalog.ts';
   import { home as t, site } from '#lib/site.ts';
 
-  const images = t.slides.map((s) => fileUrl(s)!);
+  const slides = t.slides.map((s) => ({
+    src: fileUrl(s.src)!,
+    srcset: s.sizes.map((z) => `${fileUrl(z.src)} ${z.width}w`).join(', '),
+    preview: s.preview,
+  }));
   // The converter checks every page in cms/01-home is a real page on the site.
   const link = (page: string) => resolve(page as Path);
   const certified = fileUrl(site.certified);
@@ -16,10 +20,20 @@
   // pick one, so the hero fades in from navy), then a new picture every 7 seconds unless reduced motion is on.
   let current = $state(-1);
   $effect(() => {
-    current = Math.floor(Math.random() * images.length);
+    current = Math.floor(Math.random() * slides.length);
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const id = setInterval(() => (current = (current + 1) % images.length), 7000);
+    const id = setInterval(() => (current = (current + 1) % slides.length), 7000);
     return () => clearInterval(id);
+  });
+
+  // Only the slide on screen and the next one download their photo (sized for the screen, via srcset),
+  // so the rest cost nothing until they're due. Until a photo arrives, its tiny blurred preview shows.
+  const wanted = $state(slides.map(() => false));
+  const loaded = $state(slides.map(() => false));
+  $effect(() => {
+    if (current < 0) return;
+    wanted[current] = true;
+    wanted[(current + 1) % slides.length] = true;
   });
 </script>
 
@@ -34,14 +48,24 @@
      Phones show the wide photos as a full-width 16:9 band under the header, so they aren't cropped
      to a narrow tall slice; from tablet up they fill the hero behind the text. -->
 <section class="relative bg-navy-deep sm:flex sm:min-h-[88svh] sm:items-center">
-  {#each images as src, i (src)}
-    <img
-      {src}
-      alt=""
-      class="absolute inset-x-0 top-20 z-0 aspect-video w-full object-cover transition-opacity duration-[1500ms] sm:inset-0 sm:aspect-auto sm:size-full {i === current
+  {#each slides as slide, i (slide.src)}
+    <div
+      class="absolute inset-x-0 top-20 z-0 aspect-video w-full overflow-hidden transition-opacity duration-[1500ms] sm:inset-0 sm:aspect-auto sm:size-full {i === current
         ? 'opacity-100'
         : 'opacity-0'}"
-    />
+    >
+      {#if wanted[i]}
+        <img src={slide.preview} alt="" class="absolute inset-0 size-full scale-110 object-cover blur-xl" />
+        <img
+          src={slide.src}
+          srcset={slide.srcset}
+          sizes="100vw"
+          alt=""
+          onload={() => (loaded[i] = true)}
+          class="absolute inset-0 size-full object-cover transition-opacity duration-700 {loaded[i] ? 'opacity-100' : 'opacity-0'}"
+        />
+      {/if}
+    </div>
   {/each}
   <div class="absolute inset-x-0 top-20 z-0 aspect-video bg-linear-to-b from-navy-deep/10 via-navy-deep/30 to-navy-deep sm:hidden"></div>
   <div class="absolute inset-0 z-0 hidden bg-linear-to-r from-navy-deep/95 via-navy/75 to-navy/20 sm:block"></div>
@@ -61,7 +85,7 @@
   </div>
 
   <div class="absolute right-6 bottom-16 z-10 hidden gap-1.5 sm:flex" aria-hidden="true">
-    {#each images as src, i (src)}
+    {#each slides as slide, i (slide.src)}
       <span class="h-1 rounded-full transition-all duration-500 {i === current ? 'w-8 bg-accent' : 'w-3 bg-white/40'}"></span>
     {/each}
   </div>
