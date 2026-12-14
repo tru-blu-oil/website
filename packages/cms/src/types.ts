@@ -35,3 +35,30 @@ export type Product = ProductCard & {
 
 /** products.json: every product in the search box's order, for search and page lists. */
 export type ProductIndex = ProductCard[];
+
+/** site.json: business details and site images. */
+export type Site = {
+  phone: string;
+  phoneInternational: string;
+  /** tel: link made from phoneInternational. */
+  phoneHref: string;
+  ordersEmail: string;
+  salesEmail: string;
+  /** One line, e.g. for the footer. */
+  address: string;
+  /** The address over several lines, for the contact page. */
+  addressLines: string[];
+  /** Google Maps search for the address. */
+  mapUrl: string;
+  logo: string;
+  favicon: string;
+  /** Default page banner. */
+  banner: string;
+  /** Certification marks image. */
+  certified: string;
+  /** Home page slideshow, in order. */
+  slides: string[];
+};
+
+/** about.json: the About pages, in menu order. */
+export type AboutPage = { title: string; slug: string; summary: string; html: string; documents: { label: string; url: string }[] };

@@ -1,4 +1,4 @@
-import { aboutPages } from '#lib/about.ts';
+import { aboutPages } from '#lib/site.ts';
 import { error } from '@sveltejs/kit';
 import type { EntryGenerator, PageLoad } from './$types';
 

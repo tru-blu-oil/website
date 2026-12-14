@@ -1,0 +1,11 @@
+# Business details shown in the header, footer, contact page and product pages.
+phone: (03) 9720 4400
+phoneInternational: +61 3 9720 4400
+ordersEmail: orders@trubluoil.com.au
+salesEmail: sales@trubluoil.com.au
+# One line (footer, map link) and as lines (contact page).
+address: 6 Dunlop Court, Bayswater VIC 3153
+addressLines:
+  - 6 Dunlop Court
+  - Bayswater, Victoria
+  - Australia 3153

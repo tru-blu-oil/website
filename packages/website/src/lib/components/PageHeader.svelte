@@ -1,12 +1,13 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { siteImage } from '#lib/site.ts';
+  import { fileUrl } from '#lib/catalog.ts';
+  import { site } from '#lib/site.ts';
   import type { Snippet } from 'svelte';
   import Icon from './Icon.svelte';
 
   type Crumb = { href?: string; label: string };
   let { title, image, crumbs = [], eyebrow, children }: { title: string; image?: string; crumbs?: Crumb[]; eyebrow?: string; children?: Snippet } = $props();
-  const bg = $derived(image ?? siteImage('titlebar'));
+  const bg = $derived(image ?? fileUrl(site.banner));
   const trail = $derived([{ href: resolve('/'), label: 'Home' }, ...crumbs]);
 </script>
 

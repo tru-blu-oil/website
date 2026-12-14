@@ -2,13 +2,14 @@
   import { afterNavigate } from '$app/navigation';
   import { resolve } from '$app/paths';
   import { page } from '$app/state';
-  import { siteImage } from '#lib/site.ts';
+  import { fileUrl } from '#lib/catalog.ts';
+  import { site } from '#lib/site.ts';
   import Icon from './Icon.svelte';
 
   // On the home page the header floats over the hero until you scroll.
   let { overlay = false }: { overlay?: boolean } = $props();
 
-  const logo = siteImage('logo');
+  const logo = fileUrl(site.logo);
   const nav = [
     { href: resolve('/products'), label: 'Products' },
     { href: resolve('/toll-blending'), label: 'Toll Blending' },
@@ -57,8 +58,9 @@
       >
         <Icon name="search" />
       </a>
-      <a href="tel:+61397204400" class="btn hidden btn-primary !px-5 !py-2.5 sm:inline-flex">
-        <Icon name="phone" class="size-4" /> (03) 9720 4400
+      <a href={site.phoneHref} class="btn hidden btn-primary !px-5 !py-2.5 sm:inline-flex">
+        <Icon name="phone" class="size-4" />
+        {site.phone}
       </a>
       <button
         class="grid size-10 place-items-center rounded-full lg:hidden {solid ? 'text-ink' : 'text-white'}"
@@ -77,7 +79,7 @@
         {#each nav as item (item.href)}
           <a href={item.href} class="block py-4 font-display font-semibold text-ink">{item.label}</a>
         {/each}
-        <a href="tel:+61397204400" class="my-4 btn btn-primary"><Icon name="phone" class="size-4" /> Call (03) 9720 4400</a>
+        <a href={site.phoneHref} class="my-4 btn btn-primary"><Icon name="phone" class="size-4" /> Call {site.phone}</a>
       </div>
     </nav>
   {/if}

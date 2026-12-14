@@ -8,17 +8,17 @@ pnpm install
 pnpm dev
 ```
 
-| Folder              | What                                                                   |
-| ------------------- | ---------------------------------------------------------------------- |
-| `cms/`              | Product categories and products: YAML, Markdown, images and PDFs       |
-| `packages/cms/`     | Converts `cms/` into JSON and files for the website (`pnpm cms`)       |
-| `packages/website/` | The SvelteKit site; reads that JSON; `content/site/` holds site images |
+| Folder              | What                                                             |
+| ------------------- | ---------------------------------------------------------------- |
+| `cms/`              | Products, About pages, business details and site images          |
+| `packages/cms/`     | Converts `cms/` into JSON and files for the website (`pnpm cms`) |
+| `packages/website/` | The SvelteKit site; reads that JSON                              |
 
 Root scripts: `pnpm dev` (converts `cms/`, then reconverts whenever it changes while the site
 runs), `build`, `preview`, `check` (type-checks), `pnpm cms` (convert only), `pnpm lint` /
 `format` (Prettier, whole repo).
 
-### How product data reaches the site
+### How `cms/` reaches the site
 
 `pnpm cms` reads `cms/`, checks it, turns the Markdown into HTML, sorts everything and writes:
 
@@ -27,7 +27,9 @@ runs), `build`, `preview`, `check` (type-checks), `pnpm cms` (convert only), `pn
 | `packages/website/src/lib/cms/categories.json`      | Categories in order, with sub categories and products |
 | `packages/website/src/lib/cms/products.json`        | Every product's name, slug and image, for search      |
 | `packages/website/src/lib/cms/products/<slug>.json` | One product page each: sections, downloads, places    |
-| `packages/website/static/files/`                    | Images and PDFs, named after the product or category  |
+| `packages/website/src/lib/cms/site.json`            | Phone, emails, address and site images                |
+| `packages/website/src/lib/cms/about.json`           | The About pages, in menu order                        |
+| `packages/website/static/files/`                    | Every image and PDF, with a readable name             |
 
 The shapes are in `packages/cms/src/types.ts`. `pnpm build`, `dev` and `check` run it first.
 
@@ -105,11 +107,42 @@ Listing order:
 `pnpm cms` (and so the build) stops with a message naming the file if a slug is duplicated, a folder name doesn't match
 its slug, or `listedUnder` names a sub category that doesn't exist.
 
-## Site images
+## Business details and site images
 
-| What        | Where (under `packages/website/`)                                            |
-| ----------- | ---------------------------------------------------------------------------- |
-| Home hero   | `content/site/slide-01.jpg`, `slide-02.jpg` … (crossfade, in name order)     |
-| Site images | `content/site/logo.png`, `favicon.png`, `titlebar.jpg`, `card-certified.jpg` |
+`cms/site/` holds what appears across the whole site:
+
+```text
+cms/site/
+  01-data.yaml       phone, international phone, orders and sales emails, address
+  02-logo.png
+  03-favicon.png
+  04-banner.jpg      default page banner (pages without their own)
+  05-certified.jpg   ISO certification marks
+  slides/            home page slideshow, in file name order (01.jpg, 02.jpg …)
+```
+
+A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
+
+## About pages
+
+Each About page is a folder in `cms/about/`; the folder number sets the menu order.
+
+```text
+cms/about/02-quality-policy-certification/
+  01-data.yaml       title, slug, summary (shown on the About page), documents
+  02-content.md      the page text, in Markdown
+  90-certificate.pdf
+```
+
+PDFs are listed in `data.yaml` with the label to show, and appear as download links after the
+text:
+
+```yaml
+documents:
+  - file: certificate.pdf
+    label: Tru-Blu Oil QMS Certificate 2023-2026
+```
+
+`pnpm cms` stops if a listed file is missing or a PDF in the folder isn't listed.
 
 The initial data was imported from the old WordPress site.

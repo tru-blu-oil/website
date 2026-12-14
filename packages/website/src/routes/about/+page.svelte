@@ -1,11 +1,11 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { aboutPages } from '#lib/about.ts';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
-  import { siteImage } from '#lib/site.ts';
+  import { fileUrl } from '#lib/catalog.ts';
+  import { aboutPages, site } from '#lib/site.ts';
 
-  const certified = siteImage('card-certified');
+  const certified = fileUrl(site.certified);
   const facts = [
     { value: '1979', label: 'Family-owned and blending since' },
     { value: '50,000 sq ft', label: 'Modern site in Bayswater, Victoria' },

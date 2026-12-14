@@ -1,12 +1,10 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { aboutPages } from '#lib/about.ts';
-  import { address, mapUrl } from '#lib/address.ts';
-  import { categories } from '#lib/catalog.ts';
-  import { siteImage } from '#lib/site.ts';
+  import { categories, fileUrl } from '#lib/catalog.ts';
+  import { aboutPages, site } from '#lib/site.ts';
   import Icon from './Icon.svelte';
 
-  const logo = siteImage('logo');
+  const logo = fileUrl(site.logo);
   const company = [
     { href: resolve('/about'), label: 'About Tru-Blu' },
     ...aboutPages.map((p) => ({ href: resolve('/about/[page]', { page: p.slug }), label: p.title })),
@@ -29,13 +27,16 @@
       </p>
       <ul class="mt-6 space-y-3 text-sm">
         <li>
-          <a href="tel:+61397204400" class="flex items-center gap-3 hover:text-white"><Icon name="phone" class="size-4 text-sky" /> (03) 9720 4400</a>
+          <a href={site.phoneHref} class="flex items-center gap-3 hover:text-white"><Icon name="phone" class="size-4 text-sky" /> {site.phone}</a>
         </li>
         <li>
-          <a href="mailto:orders@trubluoil.com.au" class="flex items-center gap-3 hover:text-white"><Icon name="mail" class="size-4 text-sky" /> orders@trubluoil.com.au</a>
+          <a href="mailto:{site.ordersEmail}" class="flex items-center gap-3 hover:text-white"><Icon name="mail" class="size-4 text-sky" /> {site.ordersEmail}</a>
         </li>
         <li>
-          <a href={mapUrl} target="_blank" rel="noopener" class="flex items-start gap-3 hover:text-white"><Icon name="pin" class="mt-0.5 size-4 shrink-0 text-sky" /> {address}</a>
+          <a href={site.mapUrl} target="_blank" rel="noopener" class="flex items-start gap-3 hover:text-white">
+            <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-sky" />
+            {site.address}
+          </a>
         </li>
       </ul>
     </div>

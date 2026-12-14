@@ -3,11 +3,11 @@
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import Icon, { type IconName } from '#lib/components/Icon.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
-  import { categories, products } from '#lib/catalog.ts';
-  import { siteImage, slides } from '#lib/site.ts';
+  import { categories, fileUrl, products } from '#lib/catalog.ts';
+  import { site } from '#lib/site.ts';
 
-  const images = slides();
-  const certified = siteImage('card-certified');
+  const images = site.slides.map((s) => fileUrl(s)!);
+  const certified = fileUrl(site.certified);
 
   // A new picture every 7 seconds; respects reduced-motion settings.
   let current = $state(0);
@@ -50,7 +50,7 @@
 
 <svelte:head>
   <title>Tru Blu Oil – Australian lubricant blender since 1979</title>
-  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call (03) 9720 4400." />
+  <meta name="description" content="Tru-Blu Oil blends automotive, industrial, marine and agricultural lubricants in Bayswater, Victoria. Call {site.phone}." />
 </svelte:head>
 
 <!-- Hero -->
@@ -173,7 +173,7 @@
       </div>
       <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
       <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
-        <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
+        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone}</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>
     </div>

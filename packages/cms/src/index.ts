@@ -2,14 +2,16 @@
 //   packages/website/src/lib/cms/categories.json      every category, sub category and product card, in order
 //   packages/website/src/lib/cms/products.json        every product card, for search and counts
 //   packages/website/src/lib/cms/products/<slug>.json one product page each
-//   packages/website/static/files/…                   product images, PDFs and category images
+//   packages/website/src/lib/cms/site.json            business details and site images
+//   packages/website/src/lib/cms/about.json           the About pages, in order
+//   packages/website/static/files/…                   every image and PDF those point to
 // Run with `pnpm cms` (or `pnpm dev`, which reruns it when cms/ changes). Stops with a list of
 // problems if the files disagree with each other, and writes nothing.
 import { marked } from 'marked';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
-import type { Category, Place, Product, ProductCard, ProductIndex } from './types.ts';
+import type { AboutPage, Category, Place, Product, ProductCard, ProductIndex, Site } from './types.ts';
 
 const root = path.resolve(import.meta.dirname, '../../..');
 const src = path.join(root, 'cms');
@@ -110,10 +112,50 @@ const products = subfolders(path.join(src, 'products')).flatMap((dir) => {
   ];
 });
 
+// Site: business details and images.
+type SiteFile = Omit<Site, 'phoneHref' | 'mapUrl' | 'logo' | 'favicon' | 'banner' | 'certified' | 'slides'>;
+const siteFiles = folder(path.join(src, 'site'));
+const siteData: SiteFile | undefined = readYaml(siteFiles.get('data.yaml'));
+if (!siteData) problems.push('cms/site: no data.yaml');
+const siteImage = (name: string) => {
+  const file = findImage(siteFiles, name);
+  if (!file) problems.push(`cms/site: no ${name} image`);
+  return publish(file, `site/${name}${file ? path.extname(file).toLowerCase() : ''}`) ?? '';
+};
+const siteImages = { logo: siteImage('logo'), favicon: siteImage('favicon'), banner: siteImage('banner'), certified: siteImage('certified') };
+const slidesDir = path.join(src, 'site', 'slides');
+const slides = fs
+  .readdirSync(slidesDir)
+  .filter((n) => IMAGE.test(n))
+  .sort()
+  .map((n) => publish(path.join(slidesDir, n), `site/slides/${n.toLowerCase()}`)!);
+
+// About pages, in folder order. Their PDFs are listed (with a label) in data.yaml.
+type AboutFile = { title: string; slug: string; summary: string; documents?: { file: string; label: string }[] };
+const about = subfolders(path.join(src, 'about')).flatMap((dir): AboutPage[] => {
+  const files = folder(path.join(src, 'about', dir));
+  const data: AboutFile | undefined = readYaml(files.get('data.yaml'));
+  if (!data) return (problems.push(`cms/about/${dir}: no data.yaml`), []);
+  const docs = (data.documents ?? []).map((d) => ({ ...d, file: d.file.replace(/^\d+-/, '') }));
+  for (const d of docs) if (!files.has(d.file)) problems.push(`cms/about/${dir}: no file "${d.file}" (listed in data.yaml)`);
+  for (const n of files.keys()) if (n.endsWith('.pdf') && !docs.some((d) => d.file === n)) problems.push(`cms/about/${dir}: ${n} isn't listed under documents in data.yaml`);
+  const text = files.has('content.md') ? fs.readFileSync(files.get('content.md')!, 'utf8').trim() : '';
+  return [
+    {
+      title: data.title,
+      slug: data.slug,
+      summary: data.summary,
+      html: marked.parse(text, { async: false }),
+      documents: docs.filter((d) => files.has(d.file)).map((d) => ({ label: d.label, url: publish(files.get(d.file), `about/${data.slug}-${d.file}`)! })),
+    },
+  ];
+});
+
 const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
 for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categories use the slug "${x}"`);
 for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
 for (const x of dupes(products.map((p) => p.card.slug))) problems.push(`two products use the slug "${x}"`);
+for (const x of dupes(about.map((p) => p.slug))) problems.push(`two About pages use the slug "${x}"`);
 if (problems.length) {
   console.error(`cms/ has problems, nothing was written:\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
@@ -164,8 +206,16 @@ const write = (file: string, data: unknown) => fs.writeFileSync(path.join(jsonOu
 write('categories.json', categoriesJson);
 write('products.json', products.map((p) => p.card) satisfies ProductIndex);
 for (const p of products) write(`products/${p.card.slug}.json`, productJson(p));
+write('site.json', {
+  ...siteData!,
+  phoneHref: `tel:${siteData!.phoneInternational.replace(/[^+\d]/g, '')}`,
+  mapUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Tru-Blu Oil, ${siteData!.address}`)}`,
+  ...siteImages,
+  slides,
+} satisfies Site);
+write('about.json', about);
 for (const [from, to] of copies) {
   fs.mkdirSync(path.dirname(path.join(filesOut, to)), { recursive: true });
   fs.copyFileSync(from, path.join(filesOut, to));
 }
-console.log(`cms: ${categoriesJson.length} categories, ${products.length} products, ${new Set(copies.map((c) => c[1])).size} files`);
+console.log(`cms: ${categoriesJson.length} categories, ${products.length} products, ${about.length} About pages, ${new Set(copies.map((c) => c[1])).size} files`);

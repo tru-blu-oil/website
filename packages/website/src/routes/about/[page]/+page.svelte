@@ -1,6 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { aboutPages } from '#lib/about.ts';
+  import { fileUrl } from '#lib/catalog.ts';
+  import { aboutPages } from '#lib/site.ts';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import type { PageProps } from './$types';
 
@@ -30,5 +31,8 @@
     </ul>
   </nav>
   <!-- Our own copy of the old site's text, so it is rendered as-is. -->
-  <article class="prose-tb max-w-3xl card p-6 sm:p-10">{@html data.page.html}</article>
+  <article class="prose-tb max-w-3xl card p-6 sm:p-10">
+    {@html data.page.html}
+    {#each data.page.documents as d (d.url)}<p><a class="pdf" href={fileUrl(d.url)} target="_blank" rel="noopener">{d.label}</a></p>{/each}
+  </article>
 </div>

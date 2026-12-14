@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { site } from '#lib/site.ts';
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import ProductCard from '#lib/components/ProductCard.svelte';
@@ -75,7 +76,7 @@
           {#if docs[0]}
             <a href={docs[0].url} target="_blank" rel="noopener" class="btn btn-navy"><Icon name="download" class="size-4" /> Safety data sheet</a>
           {/if}
-          <a href="tel:+61397204400" class="btn bg-white text-navy ring-1 ring-slate-300 hover:bg-slate-50"><Icon name="phone" class="size-4" /> Order: (03) 9720 4400</a>
+          <a href={site.phoneHref} class="btn bg-white text-navy ring-1 ring-slate-300 hover:bg-slate-50"><Icon name="phone" class="size-4" /> Order: {site.phone}</a>
         </div>
 
         <div class="mt-10 space-y-10">

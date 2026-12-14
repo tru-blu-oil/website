@@ -106,5 +106,6 @@
 }
 .prose-tb a.pdf::before {
   content: '';
-  @apply size-8 shrink-0 bg-[url(/content/site/pdf-icon.png)] bg-contain bg-no-repeat;
+  @apply size-8 shrink-0 bg-contain bg-no-repeat;
+  background-image: url('../lib/assets/pdf-icon.png');
 }

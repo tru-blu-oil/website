@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { site } from '#lib/site.ts';
   import { resolve } from '$app/paths';
   import Icon, { type IconName } from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
@@ -65,7 +66,7 @@
       </div>
       <!-- Beside the text on desktop the buttons stack, matching the wider one's width. -->
       <div class="flex flex-wrap gap-3 lg:grid lg:shrink-0">
-        <a href="tel:+61397204400" class="btn btn-primary"><Icon name="phone" class="size-4" /> (03) 9720 4400</a>
+        <a href={site.phoneHref} class="btn btn-primary"><Icon name="phone" class="size-4" /> {site.phone}</a>
         <a href={resolve('/contact')} class="btn btn-ghost">Contact us</a>
       </div>
     </div>
