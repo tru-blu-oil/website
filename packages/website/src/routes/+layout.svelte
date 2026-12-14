@@ -1,6 +1,5 @@
 <script lang="ts">
   import './layout.css';
-  import { resolve } from '$app/paths';
   import { page } from '$app/state';
   import Footer from '#lib/components/Footer.svelte';
   import Header from '#lib/components/Header.svelte';
@@ -10,7 +9,8 @@
 
   let { children }: LayoutProps = $props();
   const favicon = fileUrl(site.favicon);
-  const home = $derived(page.url.pathname === resolve('/') || page.url.pathname === resolve('/') + '/');
+  // By route, not address: while pages are prebuilt, addresses are relative and wouldn't match.
+  const home = $derived(page.route.id === '/');
 </script>
 
 <svelte:head>
