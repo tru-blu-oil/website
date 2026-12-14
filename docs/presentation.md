@@ -10,7 +10,8 @@ Preview: https://tru-blu-oil.github.io/website/
 
 - **Easier to find products:** fewer clicks, search on the home page, every product one click from
   its industry.
-- **Faster:** product pages load in about a third of the time and download a tenth of the data.
+- **Faster:** pages load in about a third of the time; product pages download a tenth of the data
+  and the home page a quarter.
 - **Looks current, and works on phones:** a clean, modern design in the Tru-Blu navy and red.
 - **Easier to keep up to date:** all the content is in plain files, checked automatically before
   anything goes live.
@@ -50,13 +51,13 @@ Measured in a desktop browser on the live sites (one visit each, so treat as ind
 | Page              | Old site                   | New site                        |
 | ----------------- | -------------------------- | ------------------------------- |
 | 303 Spray Lube    | 1.5 s, 1.2 MB, 39 requests | **0.6 s, 0.13 MB, 25 requests** |
-| Home page         | 2.4 s, 2.3 MB, 52 requests | **0.7 s**, 2.6 MB, 33 requests  |
+| Home page         | 2.4 s, 2.3 MB, 52 requests | **0.5 s, 0.5 MB, 25 requests**  |
 | Scripts on a page | 16–18                      | **2–4**                         |
 
 - Pages are built in advance as plain files, so there's no database or server work when someone
   visits.
-- The home page is still heavy because the slideshow loads all 10 photos at once; that's an easy
-  fix (see "Still to do").
+- The home page slideshow shows a blurred preview instantly, then loads only the photo on screen
+  and the next one, at the size the visitor's screen needs (phones get smaller copies).
 
 ---
 
@@ -131,7 +132,6 @@ Every update is checked and published automatically within a few minutes.
 - **Domain:** point www.trubluoil.com.au at the new site.
 - **Old links:** product addresses changed from `/products/<industry>/<product>/` to
   `/product/<product>`, so old links and Google results need redirecting.
-- **Home page slideshow:** load photos one at a time to cut the home page download.
 - **Download names:** extra PDFs are labelled from their file name (e.g. "flyer"); give them proper
   titles.
 
