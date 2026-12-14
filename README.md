@@ -58,7 +58,7 @@ cms/02-products/
   categories/
     01-automotive/
       01-data.yaml          label (above the name on its page), name, slug and its sub categories
-      02-banner.jpg         banner, used by every page under the category
+      02-banner.jpg         banner, used by every page under the category (see Banners below)
       03-tile.jpg           optional 4:3 crop (800×600) for the category's tile; else the banner
   skus/
     303-spray-lube/
@@ -138,6 +138,13 @@ cms/00-site/
 ```
 
 A new phone number or email is a one-line change in `01-data.yaml`; every page picks it up.
+
+## Banners
+
+Every banner (`00-site/04-banner.jpg` and each category's `02-banner.jpg`) is a 1920×640 JPEG,
+ideally under 300 KB. Banners show 484 px tall and are anchored to the right: narrow screens
+show only the right two thirds, and the widest screens trim a little off the top and bottom.
+So put the subject right of centre, clear of the edges.
 
 ## Home page
 
