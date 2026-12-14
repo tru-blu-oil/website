@@ -1,7 +1,7 @@
 <script lang="ts">
   import { goto } from '$app/navigation';
   import { resolve } from '$app/paths';
-  import { categories, productImage, products } from '#lib/content.ts';
+  import { categories, fileUrl, products } from '#lib/catalog.ts';
   import Icon from './Icon.svelte';
 
   // Searches product names as you type; Enter opens the first result.
@@ -49,8 +49,8 @@
           <span class="font-semibold text-ink">{c.name}</span>
         </a>
       {/each}
-      {#each results as p (p.id)}
-        {@const img = productImage(p)}
+      {#each results as p (p.slug)}
+        {@const img = fileUrl(p.image)}
         <a href={resolve('/product/[slug]', { slug: p.slug })} class="flex items-center gap-4 px-5 py-2.5 hover:bg-slate-50">
           <span class="grid size-10 shrink-0 place-items-center rounded-lg bg-slate-50">
             {#if img}<img src={img} alt="" class="max-h-9 w-auto" />{:else}<Icon name="flask" class="size-4 text-slate-300" />{/if}

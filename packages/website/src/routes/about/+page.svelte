@@ -3,7 +3,7 @@
   import { aboutPages } from '#lib/about.ts';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
-  import { siteImage } from '#lib/content.ts';
+  import { siteImage } from '#lib/site.ts';
 
   const certified = siteImage('card-certified');
   const facts = [

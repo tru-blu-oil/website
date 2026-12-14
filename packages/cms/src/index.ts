@@ -1,0 +1,171 @@
+// Converts the hand-edited files in cms/ into what the website reads:
+//   packages/website/src/lib/cms/categories.json      every category, sub category and product card, in order
+//   packages/website/src/lib/cms/products.json        every product card, for search and counts
+//   packages/website/src/lib/cms/products/<slug>.json one product page each
+//   packages/website/static/files/…                   product images, PDFs and category images
+// Run with `pnpm cms` (or `pnpm dev`, which reruns it when cms/ changes). Stops with a list of
+// problems if the files disagree with each other, and writes nothing.
+import { marked } from 'marked';
+import fs from 'node:fs';
+import path from 'node:path';
+import { parse } from 'yaml';
+import type { Category, Place, Product, ProductCard, ProductIndex } from './types.ts';
+
+const root = path.resolve(import.meta.dirname, '../../..');
+const src = path.join(root, 'cms');
+const jsonOut = path.join(root, 'packages/website/src/lib/cms');
+const filesOut = path.join(root, 'packages/website/static/files');
+
+const SECTIONS = [
+  ['description', 'Description'],
+  ['applications', 'Applications'],
+  ['benefits', 'Benefits'],
+  ['specifications', 'Specifications'],
+  ['packaging', 'Packaging'],
+] as const;
+const IMAGE = /\.(png|jpe?g|webp|gif|svg|avif)$/i;
+
+const problems: string[] = [];
+
+/** A folder's files by name without any "NN-" prefix (and .yml read as .yaml). */
+function folder(dir: string) {
+  const files = new Map<string, string>();
+  for (const name of fs.readdirSync(dir).sort()) {
+    if (name.startsWith('.')) continue;
+    const bare = name.replace(/^\d+-/, '').replace(/\.yml$/, '.yaml');
+    if (files.has(bare)) problems.push(`${path.relative(root, dir)}: two files are named "${bare}"`);
+    files.set(bare, path.join(dir, name));
+  }
+  return files;
+}
+const subfolders = (dir: string) =>
+  fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name)
+    .sort();
+const readYaml = (file?: string) => (file ? parse(fs.readFileSync(file, 'utf8')) : undefined);
+const findImage = (files: Map<string, string>, base: string) => [...files.entries()].find(([n]) => IMAGE.test(n) && n.replace(IMAGE, '') === base)?.[1];
+
+/** Files to copy into the site: [source, path under static/files]. */
+const copies: [string, string][] = [];
+const publish = (from: string | undefined, to: string) => {
+  if (!from) return undefined;
+  copies.push([from, to]);
+  return `files/${to}`;
+};
+
+// Categories and their sub categories, in display order.
+type CategoryFile = { name: string; slug: string; subCategories?: { name: string; slug: string }[] };
+const categories = subfolders(path.join(src, 'product-categories')).flatMap((dir) => {
+  const files = folder(path.join(src, 'product-categories', dir));
+  const data: CategoryFile | undefined = readYaml(files.get('data.yaml'));
+  if (!data) return (problems.push(`cms/product-categories/${dir}: no data.yaml`), []);
+  const ext = (f?: string) => (f ? path.extname(f).toLowerCase() : '');
+  const banner = findImage(files, 'banner');
+  const tile = findImage(files, 'tile');
+  return [
+    {
+      ...data,
+      subCategories: data.subCategories ?? [],
+      banner: publish(banner, `categories/${data.slug}-banner${ext(banner)}`),
+      tile: publish(tile, `categories/${data.slug}-tile${ext(tile)}`) ?? publish(banner, `categories/${data.slug}-banner${ext(banner)}`),
+    },
+  ];
+});
+const subIds = categories.flatMap((c) => c.subCategories.map((s) => `${c.slug}/${s.slug}`));
+
+// Products.
+type ProductFile = { name: string; slug: string; isFlagship?: boolean; listedUnder?: string[] };
+const products = subfolders(path.join(src, 'products')).flatMap((dir) => {
+  const files = folder(path.join(src, 'products', dir));
+  const data: ProductFile | undefined = readYaml(files.get('data.yaml'));
+  if (!data) return (problems.push(`cms/products/${dir}: no data.yaml`), []);
+  if (data.slug !== dir) problems.push(`cms/products/${dir}: slug "${data.slug}" doesn't match the folder name`);
+  const listedUnder = data.listedUnder ?? [];
+  for (const x of listedUnder) if (!subIds.includes(x)) problems.push(`cms/products/${dir}: no sub category "${x}"`);
+
+  const markdown = (name: string) => {
+    const text = files.has(`${name}.md`) ? fs.readFileSync(files.get(`${name}.md`)!, 'utf8').trim() : '';
+    return text ? marked.parse(text, { async: false }) : undefined;
+  };
+  const image = findImage(files, 'image');
+  const pdfs = [...files.keys()].filter((n) => n.endsWith('.pdf')).sort((a, b) => Number(b === 'msds.pdf') - Number(a === 'msds.pdf') || a.localeCompare(b));
+  const card: ProductCard = { name: data.name, slug: data.slug, image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`) };
+  return [
+    {
+      card,
+      isFlagship: !!data.isFlagship,
+      listedUnder,
+      sections: SECTIONS.flatMap(([id, label]) => {
+        const html = markdown(id);
+        return html ? [{ id, label, html }] : [];
+      }),
+      more: markdown('more'),
+      documents: pdfs.map((n) => ({
+        label: n === 'msds.pdf' ? `Material Safety Data Sheet – ${data.name}` : n.slice(0, -4).replace(/[-_]+/g, ' '),
+        url: publish(files.get(n), `products/${data.slug}-${n}`)!,
+      })),
+    },
+  ];
+});
+
+const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
+for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categories use the slug "${x}"`);
+for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
+for (const x of dupes(products.map((p) => p.card.slug))) problems.push(`two products use the slug "${x}"`);
+if (problems.length) {
+  console.error(`cms/ has problems, nothing was written:\n${problems.map((p) => `  ${p}`).join('\n')}`);
+  process.exit(1);
+}
+
+// Products in a sub category: flagship first, then by name.
+const productsIn = (id: string) =>
+  products.filter((p) => p.listedUnder.includes(id)).sort((a, b) => Number(b.isFlagship) - Number(a.isFlagship) || a.card.name.localeCompare(b.card.name));
+
+const categoriesJson: Category[] = categories.map((c) => ({
+  name: c.name,
+  slug: c.slug,
+  banner: c.banner,
+  tile: c.tile,
+  productCount: products.filter((p) => p.listedUnder.some((x) => x.startsWith(`${c.slug}/`))).length,
+  subCategories: c.subCategories.map((s) => ({ name: s.name, slug: s.slug, products: productsIn(`${c.slug}/${s.slug}`).map((p) => p.card) })),
+}));
+
+const order = (id: string) => subIds.indexOf(id);
+const placeOf = (id: string): Place => {
+  const [c, s] = id.split('/');
+  const category = categories.find((x) => x.slug === c)!;
+  const sub = category.subCategories.find((x) => x.slug === s)!;
+  return { category: { name: category.name, slug: category.slug }, sub: { name: sub.name, slug: sub.slug } };
+};
+const productJson = (p: (typeof products)[number]): Product => {
+  const listed = [...p.listedUnder].sort((a, b) => order(a) - order(b));
+  return {
+    ...p.card,
+    sections: p.sections,
+    more: p.more,
+    documents: p.documents,
+    places: listed.map(placeOf),
+    related: listed[0]
+      ? productsIn(listed[0])
+          .filter((x) => x !== p)
+          .slice(0, 4)
+          .map((x) => x.card)
+      : [],
+  };
+};
+
+// Write everything fresh.
+fs.rmSync(jsonOut, { recursive: true, force: true });
+fs.rmSync(filesOut, { recursive: true, force: true });
+fs.mkdirSync(path.join(jsonOut, 'products'), { recursive: true });
+const write = (file: string, data: unknown) => fs.writeFileSync(path.join(jsonOut, file), JSON.stringify(data, null, 2) + '\n');
+write('categories.json', categoriesJson);
+write('products.json', products.map((p) => p.card) satisfies ProductIndex);
+for (const p of products) write(`products/${p.card.slug}.json`, productJson(p));
+for (const [from, to] of copies) {
+  fs.mkdirSync(path.dirname(path.join(filesOut, to)), { recursive: true });
+  fs.copyFileSync(from, path.join(filesOut, to));
+}
+console.log(`cms: ${categoriesJson.length} categories, ${products.length} products, ${new Set(copies.map((c) => c[1])).size} files`);

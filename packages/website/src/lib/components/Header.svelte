@@ -2,7 +2,7 @@
   import { afterNavigate } from '$app/navigation';
   import { resolve } from '$app/paths';
   import { page } from '$app/state';
-  import { siteImage } from '#lib/content.ts';
+  import { siteImage } from '#lib/site.ts';
   import Icon from './Icon.svelte';
 
   // On the home page the header floats over the hero until you scroll.

@@ -4,7 +4,7 @@
   import { page } from '$app/state';
   import Footer from '#lib/components/Footer.svelte';
   import Header from '#lib/components/Header.svelte';
-  import { siteImage } from '#lib/content.ts';
+  import { siteImage } from '#lib/site.ts';
   import type { LayoutProps } from './$types';
 
   let { children }: LayoutProps = $props();

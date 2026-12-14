@@ -2,9 +2,7 @@
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
-  import { products, topCategories } from '#lib/content.ts';
-
-  const categories = topCategories();
+  import { categories, products } from '#lib/catalog.ts';
 </script>
 
 <svelte:head>

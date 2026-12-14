@@ -22,3 +22,7 @@ Thumbs.db
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Generated from cms/ by `pnpm cms`
+packages/website/src/lib/cms/
+packages/website/static/files/

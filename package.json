@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm --filter website build",
-    "check": "pnpm -r check",
-    "dev": "pnpm --filter website dev",
+    "build": "pnpm cms && pnpm --filter website build",
+    "check": "pnpm cms && pnpm -r check",
+    "cms": "pnpm --filter cms build",
+    "dev": "pnpm cms && pnpm -r --parallel dev",
     "format": "prettier --write .",
     "lint": "prettier --check .",
     "preview": "pnpm --filter website preview"

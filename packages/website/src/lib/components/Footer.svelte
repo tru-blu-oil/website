@@ -2,11 +2,11 @@
   import { resolve } from '$app/paths';
   import { aboutPages } from '#lib/about.ts';
   import { address, mapUrl } from '#lib/address.ts';
-  import { siteImage, topCategories } from '#lib/content.ts';
+  import { categories } from '#lib/catalog.ts';
+  import { siteImage } from '#lib/site.ts';
   import Icon from './Icon.svelte';
 
   const logo = siteImage('logo');
-  const categories = topCategories();
   const company = [
     { href: resolve('/about'), label: 'About Tru-Blu' },
     ...aboutPages.map((p) => ({ href: resolve('/about/[page]', { page: p.slug }), label: p.title })),

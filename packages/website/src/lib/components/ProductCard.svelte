@@ -1,10 +1,10 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { productImage, type Product } from '#lib/content.ts';
+  import { fileUrl, type ProductCard } from '#lib/catalog.ts';
   import Icon from './Icon.svelte';
 
-  let { product }: { product: Product } = $props();
-  const image = $derived(productImage(product));
+  let { product }: { product: ProductCard } = $props();
+  const image = $derived(fileUrl(product.image));
 </script>
 
 <a

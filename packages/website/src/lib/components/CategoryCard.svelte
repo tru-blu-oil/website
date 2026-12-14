@@ -1,11 +1,11 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { categoryTile, productCount, type Category } from '#lib/content.ts';
+  import { fileUrl, type Category } from '#lib/catalog.ts';
   import Icon from './Icon.svelte';
 
   let { category }: { category: Category } = $props();
-  const image = $derived(categoryTile(category));
-  const count = $derived(productCount(category));
+  const image = $derived(fileUrl(category.tile));
+  const count = $derived(category.productCount);
 </script>
 
 <a href={resolve('/products/[...path]', { path: category.slug })} class="group relative isolate flex aspect-[4/3] items-end overflow-hidden rounded-2xl bg-navy shadow-sm">

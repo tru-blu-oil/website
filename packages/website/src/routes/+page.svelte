@@ -3,11 +3,11 @@
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import Icon, { type IconName } from '#lib/components/Icon.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
-  import { products, siteImage, slides, topCategories } from '#lib/content.ts';
+  import { categories, products } from '#lib/catalog.ts';
+  import { siteImage, slides } from '#lib/site.ts';
 
   const images = slides();
   const certified = siteImage('card-certified');
-  const categories = topCategories();
 
   // A new picture every 7 seconds; respects reduced-motion settings.
   let current = $state(0);

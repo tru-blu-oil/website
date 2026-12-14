@@ -8,17 +8,32 @@ pnpm install
 pnpm dev
 ```
 
-| Folder              | What                                                         |
-| ------------------- | ------------------------------------------------------------ |
-| `cms/`              | Product categories and products: YAML files, images and PDFs |
-| `packages/website/` | The SvelteKit site; `content/site/` holds the site images    |
+| Folder              | What                                                                   |
+| ------------------- | ---------------------------------------------------------------------- |
+| `cms/`              | Product categories and products: YAML, Markdown, images and PDFs       |
+| `packages/cms/`     | Converts `cms/` into JSON and files for the website (`pnpm cms`)       |
+| `packages/website/` | The SvelteKit site; reads that JSON; `content/site/` holds site images |
 
-Root scripts: `pnpm dev`, `build`, `preview`, `check` (type-checks), `pnpm lint` / `format`
-(Prettier, whole repo).
+Root scripts: `pnpm dev` (converts `cms/`, then reconverts whenever it changes while the site
+runs), `build`, `preview`, `check` (type-checks), `pnpm cms` (convert only), `pnpm lint` /
+`format` (Prettier, whole repo).
+
+### How product data reaches the site
+
+`pnpm cms` reads `cms/`, checks it, turns the Markdown into HTML, sorts everything and writes:
+
+| Output (generated, not committed)                   | What                                                  |
+| --------------------------------------------------- | ----------------------------------------------------- |
+| `packages/website/src/lib/cms/categories.json`      | Categories in order, with sub categories and products |
+| `packages/website/src/lib/cms/products.json`        | Every product's name, slug and image, for search      |
+| `packages/website/src/lib/cms/products/<slug>.json` | One product page each: sections, downloads, places    |
+| `packages/website/static/files/`                    | Images and PDFs, named after the product or category  |
+
+The shapes are in `packages/cms/src/types.ts`. `pnpm build`, `dev` and `check` run it first.
 
 ## Editing products
 
-There is no CMS: edit the files in `cms/` and commit. The site reads them when it builds.
+There is no CMS app: edit the files in `cms/` and commit. They're converted when the site builds.
 
 ```text
 cms/
@@ -87,7 +102,7 @@ Listing order:
   the category's file.
 - Products: `isFlagship: true` first, then alphabetically by name.
 
-The build stops with a message naming the file if a slug is duplicated, a folder name doesn't match
+`pnpm cms` (and so the build) stops with a message naming the file if a slug is duplicated, a folder name doesn't match
 its slug, or `listedUnder` names a sub category that doesn't exist.
 
 ## Site images

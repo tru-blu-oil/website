@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { siteImage } from '#lib/content.ts';
+  import { siteImage } from '#lib/site.ts';
   import type { Snippet } from 'svelte';
   import Icon from './Icon.svelte';
 
