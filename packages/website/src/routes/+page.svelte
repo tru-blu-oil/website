@@ -101,7 +101,7 @@
 <!-- Why Tru-Blu -->
 <section class="bg-white py-20 sm:py-24">
   <div class="container-x">
-    <div class="max-w-2xl">
+    <div>
       <p class="label">{t.why.label}</p>
       <h2 class="mt-2 font-display text-3xl font-bold sm:text-4xl">{t.why.title}</h2>
     </div>
