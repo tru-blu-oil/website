@@ -151,7 +151,13 @@ const products = subfolders(path.join(productsDir)).flatMap((dir) => {
   };
   const image = findImage(files, 'image');
   const pdfs = [...files.keys()].filter((n) => n.endsWith('.pdf')).sort((a, b) => Number(b === 'msds.pdf') - Number(a === 'msds.pdf') || a.localeCompare(b));
-  const card: ProductCard = { name: data.name, slug: data.slug, image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`) };
+  if (!listedUnder.length) problems.push(`${rel(productsDir)}/${dir}: isn't listed under any sub category, so it has no page`);
+  const card: ProductCard = {
+    name: data.name,
+    slug: data.slug,
+    place: [...listedUnder].sort((a, b) => subIds.indexOf(a) - subIds.indexOf(b))[0] ?? '',
+    image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`),
+  };
   const sections = SECTIONS.flatMap(([id, label]) => {
     const html = markdown(id);
     return html ? [{ id, label, html }] : [];
@@ -229,8 +235,8 @@ const sitePaths = () => [
   '/about',
   '/contact',
   ...about.map((p) => `/about/${p.slug}`),
-  ...subIds.flatMap((id) => [`/categories/${id.split('/')[0]}`, `/categories/${id}`]),
-  ...products.map((p) => `/products/${p.card.slug}`),
+  ...subIds.flatMap((id) => [`/products/${id.split('/')[0]}`, `/products/${id}`]),
+  ...products.flatMap((p) => p.listedUnder.map((id) => `/products/${id}/${p.card.slug}`)),
 ];
 for (const c of home?.why.cards ?? []) if (!ICONS.includes(c.icon)) problems.push(`${rel(homeDir)}: icon "${c.icon}" isn't one of ${ICONS.join(', ')}`);
 for (const page of home ? [...home.why.cards.map((c) => c.page), home.quote.page] : [])
@@ -368,7 +374,9 @@ for (const [from, to] of copies) {
 }
 // Sitemap and robots.txt, for search engines.
 const staticOut = path.dirname(filesOut);
-const pageUrls = [...new Set(sitePaths())].map((p) => siteData!.url + (p === '/' ? '/' : p));
+// A product has a page in each place it's listed; only its first place's page (its main one) goes in the sitemap.
+const otherCopies = new Set(products.flatMap((p) => p.listedUnder.filter((id) => id !== p.card.place).map((id) => `/products/${id}/${p.card.slug}`)));
+const pageUrls = [...new Set(sitePaths())].filter((p) => !otherCopies.has(p)).map((p) => siteData!.url + (p === '/' ? '/' : p));
 fs.writeFileSync(
   path.join(staticOut, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pageUrls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`

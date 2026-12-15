@@ -11,7 +11,7 @@ export type { Category, Place, Product, ProductCard, SubCategory } from 'cms/typ
 export const categories = categoriesJson as Category[];
 /** Every product card (name, slug, image), for search and counts. */
 export const products = productsJson as ProductIndex;
-/** A product's page. */
-export const productHref = (product: { slug: string }) => resolve('/products/[slug]', { slug: product.slug });
+/** A product's page in a place it's listed ("category/sub-category"); its first place, its main page, if none is given. */
+export const productHref = (product: { slug: string; place: string }, place = product.place) => resolve('/products/[...path]', { path: `${place}/${product.slug}` });
 /** The URL of an image or PDF the cms step published. */
 export const fileUrl = (path?: string) => (path ? asset(path as AssetPath) : undefined);

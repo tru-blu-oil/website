@@ -106,10 +106,11 @@ listedUnder:
   as `data.yaml`). The build stops if two files in a folder end up with the same name.
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
   product slugs must be unique; a sub category slug only needs to be unique within its category.
-  Category pages are at `/categories/<category>` and `/categories/<category>/<sub-category>`.
-- **listedUnder** puts the product on `category/sub-category` pages. Each product has one page, at
-  `/products/<slug>`; its breadcrumbs show the first place it's listed (in menu order), and "Also
-  listed under" shows the rest.
+  Addresses follow the breadcrumbs: `/products/<category>`, `/products/<category>/<sub-category>`.
+- **listedUnder** puts the product on `category/sub-category` pages. A product has a page in each
+  place it's listed, at `/products/<category>/<sub-category>/<slug>`, with breadcrumbs for that
+  place; "Also listed under" shows the others. Search links to its first place (in menu order),
+  which search engines are told is the main page; only that one is in the sitemap.
 - **Text sections** are the Markdown files `02-description.md` to `07-more.md`. Leave a file
   empty for a section the product doesn't have. Use
   `**bold**`, `_italic_`, `- ` for bullet points, `## ` for a heading and `| a | b |` rows for

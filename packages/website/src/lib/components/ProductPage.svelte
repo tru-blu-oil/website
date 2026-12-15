@@ -5,14 +5,14 @@
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import ProductCard from '#lib/components/ProductCard.svelte';
-  import { categories, fileUrl, type Product } from '#lib/catalog.ts';
+  import { categories, fileUrl, productHref, type Product } from '#lib/catalog.ts';
 
-  let { product: p }: { product: Product } = $props();
-  // The breadcrumbs show the first place the product is listed; "Also listed under" shows the rest.
-  const place = $derived(p.places[0] as Product['places'][number] | undefined);
-  const others = $derived(p.places.slice(1));
+  // A product has a page in each place it's listed; at is the "category/sub-category" of this one.
+  let { product: p, at }: { product: Product; at: string } = $props();
+  const place = $derived(p.places.find((x) => `${x.category.slug}/${x.sub.slug}` === at) ?? p.places[0]);
+  const others = $derived(p.places.filter((x) => x !== place));
   const placeHref = (x: { category: { slug: string }; sub?: { slug: string } }) =>
-    resolve('/categories/[...path]', { path: [x.category.slug, x.sub?.slug].filter(Boolean).join('/') });
+    resolve('/products/[...path]', { path: [x.category.slug, x.sub?.slug].filter(Boolean).join('/') });
   const crumbs = $derived([
     { href: resolve('/'), label: 'Home' },
     { href: resolve('/products'), label: 'Products' },
@@ -36,7 +36,8 @@
   );
 </script>
 
-<Seo title={p.name} description={p.description} image={p.image} />
+<!-- Copies in other places name the first place's page as the main one. -->
+<Seo title={p.name} description={p.description} image={p.image} canonical={productHref(p)} />
 <svelte:head>{@html jsonLd(breadcrumbs([...crumbs, { label: p.name }]))}</svelte:head>
 
 <div class="bg-white pt-20">
@@ -138,7 +139,7 @@
       {#if place}<a href={placeHref(place)} class="flex items-center gap-1 text-sm font-semibold text-navy hover:gap-2">View all <Icon name="arrowRight" class="size-4" /></a>{/if}
     </div>
     <div class="mt-6 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
-      {#each related as r (r.slug)}<ProductCard product={r} />{/each}
+      {#each related as r (r.slug)}<ProductCard product={r} place={at} />{/each}
     </div>
   </section>
 {/if}

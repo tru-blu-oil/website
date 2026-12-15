@@ -44,7 +44,7 @@
   {#if query.trim().length >= 2}
     <div class="absolute inset-x-0 top-full z-30 mt-2 overflow-hidden card text-left shadow-xl">
       {#each groups as c (c.slug)}
-        <a href={resolve('/categories/[...path]', { path: c.slug })} class="flex items-center gap-3 border-b border-slate-100 px-5 py-3 text-sm hover:bg-slate-50">
+        <a href={resolve('/products/[...path]', { path: c.slug })} class="flex items-center gap-3 border-b border-slate-100 px-5 py-3 text-sm hover:bg-slate-50">
           <span class="rounded-full bg-navy/10 px-2 py-0.5 text-xs font-semibold text-navy">Category</span>
           <span class="font-semibold text-ink">{c.name}</span>
         </a>
