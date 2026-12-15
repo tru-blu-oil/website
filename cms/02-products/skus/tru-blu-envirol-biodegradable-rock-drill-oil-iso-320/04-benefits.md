@@ -1,9 +1,0 @@
-- Efficient & cost effective.
-- Minimises friction & wear.
-- Imparts high film strength.
-- Extreme pressure lubrication.
-- Reduced failure & extended life.
-- Reduced maintenance costs
-- Increased productivity
-- High operating viscosity
-- Environmentally acceptable.

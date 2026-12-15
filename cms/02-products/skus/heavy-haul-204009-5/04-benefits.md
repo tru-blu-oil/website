@@ -1,9 +1,0 @@
-- Optimized formulation of additives with reduced ash and advanced dispersants performance
-- For use in low and ultra-low sulphur fuels
-- Minimizes turbo-charger & exhaust system deposits
-- Non-chlorinated
-- Zinc Free
-- Blended and formulated for modern EMD & GE engines
-- For use in a wide range of railroad, inland marine and stationary engines.
-- Compatible with older generations of EMD & GE approved engine oils.
-- Improved chemical and oxidation Stability

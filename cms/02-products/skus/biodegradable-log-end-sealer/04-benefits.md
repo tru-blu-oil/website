@@ -1,9 +1,0 @@
-- Fully biodegradable.
-- Increased sound timber yield from each log can be achieved as a low cost.
-- Stable on extended storage.
-- Stable at low ambient temperatures, unlike its wax counterparts.
-- Easily applied by brushing, dipping or spraying with conventional equipment.
-- Lower cost than regular paint materials.
-- Reduced fire hazard, due to the absence of highly volatile flammable solvents.
-- Ready clean-up of equipment with Mineral Turpentine.
-- Apply commensurate to desired amount of retention.

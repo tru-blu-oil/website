@@ -1,0 +1,21 @@
+{
+  "name": "sync",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./types": "./src/types.ts"
+  },
+  "scripts": {
+    "build": "node src/index.ts",
+    "check": "tsc --noEmit",
+    "dev": "node --watch-path=../../content --watch-path=src --watch-preserve-output src/index.ts"
+  },
+  "dependencies": {
+    "lucide": "^1.91.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3"
+  }
+}

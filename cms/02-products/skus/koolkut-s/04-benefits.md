@@ -1,7 +1,0 @@
-- Long service life
-- Good surface finish
-- Increased tool life between sharpenings
-- Faster cutting speeds
-- Very stable emulsion
-- Excellent cooling capabilities
-- Excellent rust protection

@@ -1,1 +1,0 @@
-**Oil Water Proofer** is a totally petroleum-based product that has a high viscosity index which improves the lubrication properties of conventional oils, especially when contaminated by water, to reduce wear, power loss due to friction, heat generation and gum varnish build up and loss of oil via air breathers. ‘Make sure you get back to port’

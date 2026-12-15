@@ -1,1 +1,0 @@
-**Tru-Blu Lith EP2 Brown Grease** is an extra high performance multi-purpose grease intended for a large variety of applications. It is based on a blend of high viscosity index mineral oils, a lithium hydroxystreate soap thickener, specially selected lead free extreme pressure additives, rust and oxidation inhibitors plus a tackiness agent

@@ -1,7 +1,0 @@
-- Exceptional mechanical stability
-- Excellent oxidation stability
-- Provides lasting lubrication at high temperatures
-- Excellent extreme pressure and anti-wear performance to minimize wear
-- 21% Molybdenum / graphite & copper solids
-- Prolongs equipment life
-- Reduces downtime

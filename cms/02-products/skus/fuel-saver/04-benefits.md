@@ -1,8 +1,0 @@
-- Reduced wear
-- More power
-- Increased compression
-- Less pollution
-- Increased economy
-- Easier starting
-- Lower Temperatures
-- Longer engine life

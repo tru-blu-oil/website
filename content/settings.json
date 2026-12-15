@@ -1,0 +1,286 @@
+[
+  {
+    "key": "about-page",
+    "value": {
+      "label": "Lubrication synergy",
+      "title": "About Tru-Blu",
+      "intro": {
+        "label": "Who we are",
+        "title": "An independent Australian blender for over 45 years",
+        "text": "Tru-Blu Oil Australia is a family-owned company that began in 1979 making viscosity index improvers. Today we blend a complete range of automotive, agricultural, marine, trucking, mining and industrial lubricants, and toll blend for other brands in Australia and overseas.",
+        "button": "Read our company profile",
+        "page": "company-profile"
+      },
+      "facts": [
+        {
+          "value": 1979,
+          "label": "Family-owned and blending since"
+        },
+        {
+          "value": "50,000 sq ft",
+          "label": "Modern site in Bayswater, Victoria"
+        },
+        {
+          "value": "28 blenders",
+          "label": "From 500 L to 40,000 L"
+        },
+        {
+          "value": "3 ISO standards",
+          "label": "Quality, safety and environment"
+        }
+      ],
+      "links": {
+        "label": "More about us",
+        "title": "Policies, certification and customers",
+        "button": "Read more",
+        "items": [
+          {
+            "page": "company-profile",
+            "title": "Company Profile",
+            "text": "A family-owned Australian blender since 1979, with the largest independent blending capacity in the country."
+          },
+          {
+            "page": "quality-policy-certification",
+            "title": "Quality Policy & Certification",
+            "text": "Our commitment to getting it right first time, certified to ISO 9001."
+          },
+          {
+            "page": "ohs-policy",
+            "title": "OHS Policy & Certification",
+            "text": "How we keep our people, contractors and visitors safe, certified to ISO 45001."
+          },
+          {
+            "page": "environmental-policy-certification",
+            "title": "Environmental Policy & Certification",
+            "text": "Reducing our environmental impact, certified to ISO 14001."
+          },
+          {
+            "page": "testimonials",
+            "title": "Testimonials",
+            "text": "What customers say about Tru-Blu Fuel Saver, Oil Stabiliser and UHT Grease."
+          },
+          {
+            "page": "goods-return-policy",
+            "title": "Goods Return Policy",
+            "text": "How to return goods, and when credits and restocking fees apply."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "key": "contact",
+    "value": {
+      "label": "Contact and sales",
+      "title": "Get in touch",
+      "intro": "Call or email our friendly team to place an order or get technical advice.",
+      "tiles": [
+        {
+          "kind": "phone",
+          "icon": "phone",
+          "title": "Phone",
+          "note": "International"
+        },
+        {
+          "kind": "email",
+          "icon": "mail",
+          "title": "Email",
+          "notes": {
+            "orders": "Orders",
+            "sales": "Sales and technical enquiries"
+          }
+        },
+        {
+          "kind": "visit",
+          "icon": "map-pin",
+          "title": "Visit us",
+          "link": "Open in Google Maps"
+        }
+      ],
+      "tip": {
+        "icon": "check",
+        "title": "Not sure which product you need?",
+        "text": "Your equipment’s owner’s manual will tell you. If you don’t have it, tell us the make, model and year of your equipment and we’ll find the right product."
+      }
+    }
+  },
+  {
+    "key": "home",
+    "value": {
+      "label": "Lubrication synergy",
+      "title": "Blending lubricants in Australia since 1979",
+      "intro": "Engine oils, hydraulic fluids, gear oils and greases, made in Melbourne by one of Australia’s largest independent blenders.",
+      "buttons": {
+        "browse": "Browse products",
+        "toll": "Toll blending"
+      },
+      "facts": [
+        {
+          "value": 1979,
+          "label": "Blending in Australia since"
+        },
+        {
+          "value": 28,
+          "label": "Blenders, 500 L to 40,000 L"
+        },
+        {
+          "value": "230,000+ L",
+          "label": "Blending capacity at any one time"
+        },
+        {
+          "value": "{count}+",
+          "label": "Products in the range"
+        }
+      ],
+      "range": {
+        "label": "Our range",
+        "title": "Find the right oil for the job",
+        "link": "All products"
+      },
+      "why": {
+        "label": "Why Tru-Blu",
+        "title": "Australian made, independently blended",
+        "cards": [
+          {
+            "icon": "flask-conical",
+            "title": "Tru-Blu products",
+            "text": "Lubricant oils for automotive, marine, industrial, garden and agricultural use. We also distribute Therminol and Fyrquel products.",
+            "link": "Browse the range",
+            "page": "/products"
+          },
+          {
+            "icon": "factory",
+            "title": "Toll blending",
+            "text": "Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.",
+            "link": "About toll blending",
+            "page": "/toll-blending"
+          },
+          {
+            "icon": "shield-check",
+            "title": "Industry certified",
+            "text": "Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.",
+            "showCertified": true,
+            "link": "Our certifications",
+            "page": "/about/quality-policy-certification"
+          }
+        ]
+      },
+      "quote": {
+        "text": "“The bushes on my truck are ten years old now and are just coming to the end of their life … the trucks owned by other drivers have used a variety of different greases from other companies and their bushes have lasted 5 years or less.”",
+        "by": "Richard Allsop, who runs four recycling trucks, on Tru-Blu UHT Grease",
+        "link": "Read testimonials",
+        "page": "/about/testimonials"
+      },
+      "contact": {
+        "title": "Not sure which product you need?",
+        "text": "Have your equipment’s make, model and year handy and our team will find the right product for you."
+      },
+      "slides": [
+        "673be7d9-dd7d-476f-b845-b3137a30fe60",
+        "3ff7b7f2-8f0b-4e3c-b625-9392046f726c",
+        "48e17bb0-f17a-44de-b80c-9db63ebc0ea0",
+        "e6024459-0c3a-47fc-b591-f2e5b6d1fe33",
+        "a5e7ba0a-a6c6-4235-9f63-bf9f64fb67e5",
+        "d578eccc-699f-4748-a813-35d8bb884034",
+        "cc1ac345-c122-4270-96b3-f4d9ba6f941e",
+        "b2ad50b8-ce04-4bcb-aac1-c4e34eb22a12",
+        "ba921144-214c-4696-9b7c-f7712761efe0",
+        "662b7ddd-8a24-4769-a9df-e68e87a7203a"
+      ]
+    }
+  },
+  {
+    "key": "products-page",
+    "value": {
+      "label": "{count}+ lubricants, made in Australia",
+      "title": "Our products",
+      "browse": {
+        "title": "Browse by category"
+      }
+    }
+  },
+  {
+    "key": "site",
+    "value": {
+      "name": "Tru-Blu Oil",
+      "url": "https://tru-blu-oil.github.io/website",
+      "phone": {
+        "local": "(03) 9720 4401",
+        "international": "+61 3 9720 4400"
+      },
+      "email": {
+        "orders": "orders@trubluoil.com.au",
+        "sales": "sales@trubluoil.com.au"
+      },
+      "address": {
+        "line": "6 Dunlop Court, Bayswater VIC 3153",
+        "lines": [
+          "6 Dunlop Court",
+          "Bayswater, Victoria",
+          "Australia 3153"
+        ],
+        "street": "6 Dunlop Court",
+        "suburb": "Bayswater",
+        "state": "VIC",
+        "postcode": "3153",
+        "country": "AU",
+        "mapSearch": "Tru-Blu Oil, 6 Dunlop Court, Bayswater VIC 3153"
+      },
+      "logo": "03958a93-2c09-4583-b4c2-593b73ec8efa",
+      "favicon": "40df9825-a586-467e-a345-e4a49bd5b473",
+      "banner": "57cf5fcd-5bae-4019-ab97-79c717dd3f5b",
+      "certified": "0c7a03ea-3d36-4895-b938-906690f91cda"
+    }
+  },
+  {
+    "key": "toll-blending",
+    "value": {
+      "label": "Services",
+      "title": "Toll blending",
+      "intro": "Tailor-made lubricants, blended to your needs, with the largest blending capacity of any independent lubricant manufacturer in Australia.",
+      "points": [
+        {
+          "icon": "flask-conical",
+          "title": "Quality ingredients",
+          "text": "Only high quality base oils and additives, sourced from the top local and global suppliers."
+        },
+        {
+          "icon": "factory",
+          "title": "Experienced team",
+          "text": "Our chemists and blenders make sure every batch is a quality product."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Tested every batch",
+          "text": "Every oil is tested after blending against API, SAE and ASTM standards, as well as our own strict quality standards."
+        }
+      ],
+      "steps": {
+        "label": "How it works",
+        "title": "From enquiry to your branded product",
+        "items": [
+          {
+            "title": "Talk to us",
+            "text": "Tell us about the product, volumes and packaging you need."
+          },
+          {
+            "title": "Formulate",
+            "text": "Our chemists match or develop the specification with you."
+          },
+          {
+            "title": "Blend and test",
+            "text": "We blend in our Bayswater plant and test every batch."
+          },
+          {
+            "title": "Pack and brand",
+            "text": "Filled and labelled under your own private label."
+          }
+        ]
+      },
+      "contact": {
+        "title": "Let’s talk about your product",
+        "text": "Speak with our sales and technical staff about a custom solution."
+      }
+    }
+  }
+]

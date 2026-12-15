@@ -1,6 +1,0 @@
-**UNI-B 15W/40 CH-4/SL** engine oil is particularly suited to mixed fleet use in:
-
-- Diesel engines (Turbocharged and naturally aspirated)
-- Petrol engines (Leaded and Unleaded fuels)
-- LPG fuelled engines
-- For all types of trucks, earthmoving equipment, stationary engines, cars and light commercials where a CH-4 diesel rating or SL petrol rating is required.

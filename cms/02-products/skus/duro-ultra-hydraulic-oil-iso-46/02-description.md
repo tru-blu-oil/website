@@ -1,3 +1,0 @@
-**DURO ULTRA HYDRAULIC OIL ISO 46** is a premium anti-wear hydraulic oil with rust, oxidation and foam inhibitors and zinc based anti-wear additives. It promotes excellent cleanliness, longer fluid life, demulsibility and filtering ability even when water contaminated.
-
-**DURO ULTRA HYDRAULIC OIL ISO 46** have a long charge life due to the superior quality chemical and thermal stability additive components in the finished oil that resists thermal and chemical breakdown which minimizes sludge formation. Excellent air release properties minimise compressibility and prevent noisy and erratic operation of equipment.

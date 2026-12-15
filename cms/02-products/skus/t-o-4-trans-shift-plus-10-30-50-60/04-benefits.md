@@ -1,4 +1,0 @@
-- Consistent and reliable friction performance providing minimal clutch slippage, smooth and quiet braking and hassle free transmission operation.
-- Longer transmission and equipment life – special metallo-organic anti-wear additive system controls wear of critically loaded components. The effective inhibitor system protects precision parts from corrosion and rusting. Also ensures long seal life.
-- Oil service life extended. Highly refined base oil and oxidisation inhibitor slows lubrication breakdown in all operating conditions. This effectively limits the formation of varnish and sludge.
-- Shifting patterns controlled. Rapid release of air ensures smooth shifting in all transmissions. Low temperature fluidity aids performance in colder weather. Foam formation is minimised by a special foam inhibitor.

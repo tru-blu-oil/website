@@ -1,4 +1,0 @@
-- Minimises oil leakage past worn or damaged aft seals.
-- Minimises the risk of water ingress by absorbing large amounts of water.
-- Provides a very high level of lubrication protection against corrosion.
-- Adheres well to metal surfaces and is not easily washed off.

@@ -1,1 +1,0 @@
-Because of the low ash content of less than 0.5 weight -% and a phosphorous content of approximately 300ppm, LA GAS 40 CF is particularly well suited for gas engines with an exhaust catalyst and heat exchanger while also being suitable for both aspirating engines and for engines with supercharging and lean-running combustion.

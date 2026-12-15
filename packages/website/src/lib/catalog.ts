@@ -1,11 +1,11 @@
 // The product catalogue, as converted from cms/ by `pnpm cms` (see packages/cms).
 import { asset, resolve } from '$app/paths';
 import type { AssetPath } from '$app/types';
-import type { Category, ProductIndex } from 'cms/types';
+import type { Category, ProductIndex } from 'sync/types';
 import categoriesJson from './cms/categories.json';
 import productsJson from './cms/products.json';
 
-export type { Category, Place, Product, ProductCard, SubCategory } from 'cms/types';
+export type { Category, Place, Product, ProductCard, SubCategory } from 'sync/types';
 
 /** Every category in display order, with its sub categories and their product cards. */
 export const categories = categoriesJson as Category[];

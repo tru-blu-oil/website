@@ -1,1 +1,0 @@
-**DELTA Industrial Gear Oil ISO 680** is for use in all types of industrial enclosed gear boxes, and also as bearing oils for highly loaded plain bearings. They are compatible with copper and its alloys, and so are suitable for gearboxes and drives incorporating bronze components such as worm wheels.

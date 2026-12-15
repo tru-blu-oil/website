@@ -1,1 +1,0 @@
-**Tru-Blu Rock Drill Oil ISO 100** can be used for Heavy duty Pneumatic Rock Drill applications, jack hammers, sinkers as well other air tool applications where and extreme pressure lubricant is required such as small plant pneumatic tools, drill, wrenches, cappers, etc.

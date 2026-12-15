@@ -1,3 +1,0 @@
-**UNI B 15W/40 CH-4/SL** engine oil is is a multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and deliver very high temperature stability.
-
-**UNI B 15W/40 CH-4/SL** meets or exceeds the requirements of an API CH-4/SL diesel engine oil. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness and extending the life of all moving parts subject to wear.

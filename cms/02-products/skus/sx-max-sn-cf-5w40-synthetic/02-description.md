@@ -1,3 +1,0 @@
-**SX MAX SN/CF 5W40 Full Synthetic Oil** is based on a balanced additive/base oil system using advanced technology to conform to the high standards required to achieve long engine life and less maintenance.
-
-**SX MAX SN/CF 5W40 Full Synthetic Oil** delivers maximum amount of engine protection under all Australian driving conditions. From prolonged use in hot or cold climates, to severe stop and go driving conditions, to highway driving where engine speeds and temperatures, SX MAX SN/CF 5W40 Full Synthetic Oil is recommended as it provides protection against engine wear, sludge formation and deposit build up.

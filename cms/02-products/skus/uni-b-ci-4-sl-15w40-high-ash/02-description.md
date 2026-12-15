@@ -1,3 +1,0 @@
-**UNI-B 15W/40 CI-4/SL High Ash** engine oil is the latest CI-4/SL rated multi-grade high performance detergent-type diesel and petrol engine oil developed for high performance turbo-charged and naturally aspirated diesel engines. The oil will provide better protection, easy cranking in cold weather, reduced emissions and very high temperature stability. The oil contains a higher Ash content with Mid to High SAPS.
-
-**UNI-B 15W/40 CI-4 SL High Ash** meets or exceeds the requirements of API CI-4/SL diesel engine oil as well as European ACEA E7-08. It provides a superior level of protection against wear, sludge formation and acid corrosion and assists in maintaining engine cleanliness and extending the life of all moving parts subject to wear.

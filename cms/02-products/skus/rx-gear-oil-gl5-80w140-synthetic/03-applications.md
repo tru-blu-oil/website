@@ -1,1 +1,0 @@
-**RX SYNTHETIC GEAR OIL 80W/140** should be used in differentials using hypoid and spiral bevel gears as well as manual transmissions which specify this grade of gear oil. (Tru-Blu RX GEAR OIL 75W/90 is recommended for 4WD gearboxes and transfer drives.)

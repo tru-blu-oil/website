@@ -1,5 +1,0 @@
-- Excellent wear and protection against corrosion
-- Excellent protection against micro-pitting
-- Excellent lubrication at low start up temperatures
-- Excellent water separation properties
-- Excellent performance under heavy loads

@@ -1,4 +1,0 @@
-- Excellent anti-wear properties
-- Excellent protection against corrosion
-- Excellent oxidation stability
-- Excellent anti foaming properties

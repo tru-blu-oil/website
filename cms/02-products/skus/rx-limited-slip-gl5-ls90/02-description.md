@@ -1,1 +1,0 @@
-**RX Limited Slip LS90** is a high performance, EP automotive gear oil specifically designed for limited slip rear drive differentials, particularly those with the “cone clutch” design. This product has special friction modifiers to provide smooth, noise free operation and provide extended life for your differential.

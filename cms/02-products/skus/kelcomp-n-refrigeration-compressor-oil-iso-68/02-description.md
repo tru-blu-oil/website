@@ -1,1 +1,0 @@
-**Tru-Blu Kelcomp N ISO 68** mineral oil is a premium quality hydrotreated compressor lubricant designed to be used with a range of traditional refrigerants and is able to be used in almost all applications, all compressors and evaporators.

@@ -1,1 +1,0 @@
-**4 Stroke Mower Oil** is a high performance and versatile engine oil primarily manufactured to meet the performance requirements of Briggs and Stratton motors, and others requiring an SAE 30 grade of oil.

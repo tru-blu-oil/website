@@ -1,1 +1,0 @@
-**RX GEAR OIL 80W90** should be used in differentials using hypoid and spiral bevel gears as well as manual transmissions which specify this grade of gear oil (is recommended for 4WD gearboxes and transfer drives.)

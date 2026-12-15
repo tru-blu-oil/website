@@ -1,0 +1,122 @@
+[
+  {
+    "id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 0,
+    "label": "Category",
+    "name": "Automotive",
+    "slug": "automotive",
+    "description": null,
+    "banner": "29b58855-47f9-482e-bfc0-b82726798342",
+    "tile": "dcba5950-e0f1-43a3-8dd0-31acc8d0e97a"
+  },
+  {
+    "id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
+    "sort": 1,
+    "label": "Category",
+    "name": "Transport Sector",
+    "slug": "transport-sector",
+    "description": null,
+    "banner": "853c5027-3c6c-409e-abf9-5a551d3ec6fb",
+    "tile": "63ed76a7-686d-4f30-94db-57ee3acbc440"
+  },
+  {
+    "id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 2,
+    "label": "Category",
+    "name": "Hydraulic Oil",
+    "slug": "hydraulic-oil",
+    "description": null,
+    "banner": "f572f8b3-62d9-43d4-9786-fe84f30aeebf",
+    "tile": "235fb827-ae03-4a1f-8fd9-5d841f15e5bb"
+  },
+  {
+    "id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 3,
+    "label": "Category",
+    "name": "Manufacturing & Industrial Oil",
+    "slug": "manufacturing-industrial",
+    "description": null,
+    "banner": "9f2b34f7-6f40-47c2-8a67-c76d1a26f5ac",
+    "tile": "410c87a4-5adc-401f-815d-3b608edcdf0b"
+  },
+  {
+    "id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 4,
+    "label": "Category",
+    "name": "Agriculture",
+    "slug": "agriculture",
+    "description": null,
+    "banner": "0a4436d6-9b1b-42cf-b191-6678efeeb66d",
+    "tile": "aa1ce0eb-946f-4b1a-b7ac-11281a114804"
+  },
+  {
+    "id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 5,
+    "label": "Category",
+    "name": "Marine",
+    "slug": "marine",
+    "description": null,
+    "banner": "8b2b0e9d-bd4b-4bf0-aec8-cf3f1ae0cde5",
+    "tile": "1a3e56bf-305b-441a-8a7b-7039d988f6be"
+  },
+  {
+    "id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
+    "sort": 6,
+    "label": "Category",
+    "name": "Garden Care",
+    "slug": "garden-care",
+    "description": null,
+    "banner": "9a3137e7-0648-4530-a6f5-d53db7efb4f6",
+    "tile": "9ded8637-838c-42b3-be89-38e257de6533"
+  },
+  {
+    "id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 7,
+    "label": "Category",
+    "name": "Refining and Power Generation",
+    "slug": "refining-and-power-generation",
+    "description": null,
+    "banner": "f1be9f0b-8f4b-4eea-853c-f6e8c8056744",
+    "tile": "3ddbcb1d-fb2e-4f52-8b41-cbe0da81b285"
+  },
+  {
+    "id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 8,
+    "label": "Category",
+    "name": "Mining & Construction",
+    "slug": "mining-and-construction",
+    "description": null,
+    "banner": "eb23c46d-4481-441b-a4c5-602b4babe518",
+    "tile": "1762a51a-04ee-44d7-bdc0-4376bc20eebf"
+  },
+  {
+    "id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 9,
+    "label": "Category",
+    "name": "Timber",
+    "slug": "timber",
+    "description": null,
+    "banner": "fc9dbae2-919a-4e38-a0ea-e32c8c0a198e",
+    "tile": "888dffdf-76df-4603-99b2-7d4412d64267"
+  },
+  {
+    "id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
+    "sort": 10,
+    "label": "Category",
+    "name": "Speciality",
+    "slug": "speciality",
+    "description": null,
+    "banner": "2cf482af-f911-44b6-b098-325b9758d5bc",
+    "tile": "8c38f0d7-cd95-4c84-ae62-2eea8b58a25b"
+  },
+  {
+    "id": "32c8dcda-2aba-4be3-b9e3-88d37fff82bd",
+    "sort": 11,
+    "label": "Category",
+    "name": "Grease",
+    "slug": "grease",
+    "description": null,
+    "banner": "a35a9599-2aef-418c-82aa-cd80cf7702ee",
+    "tile": "61d9ffc0-ba27-4d2a-82d7-f3dab7c3258b"
+  }
+]

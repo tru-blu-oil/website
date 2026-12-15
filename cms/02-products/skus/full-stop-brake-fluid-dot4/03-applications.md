@@ -1,1 +1,0 @@
-**Full Stop Brake Fluid (DOT 4)** is compatible with other approved DOT glycol ether and borate ester brake fluids. It must not be mixed with silicone ester type brake fluids. Full Stop Brake Fluid (DOT 4) is compatible with all the materials in the brake system.

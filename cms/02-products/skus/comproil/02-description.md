@@ -1,3 +1,0 @@
-**COMPROIL HV4000** is a long life synthetic lubricant for HYDROVANE and other rotary vane compressors. This product is formulated from high quality base stocks and selected additives to provide superior thermal and oxidation stability resulting in reduced deposits and lessened explosion hazard. The low volatility of this synthetic lubricant compared with mineral oils results in lower consumption.
-
-**COMPROIL HV4000** exhibits very low coking tendency, good reclassification, foam separation and demulsibility properties. In addition to a high viscosity index, the anti-wear performance of this product is exceptional. Typical life expectancy in HYDROVANE compressors is 4000 hours and up to 8000 hours in rotary screw compressors.

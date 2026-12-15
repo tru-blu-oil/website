@@ -1,1 +1,0 @@
-**TRU-BLU OIL STABILISER** is a totally petroleum-based product that has a high viscosity index which improves the lubrication properties of conventional oils to reduce wear, power loss due to friction, heat generation and gum varnish build up.

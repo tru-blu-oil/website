@@ -1,0 +1,506 @@
+[
+  {
+    "id": "1c147c3e-c678-4ee5-902c-fe6b0f30a687",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 0,
+    "name": "Diesel Generators",
+    "slug": "diesel-generators",
+    "description": null
+  },
+  {
+    "id": "62aca3d8-f04f-49ca-ac4d-4cb2b11f3c0b",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 1,
+    "name": "Turbine Fluid",
+    "slug": "turbine-fluid",
+    "description": null
+  },
+  {
+    "id": "f4100755-a8a0-47fd-b11a-0a82190d8e29",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 2,
+    "name": "Gas Generators",
+    "slug": "gas-generators",
+    "description": null
+  },
+  {
+    "id": "2e6fd9a5-eeea-42da-851e-12441d8fffec",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 3,
+    "name": "Heat Transfer Fluid",
+    "slug": "heat-transfer-fluid",
+    "description": null
+  },
+  {
+    "id": "7f2dab9e-ec5d-4b85-95d0-64e04b331be5",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 4,
+    "name": "Fire Resistant Hydraulic Fluid",
+    "slug": "fire-resistant-hydraulic-fluid",
+    "description": null
+  },
+  {
+    "id": "c4ddb347-01b4-4404-a4cb-4920ec5a251b",
+    "category_id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
+    "sort": 5,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "b2791070-1d96-41d2-b36a-34ac78de634a",
+    "category_id": "32c8dcda-2aba-4be3-b9e3-88d37fff82bd",
+    "sort": 0,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "0ca03840-5ef6-463f-a875-fdd1bfe3477d",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 1,
+    "name": "Petrol Engine Oil",
+    "slug": "petrol-engine-oil",
+    "description": null
+  },
+  {
+    "id": "9419977c-b355-44d8-acf1-351ceba8a9bb",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 2,
+    "name": "Diesel Engine Oil",
+    "slug": "diesel-engine-oil",
+    "description": null
+  },
+  {
+    "id": "7b20a30d-6d39-435d-8ec4-8aadfe5a27c3",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 3,
+    "name": "Transmission Fluid",
+    "slug": "transmission-fluid",
+    "description": null
+  },
+  {
+    "id": "87d1e997-9e04-469e-a39b-bfa615d89ac6",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 4,
+    "name": "Gear & Diff Oil",
+    "slug": "gear-and-diff-oil",
+    "description": null
+  },
+  {
+    "id": "b6288128-dcc9-476c-b30c-2b891854bf2b",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 5,
+    "name": "Coolant",
+    "slug": "coolant",
+    "description": null
+  },
+  {
+    "id": "08570131-1b0f-46f8-bc3a-449338c47160",
+    "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
+    "sort": 6,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "6c1ad577-55ac-45da-9209-055c0235dedd",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 0,
+    "name": "OB40",
+    "slug": "ob40",
+    "description": null
+  },
+  {
+    "id": "46bc8e9e-245a-4c9b-ab54-c24156ee72eb",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 1,
+    "name": "4 Stroke Mono Grade Oil",
+    "slug": "4-stroke-mono-grade-oil",
+    "description": null
+  },
+  {
+    "id": "5571c5fa-349f-4199-8006-d4cb83960548",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 2,
+    "name": "Trunk Piston Engine Oil",
+    "slug": "trunk-piston-engine-oil",
+    "description": null
+  },
+  {
+    "id": "33ce98e1-80de-4df5-8e6b-6ca23fee8929",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 3,
+    "name": "Marine Gear Oil",
+    "slug": "marine-gear-oil",
+    "description": null
+  },
+  {
+    "id": "3faba0b1-35ce-42df-a066-2c648a1620ae",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 4,
+    "name": "Stern Tube Oil",
+    "slug": "stern-tube-oil",
+    "description": null
+  },
+  {
+    "id": "5c55412c-e4f2-4f02-854d-ee2720a207e8",
+    "category_id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
+    "sort": 5,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "6ea14565-0f1b-4b38-a66f-926a393fc309",
+    "category_id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 0,
+    "name": "Compressor Oil",
+    "slug": "compressor-oil",
+    "description": null
+  },
+  {
+    "id": "92f404b1-9390-4115-a147-9fc152f2e999",
+    "category_id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 1,
+    "name": "Industrial Gear Oil",
+    "slug": "industrial-gear-oil",
+    "description": null
+  },
+  {
+    "id": "9bd55dd1-cbaa-4885-b8ce-ee8055e5297e",
+    "category_id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 2,
+    "name": "Machine Oil",
+    "slug": "machine-oil",
+    "description": null
+  },
+  {
+    "id": "62d43034-63d1-435e-8582-886ac3718fc8",
+    "category_id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 3,
+    "name": "Metal Working Lube",
+    "slug": "metal-working-lube",
+    "description": null
+  },
+  {
+    "id": "bb98b157-165b-4bc4-b237-ac16ca68131a",
+    "category_id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
+    "sort": 4,
+    "name": "Way Lubricants",
+    "slug": "way-lubricants",
+    "description": null
+  },
+  {
+    "id": "f5a482b9-c09c-461a-8d1e-ba542ac78dbd",
+    "category_id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
+    "sort": 0,
+    "name": "Diesel Engine Oil",
+    "slug": "diesel-engine-oil",
+    "description": null
+  },
+  {
+    "id": "b405c402-5043-4d1d-8b9f-d210ace4c117",
+    "category_id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
+    "sort": 1,
+    "name": "Gear Oil",
+    "slug": "gear-oil",
+    "description": null
+  },
+  {
+    "id": "f2af28cc-ed05-4e40-a884-59cf302fae5c",
+    "category_id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
+    "sort": 2,
+    "name": "Final Drive and Axle Oils",
+    "slug": "final-drive-and-axle-oils",
+    "description": null
+  },
+  {
+    "id": "d8105170-be95-4cb5-b8f4-c5e27f6e5177",
+    "category_id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
+    "sort": 3,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "e023ddfc-34a4-4a8c-b640-38c818195975",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 0,
+    "name": "Duro EL Hydraulic Oil",
+    "slug": "duro-el-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "3c4ad15f-26ce-4409-9e91-d4dab88d5a91",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 1,
+    "name": "Duro Ultra Hydraulic Oil",
+    "slug": "duro-ultra-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "5e7c2643-9842-4a5b-be57-fa1d48f4e93e",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 2,
+    "name": "Duro HVI Hi-Temp Hydraulic Oil",
+    "slug": "duro-hvi-hi-temp-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "fa04dd1e-39ff-412d-8ff5-8b524b6af1c4",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 3,
+    "name": "Duro Zinc Free Hydraulic Oil",
+    "slug": "duro-zinc-free-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "dd383cf8-4b21-4a36-b4e6-9645ae18631d",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 4,
+    "name": "Biodegradable Hydraulic Oil",
+    "slug": "biodegradable-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "f08aaa66-0444-4d69-960c-9f8613cbaac0",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 5,
+    "name": "Fire Resistant Hydraulic Fluid",
+    "slug": "fire-resistant-hydraulic-fluid",
+    "description": null
+  },
+  {
+    "id": "9010d0d5-b892-4ed0-b6ca-c5373e937c3d",
+    "category_id": "951bc7ff-9265-4171-a188-73f560b0d553",
+    "sort": 6,
+    "name": "Food Grade Hydraulic Oil",
+    "slug": "food-grade-hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "30a5b228-0b7c-4e55-8222-412128d04da4",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 0,
+    "name": "Diesel Engine Oil",
+    "slug": "diesel-engine-oil",
+    "description": null
+  },
+  {
+    "id": "cf5b9d96-9d95-47fa-b7b5-3c6c0e325236",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 1,
+    "name": "Agritrans UTTO",
+    "slug": "agritrans-utto",
+    "description": null
+  },
+  {
+    "id": "a58adca7-5711-42ea-b8c4-f96aea36f142",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 2,
+    "name": "Hydraulic Oil",
+    "slug": "hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "a0e123e6-d529-4a90-b30f-ce65a0f32097",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 3,
+    "name": "Vacuum Pump Oil",
+    "slug": "vacuum-pump-oil",
+    "description": null
+  },
+  {
+    "id": "ce7b5189-bd61-4a33-9b5c-84222df9bdd5",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 4,
+    "name": "Farmall STOU",
+    "slug": "farmall-stou",
+    "description": null
+  },
+  {
+    "id": "f1363323-1503-4d5b-b1c9-ca87885bce4c",
+    "category_id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
+    "sort": 5,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "d374d7b9-6b0e-4bd8-a5c5-bd4439569de4",
+    "category_id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
+    "sort": 0,
+    "name": "Degreasers",
+    "slug": "degreasers",
+    "description": null
+  },
+  {
+    "id": "20eb8869-c1fc-465b-868f-0742074f43ca",
+    "category_id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
+    "sort": 1,
+    "name": "Fire Resistant Hydraulic Fluid",
+    "slug": "fire-resistant-hydraulic-fluid",
+    "description": null
+  },
+  {
+    "id": "d3d4b019-9404-451b-a02d-8ade6bbf89e9",
+    "category_id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
+    "sort": 2,
+    "name": "Locomotive Engine Oil",
+    "slug": "locomotive-engine-oil",
+    "description": null
+  },
+  {
+    "id": "9544d8a3-8274-43b5-b941-d2f3942bf83b",
+    "category_id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
+    "sort": 3,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "e037f8dc-1125-4395-97d7-cbbd12f50a28",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 0,
+    "name": "Diesel Engine Oil",
+    "slug": "diesel-engine-oil",
+    "description": null
+  },
+  {
+    "id": "97bf8dd0-eb39-4b5d-afd0-48d7daaa9804",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 1,
+    "name": "Powershift Transmission Fluid T.O.4",
+    "slug": "powershift-transmission-fluid-t-o-4",
+    "description": null
+  },
+  {
+    "id": "6cb0b40d-3e6e-4ccc-a39c-2220dff59da0",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 2,
+    "name": "Hydraulic Oil",
+    "slug": "hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "c4507978-e7b7-4e93-a09c-b49052c52457",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 3,
+    "name": "Rock Drill Oil",
+    "slug": "rock-drill-oil",
+    "description": null
+  },
+  {
+    "id": "7305a845-d5cc-4479-8892-2f0c1f9d790f",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 4,
+    "name": "Hammer Oil",
+    "slug": "hammer-oil",
+    "description": null
+  },
+  {
+    "id": "fb7c34da-422b-4f45-adeb-6ba2d3977346",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 5,
+    "name": "Compressor Oil",
+    "slug": "compressor-oil",
+    "description": null
+  },
+  {
+    "id": "9cad0fcd-9ce7-4308-b5d7-04a0e71e360c",
+    "category_id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
+    "sort": 6,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "c8d8d61c-5070-4423-9cce-942ae3f98eb0",
+    "category_id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
+    "sort": 0,
+    "name": "Chain & Bar Oil",
+    "slug": "chain-and-bar-oil",
+    "description": null
+  },
+  {
+    "id": "94704080-2705-4717-a2f7-5274775ce002",
+    "category_id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
+    "sort": 1,
+    "name": "2 Stroke Oil",
+    "slug": "2-stroke-oil",
+    "description": null
+  },
+  {
+    "id": "194f2e35-5776-47c0-a106-b3ee9e427498",
+    "category_id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
+    "sort": 2,
+    "name": "4 Stroke Mower Oil",
+    "slug": "4-stroke-mower-oil",
+    "description": null
+  },
+  {
+    "id": "fb179227-21b5-46bc-873f-88c328e2c8de",
+    "category_id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
+    "sort": 3,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  },
+  {
+    "id": "e146b1ef-231e-4e92-9930-9bc210c57fad",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 0,
+    "name": "Chain & Bar Oil",
+    "slug": "chain-and-bar-oil",
+    "description": null
+  },
+  {
+    "id": "78de47ff-49e8-4484-a209-1cc12555fc78",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 1,
+    "name": "Saw Blade Oil",
+    "slug": "saw-blade-oil",
+    "description": null
+  },
+  {
+    "id": "bc11a478-c421-4817-8440-fbf564d221a2",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 2,
+    "name": "Log End Sealer",
+    "slug": "log-end-sealer",
+    "description": null
+  },
+  {
+    "id": "d8318ab9-54b9-4128-9814-bc0119d4bdb4",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 3,
+    "name": "Diesel Engine Oil",
+    "slug": "diesel-engine-oil",
+    "description": null
+  },
+  {
+    "id": "58f1e244-c3de-44b8-8924-500d2f0afa85",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 4,
+    "name": "Transmission Fluid T.0.4",
+    "slug": "transmission-fluid-t-0-4",
+    "description": null
+  },
+  {
+    "id": "27a58bbc-aba4-40e1-9cca-b809de91f8e5",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 5,
+    "name": "Hydraulic Oil",
+    "slug": "hydraulic-oil",
+    "description": null
+  },
+  {
+    "id": "00df5ca7-27c3-4de1-a6df-ab6c94243113",
+    "category_id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
+    "sort": 6,
+    "name": "Other",
+    "slug": "other",
+    "description": null
+  }
+]

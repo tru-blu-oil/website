@@ -1,1 +1,0 @@
-**GlycolSafe C46** is a “fighting grade” water-glycol type fire resistant fluid at the bottom of the ISO 46 viscosity classification range. It is a blend of simple and complex non-thixotropic polyglycols, which provide basic lubrication properties and low temperature fluidity, combined with additives which promote high anti-wear, anti-corrosion and anti-foaming properties.

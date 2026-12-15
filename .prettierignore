@@ -11,3 +11,5 @@ packages/website/src/lib/cms/
 
 # Backup of the site before the redesign
 packages/website.bak/
+# Written by the CMS export
+content/

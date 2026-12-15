@@ -1,1 +1,0 @@
-**OB40 4 Stroke 10W40** marine oil is suitable for use in all types of petrol four stroke outboard engines where SAE 10W40. Vehicles operating under low temperature conditions will also benefit from the ability of SX MAX SL/CF to be pumped quickly to all moving parts when the engine is first started.
