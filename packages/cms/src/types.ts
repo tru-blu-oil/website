@@ -1,7 +1,8 @@
 // The JSON the website reads. File paths ("files/…") are in the website's static folder: pass them to asset().
 
 /** Enough of a product for a card or a search result. */
-export type ProductCard = { name: string; slug: string; image?: string };
+/** Enough of a product for a card or a search result; category is the first industry it's listed in, whose page is its main address. */
+export type ProductCard = { name: string; slug: string; image?: string; category: string };
 
 /** description: for search engines (from data.yaml, or made from the name and products). */
 export type SubCategory = { name: string; slug: string; description: string; products: ProductCard[] };
@@ -34,10 +35,8 @@ export type Product = ProductCard & {
   more?: string;
   /** The safety data sheet first, then any other PDFs. */
   documents: { label: string; url: string }[];
-  /** Every place the product is listed, first one first (used for breadcrumbs). */
+  /** Every place the product is listed, first one first. A product has a page in each industry it's listed in. */
   places: Place[];
-  /** Up to four other products from its first place. */
-  related: ProductCard[];
 };
 
 /** products.json: every product in the search box's order, for search and page lists. */

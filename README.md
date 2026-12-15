@@ -105,9 +105,12 @@ listedUnder:
   reading a file (`04-benefits.md` and `benefits.md` mean the same, and `data.yml` works as well
   as `data.yaml`). The build stops if two files in a folder end up with the same name.
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
-  product slugs must be unique; a sub category slug only needs to be unique within its category.
-- **listedUnder** puts the product on `category/sub-category` pages. Every product page is at
-  `/product/<slug>`; its breadcrumbs use the first place by category and sub category order.
+  product slugs must be unique; a sub category slug only needs to be unique within its category,
+  and can't be the same as the slug of a product listed in that category (they'd share an address).
+- **listedUnder** puts the product on `category/sub-category` pages. A product has a page in each
+  industry it's listed in, at `/products/<industry>/<slug>`. Search, and anywhere outside an
+  industry, links to the page in its first industry (by category order), which search engines are
+  told is the main one; only that one is in the sitemap.
 - **Text sections** are the Markdown files `02-description.md` to `07-more.md`. Leave a file
   empty for a section the product doesn't have. Use
   `**bold**`, `_italic_`, `- ` for bullet points, `## ` for a heading and `| a | b |` rows for

@@ -4,9 +4,10 @@
   import { site } from '#lib/site.ts';
 
   // title gets " – <business name>" added unless fullTitle; image is a cms path ("files/…"), the default banner if none.
-  let { title, description, image, fullTitle = false }: { title: string; description: string; image?: string; fullTitle?: boolean } = $props();
+  // canonical: a link to the page search engines should treat as the main copy (this page if not given).
+  let { title, description, image, canonical, fullTitle = false }: { title: string; description: string; image?: string; canonical?: string; fullTitle?: boolean } = $props();
   const heading = $derived(fullTitle ? title : `${title} – ${site.name}`);
-  const url = $derived(absoluteUrl(page.url.href));
+  const url = $derived(absoluteUrl(canonical ?? page.url.href));
 </script>
 
 <svelte:head>

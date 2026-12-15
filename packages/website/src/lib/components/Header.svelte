@@ -20,8 +20,7 @@
   let open = $state(false);
   let scrollY = $state(0);
   const solid = $derived(!overlay || scrollY > 40 || open);
-  const active = (href: string) =>
-    page.url.pathname === href || page.url.pathname.startsWith(href + '/') || (href.endsWith('/products') && page.url.pathname.includes('/product/'));
+  const active = (href: string) => page.url.pathname === href || page.url.pathname.startsWith(href + '/');
 
   afterNavigate(() => (open = false));
 </script>

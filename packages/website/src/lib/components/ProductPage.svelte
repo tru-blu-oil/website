@@ -5,12 +5,12 @@
   import { resolve } from '$app/paths';
   import Icon from '#lib/components/Icon.svelte';
   import ProductCard from '#lib/components/ProductCard.svelte';
-  import { fileUrl, type Place } from '#lib/catalog.ts';
-  import type { PageProps } from './$types';
+  import { categories, fileUrl, productHref, type Product } from '#lib/catalog.ts';
 
-  let { data }: PageProps = $props();
-  const p = $derived(data.product);
-  const place = $derived(p.places[0] as Place | undefined);
+  // A product has a page in each industry it's listed in; category is the one this page is in.
+  let { product: p, category }: { product: Product; category: string } = $props();
+  const place = $derived(p.places.find((x) => x.category.slug === category) ?? p.places[0]);
+  const others = $derived(p.places.filter((x) => x !== place));
   const placeHref = (x: { category: { slug: string }; sub?: { slug: string } }) =>
     resolve('/products/[...path]', { path: [x.category.slug, x.sub?.slug].filter(Boolean).join('/') });
   const crumbs = $derived([
@@ -27,10 +27,17 @@
   const sections = $derived(p.sections);
   const image = $derived(fileUrl(p.image));
   const docs = $derived(p.documents.map((d) => ({ ...d, url: fileUrl(d.url)! })));
-  const related = $derived(p.related);
+  const related = $derived(
+    categories
+      .find((c) => c.slug === place?.category.slug)
+      ?.subCategories.find((s) => s.slug === place?.sub.slug)
+      ?.products.filter((x) => x.slug !== p.slug)
+      .slice(0, 4) ?? []
+  );
 </script>
 
-<Seo title={p.name} description={p.description} image={p.image} />
+<!-- Copies in other industries name the first industry's page as the main one. -->
+<Seo title={p.name} description={p.description} image={p.image} canonical={productHref(p)} />
 <svelte:head>{@html jsonLd(breadcrumbs([...crumbs, { label: p.name }]))}</svelte:head>
 
 <div class="bg-white pt-20">
@@ -107,11 +114,11 @@
             </section>
           {/if}
 
-          {#if p.places.length > 1}
+          {#if others.length}
             <section>
               <h2 class="font-display text-xl font-bold">Also listed under</h2>
               <div class="mt-4 flex flex-wrap gap-2">
-                {#each p.places as x (placeHref(x))}
+                {#each others as x (placeHref(x))}
                   <a href={placeHref(x)} class="inline-flex items-center gap-1 rounded-full bg-navy/5 px-3.5 py-1.5 text-sm text-navy hover:bg-navy/10">
                     {x.category.name}{#if x.sub}<Icon name="chevronRight" class="size-3.5 text-navy/40" /><span class="sr-only">, </span>{x.sub.name}{/if}
                   </a>
@@ -132,7 +139,7 @@
       {#if place}<a href={placeHref(place)} class="flex items-center gap-1 text-sm font-semibold text-navy hover:gap-2">View all <Icon name="arrowRight" class="size-4" /></a>{/if}
     </div>
     <div class="mt-6 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
-      {#each related as r (r.slug)}<ProductCard product={r} />{/each}
+      {#each related as r (r.slug)}<ProductCard product={r} {category} />{/each}
     </div>
   </section>
 {/if}

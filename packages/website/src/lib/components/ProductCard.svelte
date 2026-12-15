@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { resolve } from '$app/paths';
-  import { fileUrl, type ProductCard } from '#lib/catalog.ts';
+  import { fileUrl, productHref, type ProductCard } from '#lib/catalog.ts';
   import Icon from './Icon.svelte';
 
-  let { product }: { product: ProductCard } = $props();
+  // category: the industry page to link to (the product's first industry if not given).
+  let { product, category }: { product: ProductCard; category?: string } = $props();
   const image = $derived(fileUrl(product.image));
 </script>
 
 <a
-  href={resolve('/product/[slug]', { slug: product.slug })}
+  href={productHref(product, category)}
   title={product.name}
   class="group flex h-full flex-col overflow-hidden card transition hover:-translate-y-1 hover:shadow-lg hover:ring-navy/20"
 >
