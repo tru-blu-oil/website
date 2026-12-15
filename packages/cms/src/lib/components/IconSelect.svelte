@@ -58,7 +58,7 @@
     <svg class="size-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
   </button>
   {#if open}
-    <div class="absolute z-20 mt-1 w-[30rem] max-w-[calc(100vw-4rem)] rounded-lg bg-white p-2 shadow-lg ring-1 ring-slate-200">
+    <div class="absolute z-40 mt-1 w-[30rem] max-w-[calc(100vw-4rem)] rounded-lg bg-white p-2 shadow-lg ring-1 ring-slate-200">
       <input
         bind:this={search}
         bind:value={query}
