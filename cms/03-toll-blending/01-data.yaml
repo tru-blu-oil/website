@@ -2,13 +2,13 @@ label: Services
 title: Toll blending
 intro: Tailor-made lubricants, blended to your needs, with the largest blending capacity of any independent lubricant manufacturer in Australia.
 points:
-  - icon: flask
+  - icon: flask-conical
     title: Quality ingredients
     text: Only high quality base oils and additives, sourced from the top local and global suppliers.
   - icon: factory
     title: Experienced team
     text: Our chemists and blenders make sure every batch is a quality product.
-  - icon: shield
+  - icon: shield-check
     title: Tested every batch
     text: Every oil is tested after blending against API, SAE and ASTM standards, as well as our own strict quality standards.
 steps:

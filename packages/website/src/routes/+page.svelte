@@ -4,6 +4,7 @@
   import { resolve } from '$app/paths';
   import CategoryCard from '#lib/components/CategoryCard.svelte';
   import type { Path } from '$app/types';
+  import CmsIcon from '#lib/components/CmsIcon.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import SearchBox from '#lib/components/SearchBox.svelte';
   import { categories, fileUrl } from '#lib/catalog.ts';
@@ -132,7 +133,7 @@
     <div class="mt-12 grid gap-6 md:grid-cols-3">
       {#each t.why.cards as f (f.title)}
         <a href={link(f.page)} class="group flex flex-col rounded-2xl bg-slate-50 p-8 ring-1 ring-slate-200/70 transition hover:bg-white hover:shadow-lg">
-          <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><Icon name={f.icon} class="size-6" /></span>
+          <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><CmsIcon name={f.icon} class="size-6" /></span>
           <h3 class="mt-6 font-display text-xl font-bold">{f.title}</h3>
           <p class="mt-3 flex-1 leading-7 text-slate-600">{f.text}</p>
           {#if f.showCertified && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}

@@ -81,7 +81,7 @@
 
         <div class="mt-8 flex flex-wrap gap-3">
           {#if docs[0]}
-            <a href={docs[0].url} target="_blank" rel="noopener" class="btn btn-navy"><Icon name="download" class="size-4" /> Safety data sheet</a>
+            <a href={docs[0].url} target="_blank" rel="noopener" class="btn btn-navy"><Icon name="download" class="size-4" /> Material safety data sheet</a>
           {/if}
           <a href={site.phoneHref} class="btn bg-white text-navy ring-1 ring-slate-300 hover:bg-slate-50"><Icon name="phone" class="size-4" /> Order: {site.phone.local}</a>
         </div>

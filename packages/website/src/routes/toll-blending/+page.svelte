@@ -1,6 +1,7 @@
 <script lang="ts">
   import Seo from '#lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
+  import CmsIcon from '#lib/components/CmsIcon.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import { site, tollBlending as t } from '#lib/site.ts';
@@ -18,7 +19,7 @@
   <div class="grid gap-6 md:grid-cols-3">
     {#each t.points as pt (pt.title)}
       <div class="card p-8">
-        <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><Icon name={pt.icon} class="size-6" /></span>
+        <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><CmsIcon name={pt.icon} class="size-6" /></span>
         <h2 class="mt-6 font-display text-lg font-bold">{pt.title}</h2>
         <p class="mt-2 leading-7 text-slate-600">{pt.text}</p>
       </div>

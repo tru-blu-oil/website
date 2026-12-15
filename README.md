@@ -71,7 +71,7 @@ cms/02-products/
       07-more.md
       90-flyer.pdf          any other PDF, shown as a download labelled by its file name
       98-image.jpg          product image (png, jpg or webp)
-      99-msds.pdf           safety data sheet
+      99-msds.pdf           material safety data sheet
 ```
 
 A category's `data.yaml`:
@@ -101,7 +101,7 @@ listedUnder:
   `02-description.md` to `07-more.md` in page order, then any extra PDFs from `90-`, then
   `98-image` and `99-msds.pdf`. Every product has all six text files; an empty one is a
   placeholder and the section isn't shown, so to add a section just fill in its file. A missing
-  image or safety data sheet just leaves `98-` or `99-` out. The site ignores the number when
+  image or material safety data sheet just leaves `98-` or `99-` out. The site ignores the number when
   reading a file (`04-benefits.md` and `benefits.md` mean the same, and `data.yml` works as well
   as `data.yaml`). The build stops if two files in a folder end up with the same name.
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
@@ -203,9 +203,11 @@ order) and the box at the bottom. Add or remove cards and steps by adding or rem
 
 ## Icons
 
-`icon` fields (Toll Blending cards, Contact page tiles and tip) take one of:
-`flask`, `factory`, `shield`, `check`, `quote`, `phone`, `mail`, `pin`. `pnpm cms` stops on any
-other name.
+`icon` fields (home page cards, Toll Blending points, Contact page tiles and tip) take any
+[Lucide](https://lucide.dev/icons) icon name, such as `flask-conical`, `truck` or `map-pin`.
+`pnpm cms` stops on a name Lucide doesn't have, and writes the drawings of just the icons in use to
+`icons.json`, so choosing from the whole set doesn't make the site bigger. The admin app's icon
+picker searches all of them.
 
 ## Contact page
 
@@ -259,3 +261,27 @@ documents:
 `pnpm cms` stops if a listed file is missing or a PDF in the folder isn't listed.
 
 The initial data was imported from the old WordPress site.
+
+## Admin app (trial)
+
+`packages/admin` is a local SvelteKit app for editing the catalogue in a SQLite database instead of
+the files in `cms/`. It's a trial: the website is still built from `cms/`, and nothing the admin
+saves reaches the site yet.
+
+```bash
+pnpm admin:import # copy cms/ into the database (once; --force replaces what's there)
+pnpm admin        # http://localhost:5174
+```
+
+- **Database:** `packages/admin/data/cms.db` holds everything, uploaded files included. It's not in
+  git, so back it up if you keep edits there.
+- **Ids:** every row, uploaded files included, has a random GUID for its id, so screens have addresses
+  like `/products/062c4863-…`. An older database with numbered ids is converted the first time the admin
+  opens it.
+- **Screens:** site data, page data (the text on each page), products,
+  categories with their sub categories, and About pages.
+- **Rich text:** product sections and About content use TinyMCE, the editor Directus uses, with a
+  button to edit the HTML directly.
+- **Files:** images, material safety data sheets, other downloads, banners, tiles, site images and home
+  slides are uploaded on the same screens. A new upload replaces the old file.
+- **Importing:** `cms/` is only read, never changed.

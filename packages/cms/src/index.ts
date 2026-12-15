@@ -8,22 +8,24 @@
 //   packages/website/src/lib/cms/products-page.json   the Products page text
 //   packages/website/src/lib/cms/contact.json         the Contact page text
 //   packages/website/src/lib/cms/home.json            the home page text and slideshow
+//   packages/website/src/lib/cms/icons.json           the drawings of the icons those pages use
 //   packages/website/static/files/…                   every image and PDF those point to
 //   packages/website/static/sitemap.xml, robots.txt   every page, for search engines
 // Run with `pnpm cms` (or `pnpm dev`, which reruns it when cms/ changes). Stops with a list of
 // problems if the files disagree with each other, and writes nothing.
 import { marked } from 'marked';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import sharp from 'sharp';
 import { parse } from 'yaml';
 import {
-  ICONS,
   type About,
   type AboutPage,
   type Category,
   type Contact,
   type Home,
+  type IconDrawings,
   type Place,
   type Product,
   type ProductCard,
@@ -36,6 +38,19 @@ import {
 
 const root = path.resolve(import.meta.dirname, '../../..');
 const src = path.join(root, 'cms');
+// Every Lucide icon, by name: its file names in the lucide package are the names cms/ uses.
+const lucideIcons = path.join(path.dirname(createRequire(import.meta.url).resolve('lucide/package.json')), 'dist/esm/icons');
+const ICON_NAMES = new Set(
+  fs
+    .readdirSync(lucideIcons)
+    .filter((f) => f.endsWith('.mjs'))
+    .map((f) => f.slice(0, -4))
+);
+const usedIcons = new Set<string>();
+/** Checks an icon name and remembers it, so icons.json holds just the icons the pages use. */
+const checkIcon = (where: string, icon: string) =>
+  ICON_NAMES.has(icon) ? usedIcons.add(icon) : problems.push(`${where}: "${icon}" isn't a Lucide icon name (see lucide.dev/icons)`);
+
 const jsonOut = path.join(root, 'packages/website/src/lib/cms');
 const filesOut = path.join(root, 'packages/website/static/files');
 
@@ -238,7 +253,7 @@ const sitePaths = () => [
   ...subIds.flatMap((id) => [`/products/${id.split('/')[0]}`, `/products/${id}`]),
   ...products.flatMap((p) => p.listedUnder.map((id) => `/products/${id}/${p.card.slug}`)),
 ];
-for (const c of home?.why.cards ?? []) if (!ICONS.includes(c.icon)) problems.push(`${rel(homeDir)}: icon "${c.icon}" isn't one of ${ICONS.join(', ')}`);
+for (const c of home?.why.cards ?? []) checkIcon(rel(homeDir), c.icon);
 for (const page of home ? [...home.why.cards.map((c) => c.page), home.quote.page] : [])
   if (!sitePaths().includes(page)) problems.push(`${rel(homeDir)}: page "${page}" isn't a page on the site`);
 
@@ -247,8 +262,7 @@ const contact: (Omit<Contact, 'description'> & { description?: string }) | undef
 if (!contact) problems.push(`${rel(contactDir)}: no data.yaml`);
 const KINDS = ['phone', 'email', 'visit'];
 for (const t of contact?.tiles ?? []) if (!KINDS.includes(t.kind)) problems.push(`${rel(contactDir)}: tile kind "${t.kind}" isn't one of ${KINDS.join(', ')}`);
-for (const icon of contact ? [...contact.tiles.map((t) => t.icon), contact.tip.icon] : [])
-  if (!ICONS.includes(icon)) problems.push(`${rel(contactDir)}: icon "${icon}" isn't one of ${ICONS.join(', ')}`);
+for (const icon of contact ? [...contact.tiles.map((t) => t.icon), contact.tip.icon] : []) checkIcon(rel(contactDir), icon);
 
 // Products page.
 const productsPage: (Omit<ProductsPage, 'description'> & { description?: string }) | undefined = readYaml(folder(productsPageDir).get('data.yaml'));
@@ -257,7 +271,7 @@ if (!productsPage) problems.push(`${rel(productsPageDir)}: no data.yaml`);
 // Toll Blending page.
 const toll: (Omit<TollBlending, 'description'> & { description?: string }) | undefined = readYaml(folder(tollDir).get('data.yaml'));
 if (!toll) problems.push(`${rel(tollDir)}: no data.yaml`);
-for (const p of toll?.points ?? []) if (!ICONS.includes(p.icon)) problems.push(`${rel(tollDir)}: icon "${p.icon}" isn't one of ${ICONS.join(', ')}`);
+for (const p of toll?.points ?? []) checkIcon(rel(tollDir), p.icon);
 
 const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
 for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categories use the slug "${x}"`);
@@ -357,6 +371,10 @@ for (const n of slideFiles) {
   slides.push({ src, sizes: [...sizes, { src, width }], preview: `data:image/jpeg;base64,${preview.toString('base64')}` });
 }
 
+write(
+  'icons.json',
+  Object.fromEntries(await Promise.all([...usedIcons].sort().map(async (name) => [name, (await import(path.join(lucideIcons, `${name}.mjs`))).default]))) satisfies IconDrawings
+);
 write('home.json', {
   ...home!,
   description: home!.description ?? summary(home!.intro),

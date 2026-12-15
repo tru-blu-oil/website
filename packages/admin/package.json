@@ -1,0 +1,32 @@
+{
+  "name": "admin",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "dev": "vite dev --port 5174",
+    "import-cms": "node src/lib/server/import.ts",
+    "prepare": "svelte-kit sync || echo ''"
+  },
+  "dependencies": {
+    "lucide": "^1.91.0",
+    "marked": "^18.4.1",
+    "tinymce": "^8.4.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@sveltejs/kit": "^3.2.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "svelte": "^5.57.3",
+    "svelte-check": "^4.7.8",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.8"
+  }
+}

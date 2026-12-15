@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-navy: #262262;
+  --color-navy-deep: #1b1946;
+  --color-accent: #e51b43;
+  --color-sky: #c3cdff;
+}
+
+/* Tailwind 4 gives buttons the plain arrow; show the pointing hand like links do. */
+@layer base {
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .field {
+    @apply grid gap-1.5 text-sm;
+  }
+  .field > span {
+    @apply leading-5 font-semibold text-slate-700;
+  }
+  /* A smaller hint beside a label mustn't make the label line taller, or boxes side by side stop lining up. */
+  .field > span .hint {
+    @apply leading-none;
+  }
+  .input {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition;
+  }
+  .btn-primary {
+    @apply bg-navy text-white hover:bg-navy-deep;
+  }
+  .btn-quiet {
+    @apply bg-white text-slate-700 ring-1 ring-slate-300 hover:bg-slate-50;
+  }
+  .btn-danger {
+    @apply bg-white text-accent ring-1 ring-accent/40 hover:bg-accent/5;
+  }
+  .panel {
+    @apply rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200;
+  }
+  .hint {
+    @apply text-xs font-normal text-slate-500;
+  }
+}

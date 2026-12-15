@@ -45,7 +45,7 @@ from the footer.
   instead of an empty space.
 - **Product page:** two columns, with the image on the left and the details on the right. It has:
   - jump links to each section
-  - a "Safety data sheet" button and a call-to-order button
+  - a "Material safety data sheet" button and a call-to-order button
   - downloads shown as cards
   - "Also listed under" and "Related products"
 - **Toll Blending:** the three selling points as cards, a four-step "how it works", and a

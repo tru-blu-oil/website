@@ -21,7 +21,7 @@ why:
   label: Why Tru-Blu
   title: Australian made, independently blended
   cards:
-    - icon: flask
+    - icon: flask-conical
       title: Tru-Blu products
       text: Lubricant oils for automotive, marine, industrial, garden and agricultural use. We also distribute Therminol and Fyrquel products.
       link: Browse the range
@@ -31,7 +31,7 @@ why:
       text: Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.
       link: About toll blending
       page: /toll-blending
-    - icon: shield
+    - icon: shield-check
       title: Industry certified
       text: Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.
       showCertified: true

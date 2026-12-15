@@ -27,7 +27,7 @@ Preview: https://tru-blu-oil.github.io/website/
   order, and every product page has the same text, image and downloads.
 - Along the way I found problems on the old site that visitors were hitting:
   - **5 product tiles** led to "Page not found".
-  - **5 Safety Data Sheet links** were broken.
+  - **5 Material Safety Data Sheet links** were broken.
   - "Sales" and "Contact" were two menu items with nearly the same content.
 
 ---
@@ -118,7 +118,7 @@ cms/
 ```
 
 - **Product text is in Markdown:** `**bold**` and `- bullet points`, not HTML.
-- **Images and Safety Data Sheets are files in the product's folder:** to add one, drop it in.
+- **Images and Material Safety Data Sheets are files in the product's folder:** to add one, drop it in.
 - **Change the phone number once** and it updates the header, footer and every page.
 - **Mistakes are caught before they go live:** a misspelt category, a missing page, a duplicate
   product or a wrong icon stops the update with a message saying which file to fix.

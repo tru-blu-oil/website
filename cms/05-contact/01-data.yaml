@@ -13,7 +13,7 @@ tiles:
       orders: Orders
       sales: Sales and technical enquiries
   - kind: visit
-    icon: pin
+    icon: map-pin
     title: Visit us
     link: Open in Google Maps
 tip:

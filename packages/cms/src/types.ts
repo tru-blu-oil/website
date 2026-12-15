@@ -33,7 +33,7 @@ export type Product = ProductCard & {
   sections: { id: string; label: string; html: string }[];
   /** Untitled HTML shown after the sections. */
   more?: string;
-  /** The safety data sheet first, then any other PDFs. */
+  /** The material safety data sheet first, then any other PDFs. */
   documents: { label: string; url: string }[];
   /** Every place the product is listed, first one first. It has a page in each: /products/<category>/<sub-category>/<slug>. */
   places: Place[];
@@ -88,8 +88,10 @@ export type AboutPage = {
 };
 
 /** Icons a page can name in cms/ (all exist in the website's Icon component). */
-export const ICONS = ['flask', 'factory', 'shield', 'check', 'quote', 'phone', 'mail', 'pin'] as const;
-export type CmsIcon = (typeof ICONS)[number];
+/** A Lucide icon name, such as flask-conical (lucide.dev/icons). */
+export type CmsIcon = string;
+/** icons.json: the drawing of every icon the pages use, as Lucide gives it ([tag, attributes] pairs), by name. */
+export type IconDrawings = Record<string, [string, Record<string, string>][]>;
 
 /** toll-blending.json: the Toll Blending page text. */
 export type TollBlending = {

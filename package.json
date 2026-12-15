@@ -3,6 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "admin": "pnpm --filter admin dev",
+    "admin:import": "pnpm --filter admin run import-cms",
     "build": "pnpm cms && pnpm --filter website build",
     "check": "pnpm cms && pnpm -r check",
     "cms": "pnpm --filter cms build",

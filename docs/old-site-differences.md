@@ -24,7 +24,7 @@ products if they're still sold.
 
 ### Broken downloads on the old site
 
-These product pages link to Safety Data Sheets that return "Page not found" on the old site.
+These product pages link to Material Safety Data Sheets that return "Page not found" on the old site.
 Add it as `msds.pdf` in the product's folder, `cms/products/<slug>/`.
 
 | Product                           | Code              | Old file                               |
@@ -35,13 +35,13 @@ Add it as `msds.pdf` in the product's folder, `cms/products/<slug>/`.
 | Red Vacuum Pump Oil ISO 68        | `08-117`          | `08-117-Vacuum-Pump-Oil-V2.pdf`        |
 | TS40 FD Semi-Synthetic 2 Stroke   | `08-157`          | `08-157-TS40-FD-2-STROKE-OIL-1.pdf`    |
 
-Red Vacuum Pump Oil ISO 68 already has its newer (5 August 2022) Safety Data Sheet; only the older
+Red Vacuum Pump Oil ISO 68 already has its newer (5 August 2022) Material Safety Data Sheet; only the older
 V2 sheet is missing.
 
 ### Product codes to confirm
 
 `RX Gear Oil GL5 85W140` exists twice on the old site with different text. The Transport sector
-version is now its own product (code `08-075`, from its Safety Data Sheet). The Automotive version
+version is now its own product (code `08-075`, from its Material Safety Data Sheet). The Automotive version
 keeps the made-up code `RX-GEAR-OIL-GL5-85W140`; check whether these are really two products or one
 should be retired.
 
@@ -115,7 +115,7 @@ For reference, these were corrected to match the old site:
 - Every listing's order, including products mixed in among sub categories on category pages (see
   "Data model" in the README for how `sort_order` works).
 - The Transport sector's RX Gear Oil GL5 85W140 added as its own product with its text, image and
-  Safety Data Sheet.
+  Material Safety Data Sheet.
 - SX MAX SM/CF Series: Packaging split out of Specifications, stray "Downloads" text removed.
 - Marine's gear oils moved to a "Marine Gear Oil" sub category, as on the old site.
 - Therminol Range listed under Speciality.
