@@ -1,15 +1,15 @@
 // The JSON the website reads. File paths ("files/…") are in the website's static folder: pass them to asset().
 
 /** Enough of a product for a card or a search result. */
-/** Enough of a product for a card or a search result; category is the first industry it's listed in, whose page is its main address. */
-export type ProductCard = { name: string; slug: string; image?: string; category: string };
+/** Enough of a product for a card or a search result. */
+export type ProductCard = { name: string; slug: string; image?: string };
 
 /** description: for search engines (from data.yaml, or made from the name and products). */
 export type SubCategory = { name: string; slug: string; description: string; products: ProductCard[] };
 
 /** categories.json: every category in display order, with its sub categories and their products. */
 export type Category = {
-  /** The small line above the name on the industry's own page. */
+  /** The small line above the name on the category's own page. */
   label: string;
   name: string;
   slug: string;
@@ -35,7 +35,7 @@ export type Product = ProductCard & {
   more?: string;
   /** The safety data sheet first, then any other PDFs. */
   documents: { label: string; url: string }[];
-  /** Every place the product is listed, first one first. A product has a page in each industry it's listed in. */
+  /** Every place the product is listed, first one first (used for breadcrumbs). */
   places: Place[];
 };
 
@@ -103,7 +103,7 @@ export type TollBlending = {
   contact: { title: string; text: string };
 };
 
-/** products-page.json: the Products page text and the label on industry pages. */
+/** products-page.json: the Products page text and the label on category pages. */
 export type ProductsPage = {
   /** The label above the title, with {count} already replaced by the number of products. */
   label: string;

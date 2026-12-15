@@ -13,7 +13,7 @@ Preview: https://tru-blu-oil.github.io/website/
 - **Faster:** pages load in about a third of the time; product pages download a tenth of the data
   and the home page a quarter.
 - **Easier to find products:** fewer clicks, search on the home page, every product one click from
-  its industry.
+  its category.
 - **Easier to keep up to date:** all the content is in plain files, checked automatically before
   anything goes live.
 
@@ -21,7 +21,7 @@ Preview: https://tru-blu-oil.github.io/website/
 
 ## Same content, nothing lost
 
-- All **196 products**, **12 industries**, the About pages, Toll Blending and Contact were carried
+- All **196 products**, **12 categories**, the About pages, Toll Blending and Contact were carried
   across.
 - I compared the old and new sites page by page: every listing has the same products in the same
   order, and every product page has the same text, image and downloads.
@@ -51,7 +51,7 @@ Every update is checked and published automatically within a few minutes.
   navy.
 - Same fonts (Montserrat and Open Sans) and the same photos, now cropped and sized consistently.
 - A full-width photo slideshow on the home page with the search box, key facts (since 1979,
-  28 blenders, 230,000+ L capacity, 196+ products) and industry tiles.
+  28 blenders, 230,000+ L capacity, 196+ products) and category tiles.
 - Every page opens with a banner photo, breadcrumbs and a clear title.
 - Colour contrast meets accessibility guidelines, e.g. white text on red buttons.
 
@@ -85,13 +85,13 @@ Measured in a desktop browser on the live sites (one visit each, so treat as ind
 
 ## Finding products is easier
 
-| Old site                                                                    | New site                                                                                   |
-| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| An industry page showed grey buttons for its sub categories, then products. | An industry page shows every sub category with its products: one click to any product.     |
-| No way to move to a sibling sub category or industry without going back.    | A side menu lists the other sub categories and industries.                                 |
-| Search only on the Products page; results shown as buttons.                 | Search on the home page and Products page, from the header icon, with results as you type. |
-| A product page didn't show where else the product is used.                  | Each product lists every industry it's used in, plus related products.                     |
-| The phone number was only on the Contact and Sales pages.                   | A "(03) 9720 4400" call button is on every page, and on phones it dials straight away.     |
+| Old site                                                                   | New site                                                                                   |
+| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| A category page showed grey buttons for its sub categories, then products. | A category page shows every sub category with its products: one click to any product.      |
+| No way to move to a sibling sub category or category without going back.   | A side menu lists the other sub categories and categories.                                 |
+| Search only on the Products page; results shown as buttons.                | Search on the home page and Products page, from the header icon, with results as you type. |
+| A product page didn't show where else the product is used.                 | Each product lists every category it's used in, plus related products.                     |
+| The phone number was only on the Contact and Sales pages.                  | A "(03) 9720 4400" call button is on every page, and on phones it dials straight away.     |
 
 ---
 
@@ -111,7 +111,7 @@ All content lives in one `cms/` folder, laid out the way the site is:
 cms/
   00-site/          phone, email, address, logo
   01-home/          home page text and slideshow
-  02-products/      industries, and one folder per product
+  02-products/      categories, and one folder per product
   03-toll-blending/
   04-about/
   05-contact/
@@ -120,5 +120,5 @@ cms/
 - **Product text is in Markdown:** `**bold**` and `- bullet points`, not HTML.
 - **Images and Safety Data Sheets are files in the product's folder:** to add one, drop it in.
 - **Change the phone number once** and it updates the header, footer and every page.
-- **Mistakes are caught before they go live:** a misspelt industry, a missing page, a duplicate
+- **Mistakes are caught before they go live:** a misspelt category, a missing page, a duplicate
   product or a wrong icon stops the update with a message saying which file to fix.

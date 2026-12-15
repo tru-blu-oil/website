@@ -151,14 +151,7 @@ const products = subfolders(path.join(productsDir)).flatMap((dir) => {
   };
   const image = findImage(files, 'image');
   const pdfs = [...files.keys()].filter((n) => n.endsWith('.pdf')).sort((a, b) => Number(b === 'msds.pdf') - Number(a === 'msds.pdf') || a.localeCompare(b));
-  if (!listedUnder.length) problems.push(`${rel(productsDir)}/${dir}: isn't listed under any sub category, so it has no page`);
-  const first = [...listedUnder].sort((a, b) => subIds.indexOf(a) - subIds.indexOf(b))[0];
-  const card: ProductCard = {
-    name: data.name,
-    slug: data.slug,
-    category: first?.split('/')[0] ?? '',
-    image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`),
-  };
+  const card: ProductCard = { name: data.name, slug: data.slug, image: publish(image, `products/${data.slug}${image ? path.extname(image).toLowerCase() : ''}`) };
   const sections = SECTIONS.flatMap(([id, label]) => {
     const html = markdown(id);
     return html ? [{ id, label, html }] : [];
@@ -229,8 +222,6 @@ const about = subfolders(path.join(aboutDir)).flatMap((dir): AboutPage[] => {
 type HomeFile = Omit<Home, 'slides' | 'facts' | 'description'> & { description?: string; facts: { value: string | number; label: string }[] };
 const home: HomeFile | undefined = readYaml(folder(homeDir).get('data.yaml'));
 if (!home) problems.push(`${rel(homeDir)}: no data.yaml`);
-/** The industries a product is listed in, first one (its main address) first. */
-const productCategories = (p: (typeof products)[number]) => [...new Set([...p.listedUnder].sort((a, b) => subIds.indexOf(a) - subIds.indexOf(b)).map((x) => x.split('/')[0]))];
 const sitePaths = () => [
   '/',
   '/products',
@@ -238,8 +229,8 @@ const sitePaths = () => [
   '/about',
   '/contact',
   ...about.map((p) => `/about/${p.slug}`),
-  ...subIds.flatMap((id) => [`/products/${id.split('/')[0]}`, `/products/${id}`]),
-  ...products.flatMap((p) => productCategories(p).map((c) => `/products/${c}/${p.card.slug}`)),
+  ...subIds.flatMap((id) => [`/categories/${id.split('/')[0]}`, `/categories/${id}`]),
+  ...products.map((p) => `/products/${p.card.slug}`),
 ];
 for (const c of home?.why.cards ?? []) if (!ICONS.includes(c.icon)) problems.push(`${rel(homeDir)}: icon "${c.icon}" isn't one of ${ICONS.join(', ')}`);
 for (const page of home ? [...home.why.cards.map((c) => c.page), home.quote.page] : [])
@@ -266,11 +257,6 @@ const dupes = (xs: string[]) => xs.filter((x, i) => xs.indexOf(x) !== i);
 for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categories use the slug "${x}"`);
 for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
 for (const x of dupes(products.map((p) => p.card.slug))) problems.push(`two products use the slug "${x}"`);
-// A product's page is /products/<industry>/<product>, so it can't share a slug with a sub category in that industry.
-for (const p of products)
-  for (const c of productCategories(p))
-    if (categories.find((x) => x.slug === c)?.subCategories.some((s) => s.slug === p.card.slug))
-      problems.push(`${c}: the product "${p.card.slug}" and a sub category have the same slug, so they'd have the same address`);
 for (const x of dupes(about.map((p) => p.slug))) problems.push(`two About pages use the slug "${x}"`);
 const aboutPage: (Omit<About, 'pages' | 'description'> & { description?: string }) | undefined = readYaml(folder(aboutDir).get('data.yaml'));
 if (!aboutPage) problems.push(`${rel(aboutDir)}: no data.yaml`);
@@ -374,7 +360,7 @@ write('home.json', {
 write('products-page.json', {
   ...productsPage!,
   label: productsPage!.label.replaceAll('{count}', String(products.length)),
-  description: productsPage!.description ?? `Browse Tru-Blu Oil's ${products.length} lubricants by industry, or search by product name.`,
+  description: productsPage!.description ?? `Browse Tru-Blu Oil's ${products.length} lubricants by category, or search by product name.`,
 } satisfies ProductsPage);
 for (const [from, to] of copies) {
   fs.mkdirSync(path.dirname(path.join(filesOut, to)), { recursive: true });
@@ -382,15 +368,7 @@ for (const [from, to] of copies) {
 }
 // Sitemap and robots.txt, for search engines.
 const staticOut = path.dirname(filesOut);
-// Products listed in several industries have a page in each; only the first (their main address) goes in the sitemap.
-const otherCopies = new Set(
-  products.flatMap((p) =>
-    productCategories(p)
-      .slice(1)
-      .map((c) => `/products/${c}/${p.card.slug}`)
-  )
-);
-const pageUrls = [...new Set(sitePaths())].filter((p) => !otherCopies.has(p)).map((p) => siteData!.url + (p === '/' ? '/' : p));
+const pageUrls = [...new Set(sitePaths())].map((p) => siteData!.url + (p === '/' ? '/' : p));
 fs.writeFileSync(
   path.join(staticOut, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pageUrls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`

@@ -46,7 +46,7 @@ cms/
   01-home/                the home page text and slideshow (see below)
   02-products/
     01-data.yaml          the Products page text
-    categories/           the industries and their sub categories
+    categories/           the categories and their sub categories
     skus/                 one folder per product
   03-toll-blending/       the Toll Blending page text (see below)
   04-about/
@@ -105,12 +105,11 @@ listedUnder:
   reading a file (`04-benefits.md` and `benefits.md` mean the same, and `data.yml` works as well
   as `data.yaml`). The build stops if two files in a folder end up with the same name.
 - **Slugs** are the web address. A product's folder name must match its `slug`. Category and
-  product slugs must be unique; a sub category slug only needs to be unique within its category,
-  and can't be the same as the slug of a product listed in that category (they'd share an address).
-- **listedUnder** puts the product on `category/sub-category` pages. A product has a page in each
-  industry it's listed in, at `/products/<industry>/<slug>`. Search, and anywhere outside an
-  industry, links to the page in its first industry (by category order), which search engines are
-  told is the main one; only that one is in the sitemap.
+  product slugs must be unique; a sub category slug only needs to be unique within its category.
+  Category pages are at `/categories/<category>` and `/categories/<category>/<sub-category>`.
+- **listedUnder** puts the product on `category/sub-category` pages. Each product has one page, at
+  `/products/<slug>`; its breadcrumbs show the first place it's listed (in menu order), and "Also
+  listed under" shows the rest.
 - **Text sections** are the Markdown files `02-description.md` to `07-more.md`. Leave a file
   empty for a section the product doesn't have. Use
   `**bold**`, `_italic_`, `- ` for bullet points, `## ` for a heading and `| a | b |` rows for
@@ -151,7 +150,7 @@ search engines; the home page also describes the business (from `cms/00-site/01-
 `pnpm cms` writes `sitemap.xml` and `robots.txt`, listing every page.
 
 - **Descriptions** (the text under a page's link in Google) are made automatically: products from the
-  start of their description, industries and sub categories from their names and products, other
+  start of their description, categories and sub categories from their names and products, other
   pages from their intro. To write one yourself, add `description:` to the page's `data.yaml` (or to
   a sub category's entry in its category's `data.yaml`). Keep it under about 160 characters.
 - **The site's address:** canonical links, the sitemap and link previews start with `url` in

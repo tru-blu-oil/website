@@ -20,7 +20,11 @@
   let open = $state(false);
   let scrollY = $state(0);
   const solid = $derived(!overlay || scrollY > 40 || open);
-  const active = (href: string) => page.url.pathname === href || page.url.pathname.startsWith(href + '/');
+  const active = (href: string) =>
+    page.url.pathname === href ||
+    page.url.pathname.startsWith(href + '/') ||
+    // Category pages belong to Products.
+    (href === resolve('/products') && !!page.route.id?.startsWith('/categories'));
 
   afterNavigate(() => (open = false));
 </script>

@@ -12,18 +12,18 @@ The old site's navigation had several odd paths. This is what changed:
 | Old                                                                                   | New                                                                                                                                          |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | Category pages showed grey buttons for each sub category, and only then the products. | A category page shows every sub category as a section with its products, so products are one click from the category.                        |
-| No way to move between sibling sub categories or industries without going back.       | Category and sub category pages have a side menu of the sub categories and the other industries. About pages have a side menu of each other. |
-| Product pages had a breadcrumb but no way to see other places the product is listed.  | Product pages list every industry and sub category the product appears in, and show related products.                                        |
+| No way to move between sibling sub categories or categories without going back.       | Category and sub category pages have a side menu of the sub categories and the other categories. About pages have a side menu of each other. |
+| Product pages had a breadcrumb but no way to see other places the product is listed.  | Product pages list every category and sub category the product appears in, and show related products.                                        |
 | The keyword search box was only on the Products page and showed results as buttons.   | Search is in the hero on the home page and Products page, and the header search icon jumps to it. Results appear as you type, with images.   |
 | **Sales** and **Contact** were two menu items with nearly the same content.           | They're merged into **Contact**. `/sales` redirects there, so old links still work.                                                          |
 | The About page was a bare list of six links.                                          | About is an overview with key facts and a card for each sub-page.                                                                            |
-| The footer repeated the five menu links.                                              | The footer lists every industry and company page, with phone, email and address.                                                             |
+| The footer repeated the five menu links.                                              | The footer lists every category and company page, with phone, email and address.                                                             |
 | The phone number was only on the Contact and Sales pages.                             | A "(03) 9720 4400" call button is in the header on every page, and in the mobile menu.                                                       |
 
 Page addresses are unchanged, apart from `/sales` now redirecting to `/contact`.
 
 The main menu is four plain links (Products, Toll Blending, About, Contact), each going straight
-to its page, with no drop-downs. The industries and About pages are reached from those pages and
+to its page, with no drop-downs. The categories and About pages are reached from those pages and
 from the footer.
 
 ## Look and feel
@@ -34,7 +34,7 @@ from the footer.
   - **Hero:** a large hero over the old slider photos, with a short pitch, the search box and two
     buttons.
   - **Key facts:** a strip with 1979, 28 blenders, 230,000 L capacity and the product count.
-  - **Industries:** cards with the industry's photo and product count.
+  - **Categories:** cards with the category's photo and product count.
   - **"Why Tru-Blu":** three cards for products, certification and toll blending.
   - **Testimonial:** a short excerpt in the customer's own words.
   - **Call to action:** a closing call-to-action panel.
@@ -72,7 +72,7 @@ white are navy.
 ## Mobile and accessibility
 
 - On phones the menu becomes a full-width panel listing the same four pages and a call button.
-  Industry and product cards show two per row.
+  Category and product cards show two per row.
 - There's a "Skip to content" link, visible keyboard focus outlines, `aria-current` on the
   current page, and labelled icon buttons.
 - The hero slideshow doesn't change pictures for visitors who've asked their device to reduce
