@@ -41,6 +41,13 @@
   .btn-danger {
     @apply bg-white text-accent ring-1 ring-accent/40 hover:bg-accent/5;
   }
+  /* Every screen's heading row: the same height (a filter box's) whether or not it has anything beside the title. */
+  .page-head {
+    @apply flex h-10 items-center justify-between gap-4;
+  }
+  .page-head h1 {
+    @apply truncate text-2xl font-bold;
+  }
   .panel {
     @apply rounded-xl bg-white p-6 shadow-sm ring-1 ring-slate-200;
   }

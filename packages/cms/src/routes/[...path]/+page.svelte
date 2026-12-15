@@ -47,7 +47,7 @@
 
 <svelte:head><title>{data.title} – Tru-Blu Oil admin</title></svelte:head>
 
-<h1 class="text-2xl font-bold">{data.title}</h1>
+<div class="page-head"><h1>{data.title}</h1></div>
 <Notice error={form?.error} />
 
 {#snippet images()}

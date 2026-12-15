@@ -48,7 +48,9 @@
           type="button"
           role="tab"
           aria-selected={tab === i}
-          class="-mb-px rounded-t-lg border-b-2 px-4 py-2 text-sm font-semibold {tab === i ? 'border-navy text-navy' : 'border-transparent text-slate-500 hover:text-navy'}"
+          class="-mb-px rounded-t-lg border-b-2 px-4 py-2 text-sm font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy/40 {tab === i
+            ? 'border-navy text-navy'
+            : 'border-transparent text-slate-500 hover:text-navy'}"
           onclick={() => open(i)}
         >
           {t.label}

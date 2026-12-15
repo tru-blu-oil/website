@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { FlaskConical } from 'lucide';
   import type { Snapshot } from './$types';
   import { goto } from '$app/navigation';
   import ConfirmDelete from '#lib/components/ConfirmDelete.svelte';
@@ -40,8 +41,8 @@
   {/if}
 {/snippet}
 
-<div class="flex flex-wrap items-center justify-between gap-4">
-  <h1 class="text-2xl font-bold">SKUs <span class="text-base font-normal text-slate-500">{shown.length} of {data.products.length}</span></h1>
+<div class="page-head">
+  <h1>SKUs <span class="text-base font-normal text-slate-500">{shown.length} of {data.products.length}</span></h1>
   <input type="search" bind:value={filter} oninput={() => (page = 1)} placeholder="Filter by name or category" class="input w-72" />
 </div>
 
@@ -66,7 +67,14 @@
                 >
                   <span aria-hidden="true">✓</span><span class="sr-only">Has an MSDS</span>
                 </span>{/if}
-              {#if p.image}<img src="/files/{p.image}" alt="" loading="lazy" class="size-10 rounded object-contain" />{:else}<div class="size-10 rounded bg-slate-100"></div>{/if}
+              {#if p.image}<img src="/files/{p.image}" alt="" loading="lazy" class="size-10 rounded object-contain" />{:else}<div
+                  class="grid size-10 place-items-center rounded bg-slate-100 text-slate-400"
+                  title="No image yet"
+                >
+                  <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    {#each FlaskConical as [tag, attrs], i (i)}<svelte:element this={tag} {...attrs} />{/each}
+                  </svg>
+                </div>{/if}
             </div>
           </td>
           <td>

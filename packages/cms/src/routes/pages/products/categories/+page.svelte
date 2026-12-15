@@ -11,7 +11,7 @@
   };
 </script>
 
-<h1 class="text-2xl font-bold">Categories <span class="text-base font-normal text-slate-500">{data.categories.length}</span></h1>
+<div class="page-head"><h1>Categories <span class="text-base font-normal text-slate-500">{data.categories.length}</span></h1></div>
 
 <div class="table-card mt-6">
   <table class="table">

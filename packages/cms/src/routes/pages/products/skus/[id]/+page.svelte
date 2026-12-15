@@ -20,7 +20,7 @@
 
 <!-- A fresh form for each item: going from one to another in the menu must not keep the last one's editors or files. -->
 {#key p?.id}
-  <h1 class="text-2xl font-bold">{p?.name ?? 'New product'}</h1>
+  <div class="page-head"><h1>{p?.name ?? 'New product'}</h1></div>
 
   <Notice error={form?.error} />
 

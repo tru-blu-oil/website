@@ -30,7 +30,7 @@
 
 <!-- A fresh form for each item: going from one to another in the menu must not keep the last one's editors or files. -->
 {#key c?.id}
-  <h1 class="text-2xl font-bold">{c?.name ?? 'New category'}</h1>
+  <div class="page-head"><h1>{c?.name ?? 'New category'}</h1></div>
   <Notice error={form?.error} />
 
   <form method="POST" action="?/save" enctype="multipart/form-data" class="mt-6 grid gap-6">
