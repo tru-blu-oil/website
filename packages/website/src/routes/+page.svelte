@@ -15,9 +15,8 @@
     srcset: s.sizes.map((z) => `${fileUrl(z.src)} ${z.width}w`).join(', '),
     preview: s.preview,
   }));
-  // The converter checks every page in cms/01-home is a real page on the site.
+  // Sync checks every page the home page links to is a real page on the site.
   const link = (page: string) => resolve(page as Path);
-  const certified = fileUrl(site.certified);
 
   // Starts on a random picture once the page is running in the browser (the prerendered page can't
   // pick one, so the hero fades in from navy), then a new picture every 7 seconds unless reduced motion is on.
@@ -136,7 +135,7 @@
           <span class="grid size-12 place-items-center rounded-xl bg-navy text-sky"><CmsIcon name={f.icon} class="size-6" /></span>
           <h3 class="mt-6 font-display text-xl font-bold">{f.title}</h3>
           <p class="mt-3 flex-1 leading-7 text-slate-600">{f.text}</p>
-          {#if f.showCertified && certified}<img src={certified} alt="ISO 9001, 14001 and 45001 certification marks" class="mt-6 h-14 w-auto self-start" />{/if}
+          {#if f.image}<img src={fileUrl(f.image)} alt="" class="mt-6 h-14 w-auto self-start" />{/if}
           <span class="mt-6 flex items-center gap-2 font-display text-sm font-semibold text-navy group-hover:gap-3">{f.link} <Icon name="arrowRight" class="size-4" /></span>
         </a>
       {/each}

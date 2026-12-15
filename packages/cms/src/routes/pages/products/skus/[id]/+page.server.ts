@@ -1,6 +1,7 @@
 import { SECTIONS as SECTION_LIST, type SectionId } from '#lib/sections.ts';
 import { all, get, insert, run, transaction } from '#lib/server/db.ts';
 import { fileField, html, readDocuments, saveDocuments, SLUG, text } from '#lib/server/form.ts';
+import { tabParam } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -50,12 +51,12 @@ export const actions: Actions = {
         : insert(`INSERT INTO products (name, slug, is_flagship, seo_description, image, msds, ${SECTIONS.join(', ')}) VALUES (${values.map(() => '?').join(', ')})`, ...values);
 
       run('DELETE FROM product_places WHERE product_id = ?', id);
-      for (const sub of form.getAll('places')) run('INSERT INTO product_places VALUES (?, ?)', id, String(sub));
+      for (const sub of new Set(form.getAll('places').map(String).filter(Boolean))) run('INSERT INTO product_places VALUES (?, ?)', id, sub);
 
       saveDocuments(form, 'product_documents', 'product_id', id, docs);
       return id;
     });
-    redirect(303, `/products/${id}?saved`);
+    redirect(303, `/pages/products/skus/${id}?saved${tabParam(form)}`);
   },
   delete: ({ params }) => {
     const p = get<Product>('SELECT * FROM products WHERE id = ?', params.id);
@@ -65,6 +66,6 @@ export const actions: Actions = {
         run('DELETE FROM products WHERE id = ?', p.id);
         for (const f of [p.image, p.msds]) if (f) run('DELETE FROM files WHERE id = ?', f);
       });
-    redirect(303, '/products');
+    redirect(303, '/pages/products/skus');
   },
 };

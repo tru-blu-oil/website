@@ -1,9 +1,8 @@
 import { all, run, transaction } from '#lib/server/db.ts';
 
 export const load = () => ({
-  categories: all<{ id: string; name: string; slug: string; tile: string | null; banner: string | null; subs: number; products: number; sub_names: string | null }>(`
+  categories: all<{ id: string; name: string; slug: string; tile: string | null; banner: string | null; subs: number; products: number }>(`
     SELECT c.id, c.name, c.slug, c.tile, c.banner,
-      (SELECT group_concat(s.name, '; ') FROM (SELECT name FROM sub_categories WHERE category_id = c.id ORDER BY sort, id) s) AS sub_names,
       (SELECT count(*) FROM sub_categories s WHERE s.category_id = c.id) AS subs,
       (SELECT count(DISTINCT pp.product_id) FROM product_places pp JOIN sub_categories s ON s.id = pp.sub_category_id WHERE s.category_id = c.id) AS products
     FROM categories c ORDER BY c.sort, c.id`),

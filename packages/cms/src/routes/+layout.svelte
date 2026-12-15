@@ -5,15 +5,15 @@
   let { children, data } = $props();
   type Item = { href: string; label: string; sub?: boolean; gap?: boolean };
   const nav: Item[] = $derived([
-    { href: '/settings/site', label: 'Site' },
-    { href: '/settings/home', label: 'Home', gap: true },
-    { href: '/settings/products-page', label: 'Products' },
-    { href: '/categories', label: 'Categories', sub: true },
-    { href: '/products', label: 'SKUs', sub: true },
-    { href: '/settings/toll-blending', label: 'Toll Blending' },
-    { href: '/settings/about-page', label: 'About' },
-    ...data.aboutPages.map((a) => ({ href: `/about/${a.id}`, label: a.title, sub: true })),
-    { href: '/settings/contact', label: 'Contact' },
+    { href: '/site', label: 'Site' },
+    { href: '/pages/home', label: 'Home', gap: true },
+    { href: '/pages/products', label: 'Products' },
+    { href: '/pages/products/categories', label: 'Categories', sub: true },
+    { href: '/pages/products/skus', label: 'SKUs', sub: true },
+    { href: '/pages/toll-blending', label: 'Toll Blending' },
+    { href: '/pages/about', label: 'About' },
+    ...data.aboutPages.map((a) => ({ href: `/pages/about/pages/${a.id}`, label: a.title, sub: true })),
+    { href: '/pages/contact', label: 'Contact' },
   ]);
   // The most specific menu item that matches the address.
   const current = $derived(nav.filter((n) => page.url.pathname === n.href || page.url.pathname.startsWith(n.href + '/')).sort((a, b) => b.href.length - a.href.length)[0]?.href);
@@ -23,7 +23,7 @@
 
 <div class="flex min-h-screen bg-slate-50 text-slate-900">
   <aside class="sticky top-0 flex h-screen w-56 shrink-0 flex-col bg-navy-deep text-white">
-    <a href="/settings/site" class="px-5 py-6 text-lg font-bold tracking-tight">Tru-Blu <span class="text-sky">admin</span></a>
+    <a href="/site" class="px-5 py-6 text-lg font-bold tracking-tight">Tru-Blu <span class="text-sky">admin</span></a>
     <nav class="grid gap-0.5 overflow-y-auto px-3 pb-4">
       {#each nav as n (n.href)}
         {#if n.gap}<hr class="my-2 border-white/15" />{/if}
@@ -38,7 +38,8 @@
         </a>
       {/each}
     </nav>
-    <p class="mt-auto px-5 py-5 text-xs text-white/40">Saved in packages/admin/data/cms.db</p>
+    <p class="mt-auto px-5 py-5 text-xs text-white/40">Saved in packages/cms/data/cms.db</p>
   </aside>
-  <main class="min-w-0 flex-1 px-8 py-8">{@render children()}</main>
+  <!-- Every screen is one page-width column, centred. -->
+  <main class="min-w-0 flex-1 px-8 py-8"><div class="mx-auto max-w-5xl">{@render children()}</div></main>
 </div>

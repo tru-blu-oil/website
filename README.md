@@ -6,9 +6,10 @@ A pnpm workspace: run everything from the repo root.
 ```bash
 pnpm install
 pnpm cms:restore # once, on a fresh clone: makes the CMS database from content/
-pnpm cms         # the CMS, at http://localhost:5174
-pnpm dev         # the website
+pnpm dev         # everything: the website at http://localhost:3000, the CMS at http://localhost:3001, and sync
 ```
+
+`pnpm cms` runs just the CMS, on the same port, so don't run it alongside `pnpm dev`.
 
 | Folder              | What                                                              |
 | ------------------- | ----------------------------------------------------------------- |
@@ -44,7 +45,7 @@ CMS ──saves──▶ packages/cms/data/cms.db ──every save──▶ cont
   `content/` to publish**: GitHub remakes the database from it and builds the site.
 - **Pulling someone else's edits:** `pnpm cms:restore --force` replaces your database with `content/`.
 - **Ids:** every row, uploaded files included, has a random GUID, so screens have addresses like
-  `/products/062c4863-…`.
+  `/pages/products/skus/062c4863-…`.
 
 `pnpm sync` writes:
 
@@ -67,10 +68,13 @@ doesn't have, or an icon name isn't a Lucide icon.
 - **Screens:** Site (business details and images), each page's text (Home, Products, Toll Blending,
   About, Contact), categories with their sub categories, products (SKUs), and About pages.
 - **Rich text:** product sections and About content use TinyMCE, with a button to edit the HTML.
-- **Files:** images, material safety data sheets, other downloads, banners, tiles, site images and home
-  slides are uploaded on the same screens. A new upload replaces the old file.
+- **Files:** images, material safety data sheets, other downloads, banners, tiles, site images, home
+  slides and the home cards' optional images are uploaded on the same screens. A new upload replaces the old file.
 - **Fixed lists:** the home facts and cards, Toll Blending points and steps, Contact tiles and About
-  links can be edited and reordered but not added to or deleted.
+  facts can be edited and reordered but not added to or deleted.
+- **About pages:** the About screen's Pages tab adds, reorders and deletes them. That order is used for the
+  website's About menu, the footer and the About page's cards; each page has its own card title and
+  text. A new page's slug (its web address) follows its title until you edit it, as for products.
 - **Products:** listed under one or more sub categories; each place gets its own page at
   `/products/<category>/<sub-category>/<product>`, the first being its main one. In a sub category,
   flagship products come first, then by name.

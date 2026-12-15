@@ -32,39 +32,7 @@
       "links": {
         "label": "More about us",
         "title": "Policies, certification and customers",
-        "button": "Read more",
-        "items": [
-          {
-            "page": "company-profile",
-            "title": "Company Profile",
-            "text": "A family-owned Australian blender since 1979, with the largest independent blending capacity in the country."
-          },
-          {
-            "page": "quality-policy-certification",
-            "title": "Quality Policy & Certification",
-            "text": "Our commitment to getting it right first time, certified to ISO 9001."
-          },
-          {
-            "page": "ohs-policy",
-            "title": "OHS Policy & Certification",
-            "text": "How we keep our people, contractors and visitors safe, certified to ISO 45001."
-          },
-          {
-            "page": "environmental-policy-certification",
-            "title": "Environmental Policy & Certification",
-            "text": "Reducing our environmental impact, certified to ISO 14001."
-          },
-          {
-            "page": "testimonials",
-            "title": "Testimonials",
-            "text": "What customers say about Tru-Blu Fuel Saver, Oil Stabiliser and UHT Grease."
-          },
-          {
-            "page": "goods-return-policy",
-            "title": "Goods Return Policy",
-            "text": "How to return goods, and when credits and restocking fees apply."
-          }
-        ]
+        "button": "Read more"
       }
     }
   },
@@ -146,22 +114,24 @@
             "title": "Tru-Blu products",
             "text": "Lubricant oils for automotive, marine, industrial, garden and agricultural use. We also distribute Therminol and Fyrquel products.",
             "link": "Browse the range",
-            "page": "/products"
+            "page": "/products",
+            "image": ""
           },
           {
             "icon": "factory",
             "title": "Toll blending",
             "text": "Extend your product range with confidence, backed by our industry experience, quality assurance and private label packaging.",
             "link": "About toll blending",
-            "page": "/toll-blending"
+            "page": "/toll-blending",
+            "image": ""
           },
           {
             "icon": "shield-check",
             "title": "Industry certified",
             "text": "Our products meet and often exceed SAE, API, ACEA and ISO guidelines. We are certified to ISO 9001, ISO 45001 and ISO 14001.",
-            "showCertified": true,
             "link": "Our certifications",
-            "page": "/about/quality-policy-certification"
+            "page": "/about/quality-policy-certification",
+            "image": "3514d5f2-d9b4-4ef1-8c47-4c703add42bc"
           }
         ]
       },

@@ -4,6 +4,8 @@
   import FileField from '#lib/components/FileField.svelte';
   import Notice from '#lib/components/Notice.svelte';
   import SaveBar from '#lib/components/SaveBar.svelte';
+  import { PAGE_PATHS } from '#lib/settings.ts';
+  import { goto } from '$app/navigation';
 
   let { data, form } = $props();
   // The slides in their new order (saved ones by id, new ones as files), and those to delete, until Save.
@@ -29,6 +31,13 @@
     e.preventDefault();
     over = false;
     add(e.dataTransfer?.files ?? []);
+  };
+  // About pages in their new order, and those to delete; both apply on Save and start again on reload, like sub categories.
+  let pageOrder = $derived(data.aboutList);
+  let pageDeleting = $derived(data.aboutList ? ([] as string[]) : []);
+  const movePage = (i: number, by: number) => (pageOrder = pageOrder.map((p, n) => (n === i ? pageOrder[i + by] : n === i + by ? pageOrder[i] : p)));
+  const openRow = (e: MouseEvent, href: string) => {
+    if (!(e.target as Element).closest('a, button, input, form, dialog')) goto(href);
   };
   const remove = (s: Slide) => {
     if (s.file) return (order = order.filter((x) => x !== s));
@@ -92,13 +101,62 @@
   </div>
 {/snippet}
 
+{#snippet aboutPages()}
+  <div>
+    <div class="table-card">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Title</th><th>Card title</th><th class="w-px"><span class="sr-only">Order and delete</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          {#each pageOrder as p, i (p.id)}
+            {@const gone = pageDeleting.includes(p.id)}
+            <tr class="cursor-pointer hover:bg-slate-50 {gone ? 'opacity-50' : ''}" onclick={(e) => openRow(e, `/pages/about/pages/${p.id}`)}>
+              <td>
+                <input type="hidden" name="page_order" value={p.id} />
+                {#if gone}<input type="hidden" name="page_delete" value={p.id} />{/if}
+                <a href="/pages/about/pages/{p.id}" class="font-semibold text-navy hover:underline {gone ? 'line-through' : ''}">{p.title}</a>
+                <div class="text-xs text-slate-400">{p.slug}</div>
+              </td>
+              <td class="text-xs text-slate-600">{p.card_title || p.title}</td>
+              <td>
+                <div class="flex items-center justify-end gap-1">
+                  <MoveButtons first={i === 0} last={i === pageOrder.length - 1} label={p.title} onmove={(by) => movePage(i, by)} />
+                  <button
+                    type="button"
+                    class="btn-sm btn min-w-16 {gone ? 'btn-quiet' : 'btn-delete'}"
+                    aria-label={gone ? `Undo delete ${p.title}` : `Delete ${p.title}`}
+                    onclick={() => (pageDeleting = gone ? pageDeleting.filter((x) => x !== p.id) : [...pageDeleting, p.id])}
+                  >
+                    {gone ? 'Undo' : 'Delete'}
+                  </button>
+                </div>
+              </td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    </div>
+    <div class="table-foot">
+      <p class="hint">Order and deletions apply when you press Save. This order is used for the website's About menu, the footer and the cards on the About page.</p>
+      <a href="/pages/about/pages/new" class="btn-sm btn shrink-0 btn-primary">Add page</a>
+    </div>
+  </div>
+{/snippet}
+
 {#key data.key}
   <form method="POST" enctype="multipart/form-data" class="mt-6 grid gap-6">
     <DataForm
       initial={data.data}
       page={data.key}
-      extras={[...(data.images.length ? [{ label: 'Images', content: images }] : []), ...(data.key === 'home' ? [{ label: 'Slides', content: slideList }] : [])]}
+      extras={[
+        ...(data.images.length ? [{ label: 'Images', content: images }] : []),
+        ...(data.key === 'home' ? [{ label: 'Slides', content: slideList }] : []),
+        ...(data.key === 'about-page' ? [{ label: 'Pages', content: aboutPages }] : []),
+      ]}
     />
-    <SaveBar back="/settings/{data.key}" />
+    <SaveBar back={PAGE_PATHS[data.key]} />
   </form>
 {/key}

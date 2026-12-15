@@ -1,8 +1,10 @@
 <script lang="ts">
   // One field of a page's data, shaped by its value: text, number, checkbox, a group of fields, or a list.
   // Lists can be added to, reordered and trimmed; a new item has the same fields as the others, empty.
-  import { CHOICES, COUNT_FIELDS, FIXED_LISTS, HINTS, labelFor, WIDE_LISTS } from '#lib/settings.ts';
+  import { page as app } from '$app/state';
+  import { ABOUT_PAGE_FIELDS, SITE_PAGE_FIELDS, CHOICES, COUNT_FIELDS, FIXED_LISTS, HINTS, labelFor, WIDE_LISTS } from '#lib/settings.ts';
   import DataField from './DataField.svelte';
+  import FileField from './FileField.svelte';
   import IconSelect from './IconSelect.svelte';
   import LinesField from './LinesField.svelte';
   import MoveButtons from './MoveButtons.svelte';
@@ -17,13 +19,24 @@
   const SIDE_BY_SIDE = ['icon', 'title'];
   const fixed = $derived(!!FIXED_LISTS[page]?.includes(path));
   const wide = $derived(!!WIDE_LISTS[page]?.includes(path));
-  const hint = $derived(COUNT_FIELDS[page]?.includes(path) ? '{count} is replaced with the number of products' : HINTS[name]);
+  const aboutPage = $derived(!!ABOUT_PAGE_FIELDS[page]?.includes(path));
+  const sitePage = $derived(!!SITE_PAGE_FIELDS[page]?.includes(path));
+  type SiteGroup = { group: string; pages: { path: string; title: string }[] };
+  const siteGroups = $derived((app.data.sitePages ?? []) as SiteGroup[]);
+  const aboutPages = $derived((app.data.aboutPages ?? []) as { title: string; slug: string }[]);
+  const hint = $derived(
+    COUNT_FIELDS[page]?.includes(path) ? '{count} is replaced with the number of products' : aboutPage ? 'the About page it opens' : sitePage ? 'the page it opens' : HINTS[name]
+  );
   const isObject = (v: Value): v is { [k: string]: Value } => !!v && typeof v === 'object' && !Array.isArray(v);
   // An empty value with the same shape: the fields of every item, so a new item has all of them.
   const blank = (v: Value): Value =>
     Array.isArray(v) ? [] : isObject(v) ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, blank(x)])) : typeof v === 'boolean' ? false : typeof v === 'number' ? 0 : '';
   const template = (items: Value[]): Value => (items.some(isObject) ? blank(Object.assign({}, ...items.filter(isObject))) : '');
   const move = (items: Value[], i: number, by: number) => items.splice(i + by, 0, items.splice(i, 1)[0]);
+  // An optional image: its value is the file id, or "new:<key>" until one is saved, so Save can tell which upload is whose.
+  $effect(() => {
+    if (name === 'image' && !value) value = `new:${crypto.randomUUID()}`;
+  });
 </script>
 
 {#if Array.isArray(value) && !value.some((v) => v && typeof v === 'object')}
@@ -58,6 +71,10 @@
     <legend class="px-1 text-sm font-semibold text-slate-700">{label}</legend>
     {#each Object.keys(group) as k (k)}<DataField name={k} bind:value={group[k]} {page} parent={path} />{/each}
   </fieldset>
+{:else if name === 'image' && typeof value === 'string'}
+  <div class="sm:col-span-2">
+    <FileField name="up_{value}" removeName="rm_{value}" label="Image" hint="optional; shown under the text" file={value.startsWith('new:') ? null : value} accept="image/*" />
+  </div>
 {:else if typeof value === 'boolean'}
   <label class="flex items-center gap-2 self-end pb-2 text-sm font-semibold text-slate-700 {full ? 'sm:col-span-2' : ''}">
     <input type="checkbox" bind:checked={value} />
@@ -72,6 +89,20 @@
     </span>
     {#if name === 'icon'}
       <IconSelect bind:value={value as string} {label} />
+    {:else if aboutPage}
+      <select bind:value class="input">
+        {#each aboutPages as p (p.slug)}<option value={p.slug}>{p.title}</option>{/each}
+      </select>
+    {:else if sitePage}
+      <select bind:value class="input">
+        <!-- A page that's no longer on the site stays listed, so saving doesn't quietly change it. -->
+        {#if value && !siteGroups.some((g) => g.pages.some((p) => p.path === value))}<option {value}>{value} (not found)</option>{/if}
+        {#each siteGroups as g (g.group)}
+          <optgroup label={g.group}>
+            {#each g.pages as p (p.path)}<option value={p.path}>{p.title}</option>{/each}
+          </optgroup>
+        {/each}
+      </select>
     {:else if CHOICES[name]}
       <select bind:value class="input">
         {#each CHOICES[name] as c (c)}<option>{c}</option>{/each}

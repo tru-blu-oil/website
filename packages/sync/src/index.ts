@@ -224,8 +224,18 @@ const siteImage = (key: 'logo' | 'favicon' | 'banner' | 'certified') => {
 const siteImages = { logo: siteImage('logo'), favicon: siteImage('favicon'), banner: siteImage('banner'), certified: siteImage('certified') };
 
 // About pages, in order, each with its downloads.
-type AboutRow = { id: string; label: string; title: string; slug: string; seo_description: string | null; content: string | null };
-const about = rows<AboutRow>('SELECT * FROM about_pages ORDER BY sort, id').map((a): AboutPage => {
+type AboutRow = {
+  id: string;
+  label: string;
+  title: string;
+  slug: string;
+  seo_description: string | null;
+  content: string | null;
+  card_title: string | null;
+  card_text: string | null;
+};
+const aboutRows = rows<AboutRow>('SELECT * FROM about_pages ORDER BY sort, id');
+const about = aboutRows.map((a): AboutPage => {
   const text = a.content ?? '';
   return {
     label: a.label,
@@ -242,6 +252,7 @@ const about = rows<AboutRow>('SELECT * FROM about_pages ORDER BY sort, id').map(
 
 // Home page. Its links name site paths, checked against the pages the site has.
 type HomeData = Omit<Home, 'slides' | 'facts' | 'description'> & { description?: string; facts: { value: string | number; label: string }[]; slides?: string[] };
+// Each home card's optional image, as a file id in the CMS.
 const home = setting<HomeData>('home');
 const sitePaths = () => [
   '/',
@@ -254,6 +265,7 @@ const sitePaths = () => [
   ...products.flatMap((p) => p.listedUnder.map((id) => `/products/${id}/${p.card.slug}`)),
 ];
 for (const c of home?.why.cards ?? []) checkIcon('home', c.icon);
+const cardImages = (home?.why.cards ?? []).map((c, i) => publish(c.image || null, (e) => `home/card-${i + 1}${e}`));
 for (const page of home ? [...home.why.cards.map((c) => c.page), home.quote.page] : [])
   if (!sitePaths().includes(page)) problems.push(`home: page "${page}" isn't a page on the site`);
 // Slides keep their place in the name (01-…, 02-…), so names never clash.
@@ -277,9 +289,10 @@ for (const x of dupes(categories.map((c) => c.slug))) problems.push(`two categor
 for (const x of dupes(subIds)) problems.push(`two sub categories use "${x}"`);
 for (const x of dupes(products.map((p) => p.card.slug))) problems.push(`two products use the slug "${x}"`);
 for (const x of dupes(about.map((p) => p.slug))) problems.push(`two About pages use the slug "${x}"`);
-const aboutPage = setting<Omit<About, 'pages' | 'description'> & { description?: string }>('about-page');
+const aboutPage = setting<Omit<About, 'pages' | 'description' | 'links'> & { description?: string; links: Omit<About['links'], 'items'> }>('about-page');
 if (aboutPage && !about.some((p) => p.slug === aboutPage.intro.page)) problems.push(`about: intro page "${aboutPage.intro.page}" isn't an About page`);
-for (const l of aboutPage?.links.items ?? []) if (!about.some((p) => p.slug === l.page)) problems.push(`about: links page "${l.page}" isn't an About page`);
+// The About page's link cards: one per About page, in the same order, with the page's card title and text.
+const aboutCards = aboutRows.map((a, i) => ({ page: a.slug, title: a.card_title || a.title, text: a.card_text || about[i].description }));
 if (problems.length) {
   console.error(`The CMS content has problems, nothing was written:\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
@@ -345,6 +358,7 @@ write('about.json', {
   ...aboutPage!,
   description: aboutPage!.description ?? summary(aboutPage!.intro.text),
   facts: aboutPage!.facts.map((f) => ({ ...f, value: String(f.value) })),
+  links: { ...aboutPage!.links, items: aboutCards },
   pages: about,
 } satisfies About);
 write('toll-blending.json', { ...toll!, description: toll!.description ?? summary(toll!.intro) } satisfies TollBlending);
@@ -376,6 +390,7 @@ write('home.json', {
   ...home!,
   description: home!.description ?? summary(home!.intro),
   facts: home!.facts.map((f) => ({ ...f, value: String(f.value).replaceAll('{count}', String(products.length)) })),
+  why: { ...home!.why, cards: home!.why.cards.map(({ image: _, ...c }, i) => (cardImages[i] ? { ...c, image: cardImages[i] } : c)) },
   slides,
 } satisfies Home);
 write('products-page.json', {

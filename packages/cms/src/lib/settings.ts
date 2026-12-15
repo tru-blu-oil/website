@@ -1,4 +1,15 @@
 /** The settings the admin keeps, by key, with their screen titles. */
+/** Each page-text screen's address in the CMS, by key: it mirrors the sidebar. */
+export const PAGE_PATHS: Record<string, string> = {
+  site: '/site',
+  home: '/pages/home',
+  'products-page': '/pages/products',
+  'toll-blending': '/pages/toll-blending',
+  'about-page': '/pages/about',
+  contact: '/pages/contact',
+};
+/** The page-text key a CMS address shows (see PAGE_PATHS). */
+export const keyForPath = (path: string) => Object.keys(PAGE_PATHS).find((k) => PAGE_PATHS[k] === path.replace(/\/$/, ''));
 export const PAGES: Record<string, string> = {
   site: 'Site Data',
   home: 'Home page',
@@ -30,7 +41,6 @@ export const LABELS: Record<string, string> = {
   postcode: 'Postcode',
   country: 'Country code',
   page: 'Links to',
-  showCertified: 'Show the certification image',
   by: 'Quote by',
   kind: 'Shows',
 };
@@ -39,15 +49,18 @@ export const COUNT_FIELDS: Record<string, string[]> = { home: ['facts.value'], '
 /** Lists with a set number of items, by page: they can be edited and reordered, but not added to or deleted from. */
 export const FIXED_LISTS: Record<string, string[]> = {
   home: ['facts', 'why.cards'],
-  'about-page': ['facts', 'links.items'],
+  'about-page': ['facts'],
   'toll-blending': ['points', 'steps.items'],
   contact: ['tiles'],
 };
 /** Lists whose items show one field per row, by page. */
 export const WIDE_LISTS: Record<string, string[]> = { home: ['why.cards'] };
+/** Fields that name an About page, by page: field paths. They're drop-downs of the About pages. */
+export const ABOUT_PAGE_FIELDS: Record<string, string[]> = { 'about-page': ['intro.page'] };
+/** Fields that link to a page on the website, by page: field paths, list positions left out. They're drop-downs of the site's pages. */
+export const SITE_PAGE_FIELDS: Record<string, string[]> = { home: ['why.cards.page', 'quote.page'] };
 /** Help under a field, by field name. */
 export const HINTS: Record<string, string> = {
-  page: 'a page address such as /products, or an About page slug',
   label: 'the small line above a heading',
   link: 'link text',
   kind: 'what the tile shows; the details come from Site Data',

@@ -41,42 +41,50 @@
 {/snippet}
 
 <div class="flex flex-wrap items-center justify-between gap-4">
-  <h1 class="text-2xl font-bold">Products <span class="text-base font-normal text-slate-500">{shown.length} of {data.products.length}</span></h1>
-  <div class="flex gap-3">
-    <input type="search" bind:value={filter} oninput={() => (page = 1)} placeholder="Filter by name or category" class="input w-72" />
-    <a href="/products/new" class="btn btn-primary">New product</a>
-  </div>
+  <h1 class="text-2xl font-bold">SKUs <span class="text-base font-normal text-slate-500">{shown.length} of {data.products.length}</span></h1>
+  <input type="search" bind:value={filter} oninput={() => (page = 1)} placeholder="Filter by name or category" class="input w-72" />
 </div>
 
-<div class="mt-6 overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-slate-200">
-  <table class="w-full text-left text-sm">
-    <thead class="bg-slate-100 text-xs tracking-wide text-slate-500 uppercase">
+<div class="table-card mt-6">
+  <table class="table">
+    <thead>
       <tr>
-        <th class="w-16 px-4 py-3"></th><th class="px-4 py-3">Name</th><th class="px-4 py-3">Listed under</th><th class="px-4 py-3">MSDS</th><th class="w-px px-4 py-3">
+        <th class="thumb"><span class="sr-only">Picture</span></th><th class="w-full">Name</th><th class="w-px">
           <span class="sr-only">Delete</span>
         </th>
       </tr>
     </thead>
-    <tbody class="divide-y divide-slate-100">
+    <tbody>
       {#each rows as p (p.id)}
-        <tr class="cursor-pointer hover:bg-slate-50" onclick={(e) => open(e, `/products/${p.id}`)}>
-          <td class="px-4 py-2">
-            {#if p.image}<img src="/files/{p.image}" alt="" loading="lazy" class="size-10 rounded object-contain" />{:else}<div class="size-10 rounded bg-slate-100"></div>{/if}
+        <tr class="cursor-pointer hover:bg-slate-50" onclick={(e) => open(e, `/pages/products/skus/${p.id}`)}>
+          <td>
+            <!-- A tick on the picture's corner when it has an MSDS, like the product count on a category's picture. -->
+            <div class="relative w-fit">
+              {#if p.msds}<span
+                  class="absolute -top-1.5 -right-1.5 z-10 grid size-5 place-items-center rounded-full bg-navy text-[0.6875rem] font-semibold text-white ring-2 ring-white"
+                  title="Has a material safety data sheet"
+                >
+                  <span aria-hidden="true">✓</span><span class="sr-only">Has an MSDS</span>
+                </span>{/if}
+              {#if p.image}<img src="/files/{p.image}" alt="" loading="lazy" class="size-10 rounded object-contain" />{:else}<div class="size-10 rounded bg-slate-100"></div>{/if}
+            </div>
           </td>
-          <td class="px-4 py-2">
-            <a href="/products/{p.id}" class="font-semibold text-navy hover:underline">{p.name}</a>
+          <td>
+            <a href="/pages/products/skus/{p.id}" class="font-semibold text-navy hover:underline">{p.name}</a>
             {#if p.is_flagship}<span class="ml-2 rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent">Flagship</span>{/if}
             <div class="text-xs text-slate-400">{p.slug}</div>
           </td>
-          <td class="px-4 py-2 text-xs text-slate-600">{p.places ?? '—'}</td>
-          <td class="px-4 py-2 text-xs">{p.msds ? '✓' : ''}</td>
-          <td class="px-4 py-2">
-            <ConfirmDelete action="/products/{p.id}?/delete" name={p.name} class="btn min-w-16 bg-accent px-3 py-1.5 text-xs text-white hover:bg-accent/85" />
+          <td>
+            <ConfirmDelete action="/pages/products/skus/{p.id}?/delete" name={p.name} class="btn-sm btn-delete btn" />
           </td>
         </tr>
       {/each}
     </tbody>
   </table>
+</div>
+<div class="table-foot">
+  <p class="hint">Deletions apply straight away. On the website, products are listed flagship first, then by name.</p>
+  <a href="/pages/products/skus/new" class="btn-sm btn shrink-0 btn-primary">Add product</a>
 </div>
 
 <div class="mt-4">{@render pager()}</div>

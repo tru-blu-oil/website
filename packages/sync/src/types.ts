@@ -72,7 +72,7 @@ export type About = {
   /** page: slug of the About page the intro button opens. */
   intro: { label: string; title: string; text: string; button: string; page: string };
   facts: { value: string; label: string }[];
-  /** The link cards: button is the text on each card; items are in order, each naming the About page it opens. */
+  /** The link cards: button is the text on each card; items are one per About page, in order (each page's card title and text). */
   links: { label: string; title: string; button: string; items: { page: string; title: string; text: string }[] };
   pages: AboutPage[];
 };
@@ -145,7 +145,7 @@ export type Home = {
   facts: { value: string; label: string }[];
   range: { label: string; title: string; link: string };
   /** A card's page is a site path, e.g. /toll-blending or /about/testimonials. */
-  why: { label: string; title: string; cards: { icon: CmsIcon; title: string; text: string; showCertified?: boolean; link: string; page: string }[] };
+  why: { label: string; title: string; cards: { icon: CmsIcon; title: string; text: string; image?: string; link: string; page: string }[] };
   quote: { text: string; by: string; link: string; page: string };
   contact: { title: string; text: string };
   /** Slideshow images, in order: the full photo, smaller copies for smaller screens, and a tiny blurred preview (a data: URL) to show while it loads. */

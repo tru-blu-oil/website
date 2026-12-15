@@ -1,5 +1,6 @@
 import { all, get, insert, run, transaction } from '#lib/server/db.ts';
 import { fileField, SLUG, text } from '#lib/server/form.ts';
+import { tabParam } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -56,10 +57,14 @@ export const actions: Actions = {
     const banner = await fileField(form, 'banner', current?.banner ?? null);
     const tile = await fileField(form, 'tile', current?.tile ?? null);
     const id = transaction(() => {
-      const values = [Number(form.get('sort') ?? 0), text(form, 'label') ?? 'Category', name, slug, text(form, 'description'), banner, tile];
+      const values = [text(form, 'label') ?? 'Category', name, slug, text(form, 'description'), banner, tile];
+      // A new category goes last; the Categories list reorders them.
       const id = current
-        ? (run('UPDATE categories SET sort=?, label=?, name=?, slug=?, description=?, banner=?, tile=? WHERE id=?', ...values, current.id), current.id)
-        : insert('INSERT INTO categories (sort, label, name, slug, description, banner, tile) VALUES (?, ?, ?, ?, ?, ?, ?)', ...values);
+        ? (run('UPDATE categories SET label=?, name=?, slug=?, description=?, banner=?, tile=? WHERE id=?', ...values, current.id), current.id)
+        : insert(
+            'INSERT INTO categories (sort, label, name, slug, description, banner, tile) VALUES ((SELECT coalesce(max(sort), 0) + 1 FROM categories), ?, ?, ?, ?, ?, ?)',
+            ...values
+          );
       // Two passes, so swapping two slugs doesn't trip the unique check halfway.
       for (const s of removed) run('DELETE FROM sub_categories WHERE id = ?', s.id);
       for (const s of kept) run("UPDATE sub_categories SET slug = '~' || id WHERE id = ?", s.id);
@@ -67,7 +72,7 @@ export const actions: Actions = {
       for (const s of added) run('INSERT INTO sub_categories (category_id, sort, name, slug) VALUES (?, ?, ?, ?)', id, s.sort, s.name, s.slug);
       return id;
     });
-    redirect(303, `/categories/${id}?saved`);
+    redirect(303, `/pages/products/categories/${id}?saved${tabParam(form)}`);
   },
   delete: ({ params }) => {
     const c = get<Category>('SELECT * FROM categories WHERE id = ?', params.id);
@@ -76,6 +81,6 @@ export const actions: Actions = {
         run('DELETE FROM categories WHERE id = ?', c.id);
         for (const f of [c.banner, c.tile]) if (f) run('DELETE FROM files WHERE id = ?', f);
       });
-    redirect(303, '/categories');
+    redirect(303, '/pages/products/categories');
   },
 };

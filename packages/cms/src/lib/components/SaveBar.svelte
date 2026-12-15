@@ -4,7 +4,7 @@
   let { back, deleteLabel }: { back: string; deleteLabel?: string } = $props();
 </script>
 
-<div class="sticky bottom-0 z-30 -mx-8 flex items-center gap-3 border-t border-slate-200 bg-white/90 px-8 py-4 backdrop-blur xl:col-span-2">
+<div class="sticky bottom-0 z-30 -mx-6 flex items-center gap-3 rounded-t-xl border-t border-slate-200 bg-white/90 px-6 py-4 backdrop-blur">
   <button class="btn btn-primary">Save</button>
   <a href={back} class="btn-quiet btn">Cancel</a>
   {#if deleteLabel}<div class="ml-auto"><ConfirmDelete name={deleteLabel.replace(/^Delete /, '')} label={deleteLabel} class="btn-danger btn" /></div>{/if}

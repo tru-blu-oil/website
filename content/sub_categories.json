@@ -58,7 +58,7 @@
   {
     "id": "0ca03840-5ef6-463f-a875-fdd1bfe3477d",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 1,
+    "sort": 0,
     "name": "Petrol Engine Oil",
     "slug": "petrol-engine-oil",
     "description": null
@@ -66,7 +66,7 @@
   {
     "id": "9419977c-b355-44d8-acf1-351ceba8a9bb",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 2,
+    "sort": 1,
     "name": "Diesel Engine Oil",
     "slug": "diesel-engine-oil",
     "description": null
@@ -74,7 +74,7 @@
   {
     "id": "7b20a30d-6d39-435d-8ec4-8aadfe5a27c3",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 3,
+    "sort": 2,
     "name": "Transmission Fluid",
     "slug": "transmission-fluid",
     "description": null
@@ -82,7 +82,7 @@
   {
     "id": "87d1e997-9e04-469e-a39b-bfa615d89ac6",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 4,
+    "sort": 3,
     "name": "Gear & Diff Oil",
     "slug": "gear-and-diff-oil",
     "description": null
@@ -90,7 +90,7 @@
   {
     "id": "b6288128-dcc9-476c-b30c-2b891854bf2b",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 5,
+    "sort": 4,
     "name": "Coolant",
     "slug": "coolant",
     "description": null
@@ -98,7 +98,7 @@
   {
     "id": "08570131-1b0f-46f8-bc3a-449338c47160",
     "category_id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 6,
+    "sort": 5,
     "name": "Other",
     "slug": "other",
     "description": null

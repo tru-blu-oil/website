@@ -42,13 +42,13 @@ CREATE TABLE IF NOT EXISTS product_documents (
 );
 CREATE TABLE IF NOT EXISTS about_pages (
   id TEXT PRIMARY KEY DEFAULT ${UUID}, sort INTEGER NOT NULL DEFAULT 0, label TEXT NOT NULL, title TEXT NOT NULL,
-  slug TEXT NOT NULL UNIQUE, seo_description TEXT, content TEXT
+  slug TEXT NOT NULL UNIQUE, seo_description TEXT, content TEXT, card_title TEXT, card_text TEXT
 );
 CREATE TABLE IF NOT EXISTS about_documents (
   id TEXT PRIMARY KEY DEFAULT ${UUID}, page_id TEXT NOT NULL REFERENCES about_pages ON DELETE CASCADE,
   sort INTEGER NOT NULL DEFAULT 0, label TEXT NOT NULL, file TEXT NOT NULL REFERENCES files ON DELETE CASCADE
 );
--- Everything else in cms/ (site details, page text), as JSON by key; files in it are file ids.
+-- Everything else (site details, page text), as JSON by key; files in it are file ids.
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 `;
 
@@ -93,6 +93,35 @@ if (numbered) {
 }
 db.exec('PRAGMA foreign_keys = ON;');
 db.exec(SCHEMA);
+// About pages from before they had card text: the About page's fixed list of cards moves onto the pages, once.
+if (!(db.prepare('PRAGMA table_info(about_pages)').all() as { name: string }[]).some((c) => c.name === 'card_title')) {
+  db.exec('BEGIN; ALTER TABLE about_pages ADD COLUMN card_title TEXT; ALTER TABLE about_pages ADD COLUMN card_text TEXT;');
+  const row = db.prepare("SELECT value FROM settings WHERE key = 'about-page'").get() as { value: string } | undefined;
+  if (row) {
+    const about = JSON.parse(row.value);
+    for (const l of about.links?.items ?? []) db.prepare('UPDATE about_pages SET card_title = ?, card_text = ? WHERE slug = ?').run(l.title, l.text, l.page);
+    delete about.links?.items;
+    db.prepare("UPDATE settings SET value = ? WHERE key = 'about-page'").run(JSON.stringify(about));
+  }
+  db.exec('COMMIT;');
+}
+
+// Home cards from before they had images: the card that showed the certification image gets its own copy, once.
+{
+  const row = db.prepare("SELECT value FROM settings WHERE key = 'home'").get() as { value: string } | undefined;
+  const home = row && JSON.parse(row.value);
+  if (home?.why?.cards?.some((c: Record<string, unknown>) => !('image' in c))) {
+    const site = JSON.parse((db.prepare("SELECT value FROM settings WHERE key = 'site'").get() as { value: string } | undefined)?.value ?? '{}');
+    for (const c of home.why.cards) {
+      c.image =
+        c.showCertified && site.certified
+          ? (db.prepare('INSERT INTO files (name, type, size, data) SELECT name, type, size, data FROM files WHERE id = ? RETURNING id').get(site.certified) as { id: string }).id
+          : '';
+      delete c.showCertified;
+    }
+    db.prepare("UPDATE settings SET value = ? WHERE key = 'home'").run(JSON.stringify(home));
+  }
+}
 
 export const all = <T>(sql: string, ...params: SQLInputValue[]) => db.prepare(sql).all(...params) as T[];
 export const get = <T>(sql: string, ...params: SQLInputValue[]) => db.prepare(sql).get(...params) as T | undefined;

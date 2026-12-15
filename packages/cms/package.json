@@ -8,7 +8,7 @@
   },
   "scripts": {
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-    "dev": "vite dev --port 5174",
+    "dev": "vite dev --port 3001 --strictPort",
     "export": "node src/lib/server/export.ts",
     "prepare": "svelte-kit sync || echo ''",
     "restore": "node src/lib/server/restore.ts"
