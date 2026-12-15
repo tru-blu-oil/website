@@ -1,5 +1,7 @@
 <script lang="ts">
   import MoveButtons from '#lib/components/MoveButtons.svelte';
+  import Preview from '#lib/components/Preview.svelte';
+  import { tick } from 'svelte';
   import DataForm from '#lib/components/DataForm.svelte';
   import FileField from '#lib/components/FileField.svelte';
   import Notice from '#lib/components/Notice.svelte';
@@ -12,6 +14,14 @@
   type Slide = { id?: string; file?: File; url: string };
   let order = $derived<Slide[]>(((data.value.slides as string[] | undefined) ?? []).map((id) => ({ id, url: `/files/${id}` })));
   let removing = $derived(data.value.slides ? ([] as Slide[]) : []);
+  // The position of the slide open in the preview window.
+  let viewing = $state<number>();
+  let slidePreview = $state<Preview>();
+  const view = async (i: number) => {
+    viewing = i;
+    await tick();
+    slidePreview?.open();
+  };
   const move = (i: number, by: number) => (order = order.map((s, n) => (n === i ? order[i + by] : n === i + by ? order[i] : s)));
   // New photos join the end of the list; the hidden input carries their files, in list order, with the form.
   let newFiles: HTMLInputElement | undefined = $state();
@@ -64,12 +74,16 @@
       <div class="relative">
         <input type="hidden" name="slide_order" value={s.id ?? `new:${fresh.indexOf(s)}`} />
         {#if gone}<input type="hidden" name="remove_slide_{s.id}" value="on" />{/if}
-        <img
-          src={s.url}
-          alt=""
-          loading="lazy"
-          class="aspect-video w-full rounded object-cover transition {gone ? 'opacity-25 grayscale' : ''} {s.file ? 'ring-2 ring-emerald-500' : ''}"
-        />
+        <button type="button" class="block w-full cursor-pointer" onclick={() => view(i)} aria-label="Open slide {i + 1}">
+          <img
+            src={s.url}
+            alt=""
+            loading="lazy"
+            class="aspect-video w-full rounded object-cover transition hover:ring-2 hover:ring-navy/40 {gone ? 'opacity-25 grayscale' : ''} {s.file
+              ? 'ring-2 ring-emerald-500'
+              : ''}"
+          />
+        </button>
         <div class="absolute top-1 left-1"><MoveButtons overlay sideways first={i === 0} last={i === order.length - 1} label="slide {i + 1}" onmove={(by) => move(i, by)} /></div>
         <button
           type="button"
@@ -82,6 +96,13 @@
         </button>
       </div>
     {/each}
+    {#if viewing !== undefined && order[viewing]}{#key order[viewing].url}<Preview
+          bind:this={slidePreview}
+          url={order[viewing].url}
+          image
+          name="Slide {viewing + 1}"
+          fresh={!!order[viewing].file}
+        />{/key}{/if}
     <!-- The drop area is the last tile, the size of a slide. -->
     <label
       class="relative grid aspect-video cursor-pointer place-items-center content-center gap-1 rounded border-2 border-dashed p-2 text-center text-xs font-semibold text-slate-600 transition {over

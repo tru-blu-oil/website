@@ -34,6 +34,7 @@
   <!-- Our own copy of the old site's text, so it is rendered as-is. -->
   <article class="prose-tb max-w-3xl card p-6 sm:p-10">
     {@html data.page.html}
+    {#if data.page.documents.length}<h2>Downloads</h2>{/if}
     {#each data.page.documents as d (d.url)}<p><a class="pdf" href={fileUrl(d.url)} target="_blank" rel="noopener">{d.label}</a></p>{/each}
   </article>
 </div>

@@ -7,6 +7,7 @@
   import Tabs from '#lib/components/Tabs.svelte';
   import { SECTIONS } from '#lib/sections.ts';
   import { slugify } from '#lib/slug.ts';
+  import SlugInput from '#lib/components/SlugInput.svelte';
 
   let { data, form } = $props();
   const p = $derived(data.product);
@@ -31,13 +32,7 @@
           <span>Name</span><input name="name" value={name} oninput={(e) => ((name = e.currentTarget.value), slugTouched || (slug = slugify(name)))} required class="input" />
         </label>
         <label class="field">
-          <span>Slug <span class="hint">the web address</span></span><input
-            name="slug"
-            value={slug}
-            oninput={(e) => ((slug = e.currentTarget.value), (slugTouched = true))}
-            required
-            class="input font-mono"
-          />
+          <span>Slug <span class="hint">the web address</span></span><SlugInput name="slug" bind:value={slug} from={name} required oninput={() => (slugTouched = true)} />
         </label>
         <label class="field sm:col-span-2">
           <span>Search engine description <span class="hint">optional; made from the description if empty</span></span><textarea name="seo_description" rows="2" class="input"
@@ -90,6 +85,6 @@
       ]}
     />
 
-    <SaveBar deleteLabel={p ? `Delete ${p.name}` : undefined} />
+    <SaveBar deleteName={p?.name} />
   </form>
 {/key}

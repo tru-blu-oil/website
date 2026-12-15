@@ -6,23 +6,32 @@
   import SaveBar from '#lib/components/SaveBar.svelte';
   import Tabs from '#lib/components/Tabs.svelte';
   import { slugify } from '#lib/slug.ts';
+  import SlugInput from '#lib/components/SlugInput.svelte';
 
   let { data, form } = $props();
   const c = $derived(data.category);
   // Sub categories in their new order, and those to delete; both apply on Save and start again on reload.
   // New rows (no id yet) join the list with Add; their slug follows the name until edited.
-  type Row = { id?: string; key: string; name: string; slug: string; products?: number; slugTouched?: boolean };
-  let subs = $derived<Row[]>(data.subs.map((x) => ({ ...x, key: String(x.id) })));
+  // The category's name, for its slug button.
+  let catName = $derived(data.category?.name ?? '');
   let deleting = $derived(data.subs ? ([] as string[]) : []);
   let added = 0;
-  // A class, so a new row's name and slug stay reactive inside the derived list.
-  class NewRow {
-    key = `new-${++added}`;
+  // A class, so each row's name and slug stay reactive inside the derived list (for the slug button). A new row's slug
+  // follows its name until it's edited by hand.
+  class Row {
+    id?: string;
+    key: string;
     name = $state('');
     slug = $state('');
+    products?: number;
     slugTouched = false;
+    constructor(x?: { id: string; name: string; slug: string; products?: number }) {
+      this.key = x ? String(x.id) : `new-${++added}`;
+      if (x) ({ id: this.id, name: this.name, slug: this.slug, products: this.products } = x);
+    }
   }
-  const add = () => (subs = [...subs, new NewRow()]);
+  let subs = $derived<Row[]>(data.subs.map((x) => new Row(x)));
+  const add = () => (subs = [...subs, new Row()]);
   const move = (i: number, by: number) => (subs = subs.map((x, n) => (n === i ? subs[i + by] : n === i + by ? subs[i] : x)));
 </script>
 
@@ -36,8 +45,8 @@
   <form method="POST" action="?/save" enctype="multipart/form-data" class="mt-6 grid gap-6">
     {#snippet main()}
       <section class="panel grid gap-4 sm:grid-cols-2">
-        <label class="field"><span>Name</span><input name="name" value={c?.name ?? ''} required class="input" /></label>
-        <label class="field"><span>Slug <span class="hint">the web address</span></span><input name="slug" value={c?.slug ?? ''} required class="input font-mono" /></label>
+        <label class="field"><span>Name</span><input name="name" bind:value={catName} required class="input" /></label>
+        <label class="field"><span>Slug <span class="hint">the web address</span></span><SlugInput name="slug" value={c?.slug ?? ''} from={catName} required /></label>
         <label class="field"><span>Label <span class="hint">small line above the name</span></span><input name="label" value={c?.label ?? 'Category'} class="input" /></label>
         <label class="field sm:col-span-2">
           <span>Search engine description <span class="hint">optional</span></span><textarea name="description" rows="2" class="input">{c?.description ?? ''}</textarea>
@@ -65,11 +74,11 @@
                       {#if gone}<input type="hidden" name="sub_remove_{s.id}" value="on" />{/if}
                       <!-- The product count sits on the name box's corner, like the count on an app icon. -->
                       <div class="relative">
-                        <input name="sub_name_{s.id}" value={s.name} class="input" aria-label="Name" />
+                        <input name="sub_name_{s.id}" bind:value={s.name} class="input" aria-label="Name" />
                         <span class="absolute -top-1.5 -right-1.5 rounded-full ring-2 ring-white" title="{s.products ?? 0} products"><CountBadge count={s.products ?? 0} /></span>
                       </div>
                     </td>
-                    <td><input name="sub_slug_{s.id}" value={s.slug} class="input font-mono" aria-label="Slug" /></td>
+                    <td><SlugInput name="sub_slug_{s.id}" bind:value={s.slug} from={s.name} label="Slug" /></td>
                   {:else}
                     <td>
                       <input type="hidden" name="sub_new_sort" value={i} />
@@ -85,7 +94,7 @@
                       />
                     </td>
                     <td>
-                      <input name="sub_new_slug" bind:value={s.slug} oninput={() => (s.slugTouched = true)} class="input font-mono" aria-label="New sub category slug" />
+                      <SlugInput name="sub_new_slug" bind:value={s.slug} from={s.name} label="New sub category slug" oninput={() => (s.slugTouched = true)} />
                     </td>
                   {/if}
                   <td>
@@ -125,6 +134,6 @@
       ]}
     />
 
-    <SaveBar deleteLabel={c ? `Delete ${c.name} and its sub categories` : undefined} />
+    <SaveBar deleteName={c ? `${c.name} and its sub categories` : undefined} />
   </form>
 {/key}
