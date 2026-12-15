@@ -2,8 +2,7 @@
 
 The site was rebuilt from a copy of the old trubluoil.com.au into a modern design. It keeps
 the brand colours (navy `#262262` and the logo's red, with a pale blue on navy), fonts (Montserrat
-and Open Sans), product data and content. The old-look version is kept in
-`packages/website.bak/`. It isn't part of the pnpm workspace and isn't built or deployed.
+and Open Sans), product data and content. The old-look version is in the git history, before the redesign commit.
 
 ## Navigation
 
@@ -90,7 +89,7 @@ white are navy.
 - **Styles:** `layout.css` defines the theme colours and a few shared styles (`container-x`, `btn`,
   `card`, `eyebrow`), and restyles CMS text (`prose-tb`) with red bullet points.
 - **Images no longer used:** the category tile GIFs, `statement.png`, `card-products.jpg` and
-  `card-toll-blending.jpg` were removed. They're still in `packages/website.bak/`.
+  `card-toll-blending.jpg` were removed. They're still in the git history.
 
 ## Not checked or still to do
 
