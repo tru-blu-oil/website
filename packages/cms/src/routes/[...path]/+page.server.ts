@@ -1,7 +1,8 @@
 import { addFile, all, getSetting, run, setSetting, transaction } from '#lib/server/db.ts';
+import { flash } from '#lib/server/flash.ts';
 import { fileField, saveUpload, upload } from '#lib/server/form.ts';
 import { FIXED_LISTS, IMAGES, keyForPath, PAGE_PATHS, PAGES } from '#lib/settings.ts';
-import { tabParam } from '#lib/tabs.ts';
+import { tabQuery } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -54,7 +55,7 @@ export const load: PageServerLoad = ({ url }) => {
 };
 
 export const actions: Actions = {
-  default: async ({ request, url }) => {
+  default: async ({ request, url, cookies }) => {
     const key = keyForPath(url.pathname);
     if (!key || !PAGES[key]) error(404, 'Not found');
     const form = await request.formData();
@@ -136,7 +137,8 @@ export const actions: Actions = {
           .forEach((id, n) => run('UPDATE about_pages SET sort = ? WHERE id = ?', n + 1, id));
       });
     }
-    // Back to the same tab, with the saved notice.
-    redirect(303, `${PAGE_PATHS[key]}?saved${tabParam(form)}`);
+    // Back to the same tab, with a "Saved." toast.
+    flash(cookies, 'Saved.');
+    redirect(303, `${PAGE_PATHS[key]}${tabQuery(form)}`);
   },
 };

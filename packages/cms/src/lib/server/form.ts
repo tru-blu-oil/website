@@ -1,4 +1,4 @@
-// Reading the admin's forms.
+// Reading the CMS's forms.
 import { addFile, all, run } from './db.ts';
 
 export const text = (form: FormData, key: string) => {

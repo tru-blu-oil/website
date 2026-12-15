@@ -26,7 +26,7 @@
   const move = (i: number, by: number) => (subs = subs.map((x, n) => (n === i ? subs[i + by] : n === i + by ? subs[i] : x)));
 </script>
 
-<svelte:head><title>{c?.name ?? 'New category'} – Tru-Blu Oil admin</title></svelte:head>
+<svelte:head><title>{c?.name ?? 'New category'} – Tru-Blu Oil CMS</title></svelte:head>
 
 <!-- A fresh form for each item: going from one to another in the menu must not keep the last one's editors or files. -->
 {#key c?.id}
@@ -125,6 +125,6 @@
       ]}
     />
 
-    <SaveBar back="/pages/products/categories" deleteLabel={c ? `Delete ${c.name} and its sub categories` : undefined} />
+    <SaveBar deleteLabel={c ? `Delete ${c.name} and its sub categories` : undefined} />
   </form>
 {/key}

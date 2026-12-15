@@ -1,4 +1,4 @@
-/** The settings the admin keeps, by key, with their screen titles. */
+/** The settings the CMS keeps, by key, with their screen titles. */
 /** Each page-text screen's address in the CMS, by key: it mirrors the sidebar. */
 export const PAGE_PATHS: Record<string, string> = {
   site: '/site',

@@ -1,6 +1,7 @@
 import { all, get, insert, run, transaction } from '#lib/server/db.ts';
+import { flash } from '#lib/server/flash.ts';
 import { fileField, SLUG, text } from '#lib/server/form.ts';
-import { tabParam } from '#lib/tabs.ts';
+import { tabQuery } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -22,7 +23,7 @@ export const load: PageServerLoad = ({ params }) => {
 };
 
 export const actions: Actions = {
-  save: async ({ params, request }) => {
+  save: async ({ params, request, cookies }) => {
     const form = await request.formData();
     const current = params.id === 'new' ? undefined : get<Category>('SELECT * FROM categories WHERE id = ?', params.id);
     const name = text(form, 'name');
@@ -72,7 +73,8 @@ export const actions: Actions = {
       for (const s of added) run('INSERT INTO sub_categories (category_id, sort, name, slug) VALUES (?, ?, ?, ?)', id, s.sort, s.name, s.slug);
       return id;
     });
-    redirect(303, `/pages/products/categories/${id}?saved${tabParam(form)}`);
+    flash(cookies, 'Saved.');
+    redirect(303, `/pages/products/categories/${id}${tabQuery(form)}`);
   },
   delete: ({ params }) => {
     const c = get<Category>('SELECT * FROM categories WHERE id = ?', params.id);

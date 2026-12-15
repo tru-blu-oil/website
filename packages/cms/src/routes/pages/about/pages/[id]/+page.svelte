@@ -14,7 +14,7 @@
   let slugTouched = $derived(!!data.about);
 </script>
 
-<svelte:head><title>{a?.title ?? 'New page'} – Tru-Blu Oil admin</title></svelte:head>
+<svelte:head><title>{a?.title ?? 'New page'} – Tru-Blu Oil CMS</title></svelte:head>
 
 <!-- A fresh form for each item: going from one to another in the menu must not keep the last one's editors or files. -->
 {#key a?.id}
@@ -63,6 +63,6 @@
         { label: 'Downloads', content: downloads },
       ]}
     />
-    <SaveBar back="/pages/about?tab=pages" deleteLabel={a ? `Delete ${a.title}` : undefined} />
+    <SaveBar deleteLabel={a ? `Delete ${a.title}` : undefined} />
   </form>
 {/key}

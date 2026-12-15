@@ -1,7 +1,7 @@
 [
   {
     "id": "52979b9f-c70f-40ad-81f7-92b7ea5fd663",
-    "sort": 0,
+    "sort": 1,
     "label": "Category",
     "name": "Automotive",
     "slug": "automotive",
@@ -11,7 +11,7 @@
   },
   {
     "id": "928f8d5a-ccb3-4ff7-9061-9901b078969b",
-    "sort": 1,
+    "sort": 2,
     "label": "Category",
     "name": "Transport Sector",
     "slug": "transport-sector",
@@ -21,7 +21,7 @@
   },
   {
     "id": "951bc7ff-9265-4171-a188-73f560b0d553",
-    "sort": 2,
+    "sort": 3,
     "label": "Category",
     "name": "Hydraulic Oil",
     "slug": "hydraulic-oil",
@@ -31,7 +31,7 @@
   },
   {
     "id": "7f04c3dc-a43c-4268-b7f8-bc5edb3afdfa",
-    "sort": 3,
+    "sort": 4,
     "label": "Category",
     "name": "Manufacturing & Industrial Oil",
     "slug": "manufacturing-industrial",
@@ -41,7 +41,7 @@
   },
   {
     "id": "aa65ea36-1bb7-469f-960e-86c025e227f4",
-    "sort": 4,
+    "sort": 5,
     "label": "Category",
     "name": "Agriculture",
     "slug": "agriculture",
@@ -51,7 +51,7 @@
   },
   {
     "id": "6e6cba39-4ef0-43b1-80a3-79879a594e05",
-    "sort": 5,
+    "sort": 6,
     "label": "Category",
     "name": "Marine",
     "slug": "marine",
@@ -61,7 +61,7 @@
   },
   {
     "id": "dce54d01-5fac-45df-bf3e-07e11896d7c2",
-    "sort": 6,
+    "sort": 7,
     "label": "Category",
     "name": "Garden Care",
     "slug": "garden-care",
@@ -71,7 +71,7 @@
   },
   {
     "id": "296e45ef-3ef5-40f9-8a8c-5ac9b52adc19",
-    "sort": 7,
+    "sort": 8,
     "label": "Category",
     "name": "Refining and Power Generation",
     "slug": "refining-and-power-generation",
@@ -81,7 +81,7 @@
   },
   {
     "id": "cefaa61f-610c-4f38-8513-d5e390f8c026",
-    "sort": 8,
+    "sort": 9,
     "label": "Category",
     "name": "Mining & Construction",
     "slug": "mining-and-construction",
@@ -91,7 +91,7 @@
   },
   {
     "id": "e767b3aa-7be2-4797-bdc3-8d86e32c954b",
-    "sort": 9,
+    "sort": 10,
     "label": "Category",
     "name": "Timber",
     "slug": "timber",
@@ -101,7 +101,7 @@
   },
   {
     "id": "cdc71459-0896-4b8a-99e8-e0a7415d6c44",
-    "sort": 10,
+    "sort": 11,
     "label": "Category",
     "name": "Speciality",
     "slug": "speciality",
@@ -111,7 +111,7 @@
   },
   {
     "id": "32c8dcda-2aba-4be3-b9e3-88d37fff82bd",
-    "sort": 11,
+    "sort": 12,
     "label": "Category",
     "name": "Grease",
     "slug": "grease",

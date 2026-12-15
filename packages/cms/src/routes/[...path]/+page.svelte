@@ -4,7 +4,6 @@
   import FileField from '#lib/components/FileField.svelte';
   import Notice from '#lib/components/Notice.svelte';
   import SaveBar from '#lib/components/SaveBar.svelte';
-  import { PAGE_PATHS } from '#lib/settings.ts';
   import { goto } from '$app/navigation';
 
   let { data, form } = $props();
@@ -36,8 +35,9 @@
   let pageOrder = $derived(data.aboutList);
   let pageDeleting = $derived(data.aboutList ? ([] as string[]) : []);
   const movePage = (i: number, by: number) => (pageOrder = pageOrder.map((p, n) => (n === i ? pageOrder[i + by] : n === i + by ? pageOrder[i] : p)));
+  // Not 'form': the Pages tab sits inside the page's own Save form, so that would ignore every click.
   const openRow = (e: MouseEvent, href: string) => {
-    if (!(e.target as Element).closest('a, button, input, form, dialog')) goto(href);
+    if (!(e.target as Element).closest('a, button, input, dialog')) goto(href);
   };
   const remove = (s: Slide) => {
     if (s.file) return (order = order.filter((x) => x !== s));
@@ -45,7 +45,7 @@
   };
 </script>
 
-<svelte:head><title>{data.title} – Tru-Blu Oil admin</title></svelte:head>
+<svelte:head><title>{data.title} – Tru-Blu Oil CMS</title></svelte:head>
 
 <div class="page-head"><h1>{data.title}</h1></div>
 <Notice error={form?.error} />
@@ -157,6 +157,6 @@
         ...(data.key === 'about-page' ? [{ label: 'Pages', content: aboutPages }] : []),
       ]}
     />
-    <SaveBar back={PAGE_PATHS[data.key]} />
+    <SaveBar />
   </form>
 {/key}

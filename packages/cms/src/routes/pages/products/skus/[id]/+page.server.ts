@@ -1,7 +1,8 @@
 import { SECTIONS as SECTION_LIST, type SectionId } from '#lib/sections.ts';
 import { all, get, insert, run, transaction } from '#lib/server/db.ts';
+import { flash } from '#lib/server/flash.ts';
 import { fileField, html, readDocuments, saveDocuments, SLUG, text } from '#lib/server/form.ts';
-import { tabParam } from '#lib/tabs.ts';
+import { tabQuery } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -25,7 +26,7 @@ export const load: PageServerLoad = ({ params }) => {
 };
 
 export const actions: Actions = {
-  save: async ({ params, request }) => {
+  save: async ({ params, request, cookies }) => {
     const form = await request.formData();
     const current = params.id === 'new' ? undefined : get<Product>('SELECT * FROM products WHERE id = ?', params.id);
     const name = text(form, 'name');
@@ -56,7 +57,8 @@ export const actions: Actions = {
       saveDocuments(form, 'product_documents', 'product_id', id, docs);
       return id;
     });
-    redirect(303, `/pages/products/skus/${id}?saved${tabParam(form)}`);
+    flash(cookies, 'Saved.');
+    redirect(303, `/pages/products/skus/${id}${tabQuery(form)}`);
   },
   delete: ({ params }) => {
     const p = get<Product>('SELECT * FROM products WHERE id = ?', params.id);

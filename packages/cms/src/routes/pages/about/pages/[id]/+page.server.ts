@@ -1,6 +1,7 @@
 import { all, get, insert, run, transaction } from '#lib/server/db.ts';
+import { flash } from '#lib/server/flash.ts';
 import { html, readDocuments, saveDocuments, SLUG, text } from '#lib/server/form.ts';
-import { tabParam } from '#lib/tabs.ts';
+import { tabQuery } from '#lib/tabs.ts';
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -26,7 +27,7 @@ export const load: PageServerLoad = ({ params }) => {
 };
 
 export const actions: Actions = {
-  save: async ({ params, request }) => {
+  save: async ({ params, request, cookies }) => {
     const form = await request.formData();
     const current = params.id === 'new' ? undefined : get<Page>('SELECT * FROM about_pages WHERE id = ?', params.id);
     const title = text(form, 'title');
@@ -47,7 +48,8 @@ export const actions: Actions = {
       saveDocuments(form, 'about_documents', 'page_id', id, docs);
       return id;
     });
-    redirect(303, `/pages/about/pages/${id}?saved${tabParam(form)}`);
+    flash(cookies, 'Saved.');
+    redirect(303, `/pages/about/pages/${id}${tabQuery(form)}`);
   },
   delete: ({ params }) => {
     transaction(() => {

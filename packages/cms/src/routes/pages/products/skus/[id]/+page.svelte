@@ -16,7 +16,7 @@
   let slugTouched = $derived(!!data.product);
 </script>
 
-<svelte:head><title>{p?.name ?? 'New product'} – Tru-Blu Oil admin</title></svelte:head>
+<svelte:head><title>{p?.name ?? 'New product'} – Tru-Blu Oil CMS</title></svelte:head>
 
 <!-- A fresh form for each item: going from one to another in the menu must not keep the last one's editors or files. -->
 {#key p?.id}
@@ -90,6 +90,6 @@
       ]}
     />
 
-    <SaveBar back="/pages/products/skus" deleteLabel={p ? `Delete ${p.name}` : undefined} />
+    <SaveBar deleteLabel={p ? `Delete ${p.name}` : undefined} />
   </form>
 {/key}

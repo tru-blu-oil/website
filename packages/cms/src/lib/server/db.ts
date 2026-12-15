@@ -1,4 +1,4 @@
-// The admin's SQLite database (data/cms.db). Files are stored in it too, so the one file holds everything.
+// The CMS's SQLite database (data/cms.db). Files are stored in it too, so the one file holds everything.
 import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync, type SQLInputValue } from 'node:sqlite';

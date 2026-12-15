@@ -25,7 +25,6 @@
     const url = new URL(app.url.href);
     if (i) url.searchParams.set('tab', slug(tabs[i].label));
     else url.searchParams.delete('tab');
-    url.searchParams.delete('saved');
     replaceState(url, {});
   };
   let panels: HTMLElement[] = $state([]);
@@ -39,7 +38,7 @@
 </script>
 
 <div class="grid gap-4" oninvalidcapture={invalid}>
-  <!-- Sent with the form, so Save can come back to this tab (see tabParam). -->
+  <!-- Sent with the form, so Save can come back to this tab (see tabQuery in lib/tabs.ts). -->
   {#if tab}<input type="hidden" name="tab" value={slug(tabs[tab].label)} />{/if}
   {#if tabs.length > 1}
     <div class="flex flex-wrap gap-1 border-b border-slate-200" role="tablist">
