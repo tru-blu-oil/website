@@ -25,19 +25,19 @@ CREATE TABLE IF NOT EXISTS sub_categories (
   sort INTEGER NOT NULL DEFAULT 0, name TEXT NOT NULL, slug TEXT NOT NULL, description TEXT,
   UNIQUE (category_id, slug)
 );
-CREATE TABLE IF NOT EXISTS products (
+CREATE TABLE IF NOT EXISTS skus (
   id TEXT PRIMARY KEY DEFAULT ${UUID}, name TEXT NOT NULL, slug TEXT NOT NULL UNIQUE, is_flagship INTEGER NOT NULL DEFAULT 0,
   seo_description TEXT,
   image TEXT REFERENCES files ON DELETE SET NULL, msds TEXT REFERENCES files ON DELETE SET NULL,
   description TEXT, applications TEXT, benefits TEXT, specifications TEXT, packaging TEXT, more TEXT
 );
-CREATE TABLE IF NOT EXISTS product_places (
-  product_id TEXT NOT NULL REFERENCES products ON DELETE CASCADE,
+CREATE TABLE IF NOT EXISTS sku_listed_under (
+  sku_id TEXT NOT NULL REFERENCES skus ON DELETE CASCADE,
   sub_category_id TEXT NOT NULL REFERENCES sub_categories ON DELETE CASCADE,
-  PRIMARY KEY (product_id, sub_category_id)
+  PRIMARY KEY (sku_id, sub_category_id)
 );
-CREATE TABLE IF NOT EXISTS product_documents (
-  id TEXT PRIMARY KEY DEFAULT ${UUID}, product_id TEXT NOT NULL REFERENCES products ON DELETE CASCADE,
+CREATE TABLE IF NOT EXISTS sku_documents (
+  id TEXT PRIMARY KEY DEFAULT ${UUID}, sku_id TEXT NOT NULL REFERENCES skus ON DELETE CASCADE,
   sort INTEGER NOT NULL DEFAULT 0, label TEXT NOT NULL, file TEXT NOT NULL REFERENCES files ON DELETE CASCADE
 );
 CREATE TABLE IF NOT EXISTS about_pages (
@@ -53,43 +53,15 @@ CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 `;
 
 db.exec('PRAGMA journal_mode = WAL;');
-// A database from before GUIDs (numbered ids) is converted once, keeping every row and link.
-const numbered = (db.prepare("SELECT type FROM pragma_table_info('files') WHERE name = 'id'").get() as { type: string } | undefined)?.type === 'INTEGER';
-if (numbered) {
-  const tables = ['files', 'categories', 'sub_categories', 'products', 'product_places', 'product_documents', 'about_pages', 'about_documents', 'settings'];
-  const rows = Object.fromEntries(tables.map((t) => [t, db.prepare(`SELECT * FROM ${t}`).all() as Record<string, SQLInputValue>[]]));
-  const ids: Record<string, Map<unknown, string>> = {};
-  for (const t of tables) ids[t] = new Map(rows[t].filter((r) => 'id' in r).map((r) => [r.id, crypto.randomUUID()]));
-  // Which table each link column points at.
-  const links: Record<string, string> = {
-    banner: 'files',
-    tile: 'files',
-    image: 'files',
-    msds: 'files',
-    file: 'files',
-    category_id: 'categories',
-    sub_category_id: 'sub_categories',
-    product_id: 'products',
-    page_id: 'about_pages',
-  };
-  db.exec('PRAGMA foreign_keys = OFF; BEGIN;');
-  for (const t of [...tables].reverse()) db.exec(`DROP TABLE ${t}`);
-  db.exec(SCHEMA);
-  for (const t of tables)
-    for (const r of rows[t]) {
-      const v = { ...r };
-      if ('id' in v) v.id = ids[t].get(r.id)!;
-      for (const [c, to] of Object.entries(links)) if (v[c] != null && c in v) v[c] = ids[to].get(v[c]) ?? null;
-      if (t === 'settings') {
-        const value = JSON.parse(String(v.value));
-        for (const k of ['logo', 'favicon', 'banner', 'certified']) if (typeof value[k] === 'number') value[k] = ids.files.get(value[k]) ?? null;
-        if (Array.isArray(value.slides)) value.slides = value.slides.map((f: number) => ids.files.get(f)).filter(Boolean);
-        v.value = JSON.stringify(value);
-      }
-      const cols = Object.keys(v);
-      db.prepare(`INSERT INTO ${t} (${cols.join(', ')}) VALUES (${cols.map(() => '?').join(', ')})`).run(...cols.map((c) => v[c]));
-    }
-  db.exec('COMMIT;');
+// A database from before the SKU names is renamed once; SQLite updates the links between tables to match.
+if (db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'products'").get()) {
+  db.exec(`BEGIN;
+    ALTER TABLE products RENAME TO skus;
+    ALTER TABLE product_places RENAME TO sku_listed_under;
+    ALTER TABLE sku_listed_under RENAME COLUMN product_id TO sku_id;
+    ALTER TABLE product_documents RENAME TO sku_documents;
+    ALTER TABLE sku_documents RENAME COLUMN product_id TO sku_id;
+    COMMIT;`);
 }
 db.exec('PRAGMA foreign_keys = ON;');
 db.exec(SCHEMA);

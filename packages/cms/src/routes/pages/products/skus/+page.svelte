@@ -1,22 +1,40 @@
 <script lang="ts">
   import { FlaskConical } from 'lucide';
-  import type { Snapshot } from './$types';
-  import { goto } from '$app/navigation';
+  import { goto, replaceState } from '$app/navigation';
+  import { page as app } from '$app/state';
   import ConfirmDelete from '#lib/components/ConfirmDelete.svelte';
   let { data } = $props();
   // The whole row opens the item; its own buttons and links still do their own thing. The name link stays for keyboards.
   const open = (e: MouseEvent, href: string) => {
     if (!(e.target as Element).closest('a, button, input, form')) goto(href);
   };
-  let filter = $state('');
-  let page = $state(1);
+  // The filters and page live in the address (?q=&category=&msds=&page=), so Back from a product comes back to them.
+  // The browser's own address, not app.url, which lags a moment behind on Back (see Tabs.svelte).
+  const start = (typeof location === 'undefined' ? app.url : new URL(location.href)).searchParams;
+  let filter = $state(start.get('q') ?? '');
+  let category = $state(start.get('category') ?? ''); // a category slug, or '' for all
+  let msds = $state(start.get('msds') ?? ''); // 'yes', 'no', or '' for all
+  let page = $state(Number(start.get('page')) || 1);
   const PER_PAGE = 25;
-  const shown = $derived(data.products.filter((p) => `${p.name} ${p.slug} ${p.places ?? ''}`.toLowerCase().includes(filter.trim().toLowerCase())));
+  const shown = $derived(
+    data.products.filter(
+      (p) =>
+        `${p.name} ${p.slug} ${p.places ?? ''}`.toLowerCase().includes(filter.trim().toLowerCase()) &&
+        (!category || (p.category_slugs ?? '').split(',').includes(category)) &&
+        (!msds || (msds === 'yes') === !!p.msds)
+    )
+  );
   const pages = $derived(Math.max(1, Math.ceil(shown.length / PER_PAGE)));
   const current = $derived(Math.min(page, pages));
   const rows = $derived(shown.slice((current - 1) * PER_PAGE, current * PER_PAGE));
-  // Back from a product returns to the same filter and page.
-  export const snapshot: Snapshot<{ filter: string; page: number }> = { capture: () => ({ filter, page }), restore: (v) => ({ filter, page } = v) };
+  $effect(() => {
+    const url = new URL(location.href);
+    for (const [k, v] of Object.entries({ q: filter.trim(), category, msds, page: current > 1 ? String(current) : '' })) {
+      if (v) url.searchParams.set(k, v);
+      else url.searchParams.delete(k);
+    }
+    if (url.href !== location.href) replaceState(url, {});
+  });
 </script>
 
 {#snippet pager()}
@@ -43,7 +61,18 @@
 
 <div class="page-head">
   <h1>SKUs <span class="text-base font-normal text-slate-500">{shown.length} of {data.products.length}</span></h1>
-  <input type="search" bind:value={filter} oninput={() => (page = 1)} placeholder="Filter by name or category" class="input w-72" />
+  <div class="flex items-center gap-2">
+    <select bind:value={category} onchange={() => (page = 1)} class="input select-optional w-48" aria-label="Category">
+      <option value="">— All categories —</option>
+      {#each data.categories as c (c.id)}<option value={c.slug}>{c.name}</option>{/each}
+    </select>
+    <select bind:value={msds} onchange={() => (page = 1)} class="input select-optional w-40" aria-label="MSDS">
+      <option value="">— Any MSDS —</option>
+      <option value="yes">With MSDS</option>
+      <option value="no">No MSDS</option>
+    </select>
+    <input type="search" bind:value={filter} oninput={() => (page = 1)} placeholder="Filter by name" class="input w-56" />
+  </div>
 </div>
 
 <div class="table-card mt-6">

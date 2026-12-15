@@ -8,7 +8,7 @@
     "cms": "pnpm --filter cms dev",
     "cms:export": "pnpm --filter cms export",
     "cms:restore": "pnpm --filter cms restore",
-    "dev": "pnpm sync && pnpm -r --parallel dev",
+    "dev": "pnpm cms:restore --force && pnpm sync && pnpm -r --parallel dev",
     "format": "prettier --write .",
     "lint": "prettier --check .",
     "preview": "pnpm --filter website preview",

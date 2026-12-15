@@ -43,8 +43,8 @@ export const readDocuments = async (form: FormData): Promise<Docs> => {
   }
   return { replaced, added };
 };
-/** Saves a list of downloads (product_documents or about_documents): relabel, replace or remove each, add the new ones. */
-export const saveDocuments = (form: FormData, table: 'product_documents' | 'about_documents', owner: 'product_id' | 'page_id', id: string, { replaced, added }: Docs) => {
+/** Saves a list of downloads (sku_documents or about_documents): relabel, replace or remove each, add the new ones. */
+export const saveDocuments = (form: FormData, table: 'sku_documents' | 'about_documents', owner: 'sku_id' | 'page_id', id: string, { replaced, added }: Docs) => {
   // The order on screen (doc_order: saved ids and new:<key>), saved as 0, 1, 2… like the imported data; anything unlisted goes last.
   const order = form.getAll('doc_order').map(String);
   const sortOf = (key: string) => (order.includes(key) ? order.indexOf(key) : order.length);

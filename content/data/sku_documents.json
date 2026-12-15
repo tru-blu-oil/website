@@ -1,56 +1,56 @@
 [
   {
     "id": "d2229298-3cbb-498c-8187-eed72f84f527",
-    "product_id": "0bffd412-dcf8-4e61-81ca-2779b02611a5",
+    "sku_id": "0bffd412-dcf8-4e61-81ca-2779b02611a5",
     "sort": 0,
     "label": "material safety data sheet turcom turbine oil 32 46 68 150",
     "file": "2e82668d-521a-4352-8c43-f82dade795e1"
   },
   {
     "id": "44b3087e-f8eb-4040-9bff-066bede6d8c9",
-    "product_id": "0ca5a611-aeaf-4a47-a169-7b1f5583120b",
+    "sku_id": "0ca5a611-aeaf-4a47-a169-7b1f5583120b",
     "sort": 0,
     "label": "satefy data sheet t o 4 trans shift cat sae 50 sds 24th march 2025",
     "file": "9a37718e-495a-4bfc-942f-70d6351f51d5"
   },
   {
     "id": "c4a5c4c7-e520-4d92-9899-8474105e2e0d",
-    "product_id": "2231c688-2436-45a8-af8e-aeefaeaffdf4",
+    "sku_id": "2231c688-2436-45a8-af8e-aeefaeaffdf4",
     "sort": 0,
     "label": "material safety data sheet fyrquel 220",
     "file": "56c9645f-28c1-452b-934c-2fffb62d463d"
   },
   {
     "id": "3bafb0fe-b74d-4136-816c-f10e5faa77a8",
-    "product_id": "2231c688-2436-45a8-af8e-aeefaeaffdf4",
+    "sku_id": "2231c688-2436-45a8-af8e-aeefaeaffdf4",
     "sort": 1,
     "label": "material safety data sheet fyrquel 300",
     "file": "dc6e8b82-30ee-4910-989b-50f8d26db121"
   },
   {
     "id": "d7f30efe-10d0-4e2f-ade7-29bb5ddf816a",
-    "product_id": "79dafb6c-f7d9-4140-a692-f1b72e4ef5d3",
+    "sku_id": "79dafb6c-f7d9-4140-a692-f1b72e4ef5d3",
     "sort": 0,
     "label": "Flyer",
     "file": "3cf52968-1d5d-453b-93aa-0a85294311e6"
   },
   {
     "id": "8e0cb1ef-3faa-4903-9d19-e59d63ddb34a",
-    "product_id": "8fdf7ffc-3b24-451b-95af-3fb274fc00cf",
+    "sku_id": "8fdf7ffc-3b24-451b-95af-3fb274fc00cf",
     "sort": 0,
     "label": "material safety data sheet coolant 50 50 premix green",
     "file": "248fc1e9-df8f-4a7a-834b-6a303a6fccbb"
   },
   {
     "id": "a2647a4b-d2c8-48ec-9551-ce0c5dc340aa",
-    "product_id": "db820770-020d-448f-b651-4ded913adfa9",
+    "sku_id": "db820770-020d-448f-b651-4ded913adfa9",
     "sort": 0,
     "label": "oil stabiliser treatment ratios",
     "file": "a9764a4c-a6e6-4b1b-b554-10f9bfcdb780"
   },
   {
     "id": "57959922-25bd-4bc1-ae15-76de1c94a733",
-    "product_id": "fc529c4b-33a3-4350-bddd-efb08e5ec060",
+    "sku_id": "fc529c4b-33a3-4350-bddd-efb08e5ec060",
     "sort": 0,
     "label": "safety data sheet vacuum pump oil semi synthetic iso 68 5 august 2022",
     "file": "3f9c0710-c41e-4266-870b-bb0b4d321aea"

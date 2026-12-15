@@ -15,7 +15,7 @@ export const load: PageServerLoad = ({ params }) => {
     category,
     subs: category
       ? all<Sub>(
-          'SELECT s.*, (SELECT count(*) FROM product_places pp WHERE pp.sub_category_id = s.id) AS products FROM sub_categories s WHERE s.category_id = ? ORDER BY s.sort, s.id',
+          'SELECT s.*, (SELECT count(*) FROM sku_listed_under pp WHERE pp.sub_category_id = s.id) AS products FROM sub_categories s WHERE s.category_id = ? ORDER BY s.sort, s.id',
           category.id
         )
       : [],

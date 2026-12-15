@@ -1,4 +1,4 @@
-// The database as files in git: content/<table>.json (one file per table, rows in a fixed order, one field per line)
+// The database as files in git: content/data/<table>.json (one file per table, rows in a fixed order, one field per line)
 // and content/files/<id>.<ext> (every upload). The CMS writes them after every save; restore() rebuilds the database
 // from them, on a fresh clone or on GitHub before the site is built.
 import fs from 'node:fs';
@@ -7,6 +7,7 @@ import type { SQLInputValue } from 'node:sqlite';
 import { all, db, transaction } from './db.ts';
 
 export const CONTENT = path.resolve(import.meta.dirname, '../../../../../content');
+const DATA = path.join(CONTENT, 'data');
 const FILES = path.join(CONTENT, 'files');
 
 /** Each table and the order its rows are written in, parents before children (restore inserts in this order). */
@@ -14,9 +15,9 @@ const TABLES: [string, string][] = [
   ['files', 'id'],
   ['categories', 'sort, id'],
   ['sub_categories', 'category_id, sort, id'],
-  ['products', 'slug'],
-  ['product_places', 'product_id, sub_category_id'],
-  ['product_documents', 'product_id, sort, id'],
+  ['skus', 'slug'],
+  ['sku_listed_under', 'sku_id, sub_category_id'],
+  ['sku_documents', 'sku_id, sort, id'],
   ['about_pages', 'sort, id'],
   ['about_documents', 'page_id, sort, id'],
   ['settings', 'key'],
@@ -35,7 +36,7 @@ export const exportContent = () => {
     const columns = table === 'files' ? 'id, name, type, size, created' : '*';
     let rows = all<Record<string, unknown>>(`SELECT ${columns} FROM ${table} ORDER BY ${order}`);
     if (table === 'settings') rows = rows.map((r) => ({ key: r.key, value: JSON.parse(String(r.value)) }));
-    writeIfChanged(path.join(CONTENT, `${table}.json`), JSON.stringify(rows, null, 2) + '\n');
+    writeIfChanged(path.join(DATA, `${table}.json`), JSON.stringify(rows, null, 2) + '\n');
   }
   // Uploads never change (a new upload is a new file), so only new ones are written and deleted ones removed.
   const wanted = new Set<string>();
@@ -50,7 +51,7 @@ export const exportContent = () => {
 
 /** Replaces everything in the database with what's in content/. */
 export const restoreContent = () => {
-  const read = (table: string) => JSON.parse(fs.readFileSync(path.join(CONTENT, `${table}.json`), 'utf8')) as Record<string, unknown>[];
+  const read = (table: string) => JSON.parse(fs.readFileSync(path.join(DATA, `${table}.json`), 'utf8')) as Record<string, unknown>[];
   transaction(() => {
     for (const [table] of [...TABLES].reverse()) db.exec(`DELETE FROM ${table}`);
     for (const [table] of TABLES)

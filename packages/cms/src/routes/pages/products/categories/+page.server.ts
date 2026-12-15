@@ -4,7 +4,7 @@ export const load = () => ({
   categories: all<{ id: string; name: string; slug: string; tile: string | null; banner: string | null; subs: number; products: number }>(`
     SELECT c.id, c.name, c.slug, c.tile, c.banner,
       (SELECT count(*) FROM sub_categories s WHERE s.category_id = c.id) AS subs,
-      (SELECT count(DISTINCT pp.product_id) FROM product_places pp JOIN sub_categories s ON s.id = pp.sub_category_id WHERE s.category_id = c.id) AS products
+      (SELECT count(DISTINCT pp.sku_id) FROM sku_listed_under pp JOIN sub_categories s ON s.id = pp.sub_category_id WHERE s.category_id = c.id) AS products
     FROM categories c ORDER BY c.sort, c.id`),
 });
 

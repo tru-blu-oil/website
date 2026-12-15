@@ -174,8 +174,8 @@ type ProductRow = {
   msds: string | null;
   more: string | null;
 } & Record<(typeof SECTIONS)[number][0], string | null>;
-const products = rows<ProductRow>('SELECT * FROM products ORDER BY slug').map((p) => {
-  const listedUnder = rows<{ sub_category_id: string }>('SELECT sub_category_id FROM product_places WHERE product_id = ?', p.id).map((r) => placeOfSub.get(r.sub_category_id)!);
+const products = rows<ProductRow>('SELECT * FROM skus ORDER BY slug').map((p) => {
+  const listedUnder = rows<{ sub_category_id: string }>('SELECT sub_category_id FROM sku_listed_under WHERE sku_id = ?', p.id).map((r) => placeOfSub.get(r.sub_category_id)!);
   if (!listedUnder.length) problems.push(`product "${p.name}": isn't listed under any sub category, so it has no page`);
   const card: ProductCard = {
     name: p.name,
@@ -189,7 +189,7 @@ const products = rows<ProductRow>('SELECT * FROM products ORDER BY slug').map((p
   });
   const intro = sections.find((s) => s.id === 'description')?.html;
   const docNames = new Set<string>();
-  const documents = rows<{ label: string; file: string }>('SELECT label, file FROM product_documents WHERE product_id = ? ORDER BY sort, id', p.id).map((d) => {
+  const documents = rows<{ label: string; file: string }>('SELECT label, file FROM sku_documents WHERE sku_id = ? ORDER BY sort, id', p.id).map((d) => {
     // Two downloads with the same file name get the second's id added, so neither overwrites the other.
     let name = safe(files.get(d.file)?.name ?? d.file);
     if (docNames.has(name) || name === 'msds.pdf') name = `${d.file}-${name}`;

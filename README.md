@@ -5,8 +5,7 @@ A pnpm workspace: run everything from the repo root.
 
 ```bash
 pnpm install
-pnpm cms:restore # once, on a fresh clone: makes the CMS database from content/
-pnpm dev         # everything: the website at http://localhost:3000, the CMS at http://localhost:3001, and sync
+pnpm dev # everything: the website at http://localhost:3000, the CMS at http://localhost:3001, and sync
 ```
 
 `pnpm cms` runs just the CMS, on the same port, so don't run it alongside `pnpm dev`.
@@ -39,11 +38,13 @@ CMS ──saves──▶ packages/cms/data/cms.db ──every save──▶ cont
 ```
 
 - **Database:** `packages/cms/data/cms.db` holds everything, uploaded files included. It's not in git.
-- **`content/`:** one JSON file per table (`products.json`, `categories.json`, `settings.json` …),
+- **`content/`:** one JSON file per table in `content/data/` (`skus.json`, `categories.json`, `settings.json` …),
   rows in a fixed order with one field per line, so a change shows up as a small diff. Uploads are in
   `content/files/`, named by their id. The CMS rewrites only what changed after each save. **Commit
   `content/` to publish**: GitHub remakes the database from it and builds the site.
-- **Pulling someone else's edits:** `pnpm cms:restore --force` replaces your database with `content/`.
+- **Pulling someone else's edits:** restart `pnpm dev`. It remakes the CMS database from `content/` every time it
+  starts, so a fresh clone, a `git pull` or a branch switch is picked up. Nothing is lost: the CMS writes every save
+  to `content/`. (`pnpm cms:restore --force` does the same without starting anything.)
 - **Ids:** every row, uploaded files included, has a random GUID, so screens have addresses like
   `/pages/products/skus/062c4863-…`.
 

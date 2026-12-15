@@ -13,14 +13,14 @@ type Product = { id: string; name: string; slug: string; is_flagship: number; se
 >;
 
 export const load: PageServerLoad = ({ params }) => {
-  const product = params.id === 'new' ? undefined : get<Product>('SELECT * FROM products WHERE id = ?', params.id);
+  const product = params.id === 'new' ? undefined : get<Product>('SELECT * FROM skus WHERE id = ?', params.id);
   if (params.id !== 'new' && !product) error(404, 'Product not found');
   const categories = all<{ id: string; name: string }>('SELECT id, name FROM categories ORDER BY sort');
   const subs = all<{ id: string; category_id: string; name: string }>('SELECT id, category_id, name FROM sub_categories ORDER BY sort');
   return {
     product,
-    places: product ? all<{ sub_category_id: string }>('SELECT sub_category_id FROM product_places WHERE product_id = ?', product.id).map((r) => r.sub_category_id) : [],
-    documents: product ? all<{ id: string; label: string; file: string }>('SELECT id, label, file FROM product_documents WHERE product_id = ? ORDER BY sort, id', product.id) : [],
+    places: product ? all<{ sub_category_id: string }>('SELECT sub_category_id FROM sku_listed_under WHERE sku_id = ?', product.id).map((r) => r.sub_category_id) : [],
+    documents: product ? all<{ id: string; label: string; file: string }>('SELECT id, label, file FROM sku_documents WHERE sku_id = ? ORDER BY sort, id', product.id) : [],
     categories: categories.map((c) => ({ ...c, subs: subs.filter((s) => s.category_id === c.id) })),
   };
 };
@@ -28,12 +28,12 @@ export const load: PageServerLoad = ({ params }) => {
 export const actions: Actions = {
   save: async ({ params, request, cookies }) => {
     const form = await request.formData();
-    const current = params.id === 'new' ? undefined : get<Product>('SELECT * FROM products WHERE id = ?', params.id);
+    const current = params.id === 'new' ? undefined : get<Product>('SELECT * FROM skus WHERE id = ?', params.id);
     const name = text(form, 'name');
     const slug = text(form, 'slug');
     if (!name) return fail(400, { error: 'The product needs a name.' });
     if (!slug || !SLUG.test(slug)) return fail(400, { error: 'The slug can only have lower-case letters, numbers and single dashes, e.g. "chain-lube".' });
-    if (get('SELECT 1 FROM products WHERE slug = ? AND id IS NOT ?', slug, current?.id ?? null)) return fail(400, { error: `Another product already uses the slug "${slug}".` });
+    if (get('SELECT 1 FROM skus WHERE slug = ? AND id IS NOT ?', slug, current?.id ?? null)) return fail(400, { error: `Another product already uses the slug "${slug}".` });
 
     // Files are read before the transaction (reading an upload is async); the database changes all happen together.
     const image = await fileField(form, 'image', current?.image ?? null);
@@ -43,29 +43,25 @@ export const actions: Actions = {
     const id = transaction(() => {
       const values = [name, slug, form.get('is_flagship') ? 1 : 0, text(form, 'seo_description'), image, msds, ...SECTIONS.map((s) => html(form, s))];
       const id = current
-        ? (run(
-            `UPDATE products SET name=?, slug=?, is_flagship=?, seo_description=?, image=?, msds=?, ${SECTIONS.map((s) => `${s}=?`).join(', ')} WHERE id=?`,
-            ...values,
-            current.id
-          ),
+        ? (run(`UPDATE skus SET name=?, slug=?, is_flagship=?, seo_description=?, image=?, msds=?, ${SECTIONS.map((s) => `${s}=?`).join(', ')} WHERE id=?`, ...values, current.id),
           current.id)
-        : insert(`INSERT INTO products (name, slug, is_flagship, seo_description, image, msds, ${SECTIONS.join(', ')}) VALUES (${values.map(() => '?').join(', ')})`, ...values);
+        : insert(`INSERT INTO skus (name, slug, is_flagship, seo_description, image, msds, ${SECTIONS.join(', ')}) VALUES (${values.map(() => '?').join(', ')})`, ...values);
 
-      run('DELETE FROM product_places WHERE product_id = ?', id);
-      for (const sub of new Set(form.getAll('places').map(String).filter(Boolean))) run('INSERT INTO product_places VALUES (?, ?)', id, sub);
+      run('DELETE FROM sku_listed_under WHERE sku_id = ?', id);
+      for (const sub of new Set(form.getAll('places').map(String).filter(Boolean))) run('INSERT INTO sku_listed_under VALUES (?, ?)', id, sub);
 
-      saveDocuments(form, 'product_documents', 'product_id', id, docs);
+      saveDocuments(form, 'sku_documents', 'sku_id', id, docs);
       return id;
     });
     flash(cookies, 'Saved.');
     redirect(303, `/pages/products/skus/${id}${tabQuery(form)}`);
   },
   delete: ({ params }) => {
-    const p = get<Product>('SELECT * FROM products WHERE id = ?', params.id);
+    const p = get<Product>('SELECT * FROM skus WHERE id = ?', params.id);
     if (p)
       transaction(() => {
-        for (const d of all<{ file: string }>('SELECT file FROM product_documents WHERE product_id = ?', p.id)) run('DELETE FROM files WHERE id = ?', d.file);
-        run('DELETE FROM products WHERE id = ?', p.id);
+        for (const d of all<{ file: string }>('SELECT file FROM sku_documents WHERE sku_id = ?', p.id)) run('DELETE FROM files WHERE id = ?', d.file);
+        run('DELETE FROM skus WHERE id = ?', p.id);
         for (const f of [p.image, p.msds]) if (f) run('DELETE FROM files WHERE id = ?', f);
       });
     redirect(303, '/pages/products/skus');
